@@ -1,0 +1,35 @@
+[Unit]
+Description=JobRadar public US job discovery
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=600
+StartLimitBurst=8
+
+[Service]
+Type=simple
+DynamicUser=yes
+StateDirectory=jobradar
+StateDirectoryMode=0700
+WorkingDirectory=/opt/jobradar
+EnvironmentFile=-/etc/jobradar/telegram.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 -B continuous.py --state-dir /var/lib/jobradar --history /opt/jobradar/history.json $JOBRADAR_MODE
+Restart=always
+RestartSec=60
+TimeoutStopSec=35
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectHome=yes
+ProtectSystem=strict
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+ProtectKernelModules=yes
+RestrictSUIDSGID=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+CapabilityBoundingSet=
+LockPersonality=yes
+
+[Install]
+WantedBy=multi-user.target

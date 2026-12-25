@@ -4,3 +4,7 @@ jobradar_coverage.json
 jobradar_results.json
 .env
 jobradar.html
+
+.jobradar/
+*.sqlite3*
+*.pem

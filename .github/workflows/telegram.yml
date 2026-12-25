@@ -1,0 +1,59 @@
+name: Test Telegram Connection
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Connect Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import json
+          import urllib.request
+
+          token = os.environ["TELEGRAM_BOT_TOKEN"]
+          base = f"https://api.telegram.org/bot{token}/"
+
+          def api(method, data=None):
+              req = urllib.request.Request(
+                  base + method,
+                  data=json.dumps(data).encode() if data else None,
+                  headers={"Content-Type": "application/json"}
+              )
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  return json.load(r)
+
+          updates = api("getUpdates")["result"]
+
+          chats = {
+              u["message"]["chat"]["id"]
+              for u in updates
+              if "message" in u
+              and u["message"]["chat"]["type"] == "private"
+              and u["message"].get("text") == "/start"
+          }
+
+          if len(chats) != 1:
+              raise SystemExit(
+                  "Expected exactly one private /start chat. "
+                  "Check your bot and token."
+              )
+
+          chat_id = chats.pop()
+
+          api("sendMessage", {
+              "chat_id": chat_id,
+              "text": "JobRadar USA: Telegram connection successful!"
+          })
+
+          print("Test notification sent.")
+          PY

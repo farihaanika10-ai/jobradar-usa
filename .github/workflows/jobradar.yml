@@ -1,0 +1,34 @@
+name: JobRadar USA Search
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jobradar-search
+  cancel-in-progress: false
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Download job search engine
+        uses: actions/checkout@v4
+
+      - name: Run nationwide job collector
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 jobradar.py
+
+      - name: Save search results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: JobRadar-Results
+          path: jobradar_results.json
+          if-no-files-found: warn

@@ -1,12 +1,7 @@
 {
-  "time": "2026-12-25T22:54:36.889545+00:00",
-  "cycle_seconds": 134.15,
-  "discovery": {
-    "uscis": 27146,
-    "directory": 890,
-    "common_crawl": "HTTP 504",
-    "sitemap": 11
-  },
+  "time": "2026-12-25T23:03:34.479793+00:00",
+  "cycle_seconds": 24.55,
+  "discovery": {},
   "catalog": {
     "ashby": 194,
     "greenhouse": 220,
@@ -16,55 +11,31 @@
     "smartrecruiters": 45,
     "workday": 381
   },
-  "checked": 173,
-  "successful_boards": 168,
-  "employers_returning_jobs": 167,
-  "openings_returned": 27680,
-  "first_seen_this_cycle": 27680,
+  "checked": 63,
+  "successful_boards": 49,
+  "employers_returning_jobs": 48,
+  "openings_returned": 2105,
+  "first_seen_this_cycle": 2105,
   "database_status": {
-    "filtered": 27648,
-    "queued": 2,
-    "report_only": 24,
-    "seen": 6
+    "filtered": 29752,
+    "report_only": 25,
+    "seen": 8
   },
   "requests": {
-    "ok": 190,
-    "bytes": 395489751,
-    "failed": 15,
-    "404": 9,
-    "504": 1,
+    "failed": 20,
     "URLError": 4,
-    "422": 1
+    "302": 1,
+    "404": 7,
+    "429": 8,
+    "ok": 61,
+    "bytes": 33125251,
+    "deferred": 1
   },
   "platforms": {
-    "ashby": {
-      "ok": 47,
-      "failed": 0,
-      "vacancies": 4374,
-      "detail_errors": 0
-    },
-    "greenhouse": {
-      "ok": 79,
-      "failed": 0,
-      "vacancies": 20404,
-      "detail_errors": 0
-    },
-    "lever": {
-      "ok": 22,
-      "failed": 0,
-      "vacancies": 2585,
-      "detail_errors": 0
-    },
     "workday": {
-      "ok": 9,
-      "failed": 1,
-      "vacancies": 167,
-      "detail_errors": 0
-    },
-    "oracle": {
-      "ok": 7,
-      "failed": 0,
-      "vacancies": 140,
+      "ok": 1,
+      "failed": 9,
+      "vacancies": 20,
       "detail_errors": 0
     },
     "icims": {
@@ -73,1521 +44,676 @@
       "vacancies": 0,
       "detail_errors": 0
     },
+    "greenhouse": {
+      "ok": 14,
+      "failed": 0,
+      "vacancies": 1276,
+      "detail_errors": 0
+    },
+    "ashby": {
+      "ok": 14,
+      "failed": 0,
+      "vacancies": 317,
+      "detail_errors": 0
+    },
+    "lever": {
+      "ok": 10,
+      "failed": 0,
+      "vacancies": 363,
+      "detail_errors": 0
+    },
     "smartrecruiters": {
       "ok": 4,
       "failed": 0,
-      "vacancies": 10,
+      "vacancies": 9,
+      "detail_errors": 0
+    },
+    "oracle": {
+      "ok": 6,
+      "failed": 1,
+      "vacancies": 120,
       "detail_errors": 0
     }
   },
   "publication_to_first_seen_seconds": {
-    "samples": 24788,
-    "min": 71267.05,
-    "median": 4556942.195,
-    "samples_within_72h": 385,
-    "median_within_72h": 184044.27
+    "samples": 1602,
+    "min": 136523.31,
+    "median": 7352367.925,
+    "samples_within_72h": 12,
+    "median_within_72h": 137652.165
   },
   "boards": [
     {
-      "source": "ashby",
-      "board": "1password",
-      "employer": "1Password",
-      "origin": "original",
+      "source": "workday",
+      "board": "kla.wd1.myworkdayjobs.com/UR",
+      "employer": "KLA Corporation",
+      "origin": "USCIS + directory",
+      "ok": false,
+      "listings": 0,
+      "failure": "HTTP 429",
+      "detail_errors": {},
+      "duration_seconds": 16.1
+    },
+    {
+      "source": "workday",
+      "board": "kla.wd1.myworkdayjobs.com/annarbor",
+      "employer": "KLA Corporation",
+      "origin": "USCIS + directory",
+      "ok": false,
+      "listings": 0,
+      "failure": "HTTP 429",
+      "detail_errors": {},
+      "duration_seconds": 16.1
+    },
+    {
+      "source": "workday",
+      "board": "axos.wd5.myworkdayjobs.com/Axos",
+      "employer": "Axos Bank",
+      "origin": "USCIS + directory",
+      "ok": false,
+      "listings": 0,
+      "failure": "HTTP 429",
+      "detail_errors": {},
+      "duration_seconds": 0.4
+    },
+    {
+      "source": "workday",
+      "board": "highmarkhealth.wd1.myworkdayjobs.com/highmark",
+      "employer": "Highmark Health",
+      "origin": "USCIS + directory",
+      "ok": false,
+      "listings": 0,
+      "failure": "HTTP 429",
+      "detail_errors": {},
+      "duration_seconds": 2.4
+    },
+    {
+      "source": "workday",
+      "board": "texascapitalbank.wd12.myworkdayjobs.com/Careers",
+      "employer": "Texas Capital Bank",
+      "origin": "USCIS + directory",
       "ok": true,
-      "listings": 61,
+      "listings": 20,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 0.1
+      "duration_seconds": 18.4
+    },
+    {
+      "source": "workday",
+      "board": "usc.wd5.myworkdayjobs.com/ExternalUSCCareers",
+      "employer": "University of Southern California",
+      "origin": "USCIS + directory",
+      "ok": false,
+      "listings": 0,
+      "failure": "HTTP 429",
+      "detail_errors": {},
+      "duration_seconds": 6.1
+    },
+    {
+      "source": "workday",
+      "board": "ucf.wd1.myworkdayjobs.com/careers",
+      "employer": "University of Central Florida",
+      "origin": "USCIS + directory",
+      "ok": false,
+      "listings": 0,
+      "failure": "HTTP 429",
+      "detail_errors": {},
+      "duration_seconds": 8.1
+    },
+    {
+      "source": "workday",
+      "board": "byu.wd1.myworkdayjobs.com/byu-careers",
+      "employer": "Brigham Young University",
+      "origin": "USCIS + directory",
+      "ok": false,
+      "listings": 0,
+      "failure": "HTTP 429",
+      "detail_errors": {},
+      "duration_seconds": 10.1
+    },
+    {
+      "source": "workday",
+      "board": "american.wd1.myworkdayjobs.com/au",
+      "employer": "American University",
+      "origin": "USCIS + directory",
+      "ok": false,
+      "listings": 0,
+      "failure": "HTTP 429",
+      "detail_errors": {},
+      "duration_seconds": 12.1
+    },
+    {
+      "source": "workday",
+      "board": "mjhlifesciences.wd1.myworkdayjobs.com/Careers",
+      "employer": "MJH Life Sciences",
+      "origin": "public directory",
+      "ok": false,
+      "listings": 0,
+      "failure": "HTTP 429",
+      "detail_errors": {},
+      "duration_seconds": 14.1
+    },
+    {
+      "source": "icims",
+      "board": "careers-foley.icims.com",
+      "employer": "Foley & Lardner LLP",
+      "origin": "USCIS + directory",
+      "ok": false,
+      "listings": 0,
+      "failure": "URLError",
+      "detail_errors": {},
+      "duration_seconds": 0.0
+    },
+    {
+      "source": "icims",
+      "board": "careers-markon.icims.com",
+      "employer": "Markon",
+      "origin": "public directory",
+      "ok": false,
+      "listings": 0,
+      "failure": "URLError",
+      "detail_errors": {},
+      "duration_seconds": 0.0
+    },
+    {
+      "source": "icims",
+      "board": "careers-sig.icims.com",
+      "employer": "Susquehanna International Group (SIG)",
+      "origin": "public directory",
+      "ok": false,
+      "listings": 0,
+      "failure": "URLError",
+      "detail_errors": {},
+      "duration_seconds": 0.0
+    },
+    {
+      "source": "icims",
+      "board": "careers-peraton.icims.com",
+      "employer": "Peraton",
+      "origin": "public directory",
+      "ok": false,
+      "listings": 0,
+      "failure": "URLError",
+      "detail_errors": {},
+      "duration_seconds": 0.0
+    },
+    {
+      "source": "greenhouse",
+      "board": "thebrattlegroup",
+      "employer": "The Brattle Group",
+      "origin": "public directory",
+      "ok": true,
+      "listings": 44,
+      "failure": null,
+      "detail_errors": {},
+      "duration_seconds": 1.7
+    },
+    {
+      "source": "greenhouse",
+      "board": "pmg",
+      "employer": "PMG",
+      "origin": "public directory",
+      "ok": true,
+      "listings": 78,
+      "failure": null,
+      "detail_errors": {},
+      "duration_seconds": 2.9
     },
     {
       "source": "ashby",
-      "board": "airbyte",
-      "employer": "Airbyte",
-      "origin": "original",
+      "board": "backbone",
+      "employer": "Backbone Systems",
+      "origin": "public directory",
       "ok": true,
-      "listings": 8,
+      "listings": 3,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 1.3
+      "duration_seconds": 0.5
     },
     {
       "source": "ashby",
-      "board": "ashby",
-      "employer": "Ashby",
-      "origin": "original",
+      "board": "endeavorai",
+      "employer": "endeavorai.com",
+      "origin": "public directory",
       "ok": true,
-      "listings": 57,
+      "listings": 5,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 2.7
+      "duration_seconds": 1.7
     },
     {
       "source": "ashby",
-      "board": "benchling",
-      "employer": "Benchling",
-      "origin": "original",
+      "board": "stradahq",
+      "employer": "Strada",
+      "origin": "public directory",
       "ok": true,
-      "listings": 56,
+      "listings": 6,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 3.8
+      "duration_seconds": 2.9
     },
     {
       "source": "ashby",
-      "board": "betterup",
-      "employer": "BetterUp",
-      "origin": "original",
+      "board": "monogram",
+      "employer": "Monogram",
+      "origin": "public directory",
       "ok": true,
-      "listings": 8,
+      "listings": 7,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 5.0
+      "duration_seconds": 4.0
     },
     {
       "source": "ashby",
-      "board": "clickhouse",
-      "employer": "ClickHouse",
-      "origin": "original",
+      "board": "vmax",
+      "employer": "Vmax AI Corp",
+      "origin": "public directory",
       "ok": true,
-      "listings": 228,
+      "listings": 6,
+      "failure": null,
+      "detail_errors": {},
+      "duration_seconds": 5.1
+    },
+    {
+      "source": "ashby",
+      "board": "gradientrobotics",
+      "employer": "Gradient Robotics",
+      "origin": "public directory",
+      "ok": true,
+      "listings": 10,
       "failure": null,
       "detail_errors": {},
       "duration_seconds": 6.3
     },
     {
-      "source": "ashby",
-      "board": "cohere",
-      "employer": "Cohere",
-      "origin": "original",
+      "source": "greenhouse",
+      "board": "appian",
+      "employer": "Appian",
+      "origin": "public directory",
       "ok": true,
-      "listings": 141,
+      "listings": 157,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 7.4
+      "duration_seconds": 4.1
     },
     {
       "source": "ashby",
-      "board": "cribl",
-      "employer": "Cribl",
-      "origin": "original",
+      "board": "odysseyml",
+      "employer": "Odyssey",
+      "origin": "public directory",
       "ok": true,
-      "listings": 65,
+      "listings": 26,
+      "failure": null,
+      "detail_errors": {},
+      "duration_seconds": 7.5
+    },
+    {
+      "source": "greenhouse",
+      "board": "asteralabs",
+      "employer": "Astera Labs",
+      "origin": "public directory",
+      "ok": true,
+      "listings": 181,
+      "failure": null,
+      "detail_errors": {},
+      "duration_seconds": 5.3
+    },
+    {
+      "source": "greenhouse",
+      "board": "botauto",
+      "employer": "Bot Auto",
+      "origin": "public directory",
+      "ok": true,
+      "listings": 19,
+      "failure": null,
+      "detail_errors": {},
+      "duration_seconds": 6.5
+    },
+    {
+      "source": "ashby",
+      "board": "nooks",
+      "employer": "Nooks",
+      "origin": "public directory",
+      "ok": true,
+      "listings": 61,
       "failure": null,
       "detail_errors": {},
       "duration_seconds": 8.6
     },
     {
       "source": "ashby",
-      "board": "decagon",
-      "employer": "Decagon",
-      "origin": "original",
+      "board": "ema",
+      "employer": "Ema",
+      "origin": "public directory",
       "ok": true,
-      "listings": 87,
+      "listings": 37,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 9.8
+      "duration_seconds": 9.9
+    },
+    {
+      "source": "lever",
+      "board": "upscale-ai",
+      "employer": "Upscale AI",
+      "origin": "public directory",
+      "ok": true,
+      "listings": 42,
+      "failure": null,
+      "detail_errors": {},
+      "duration_seconds": 2.5
     },
     {
       "source": "ashby",
-      "board": "deepgram",
-      "employer": "Deepgram",
-      "origin": "original",
+      "board": "spaitial",
+      "employer": "SpAItial",
+      "origin": "public directory",
       "ok": true,
-      "listings": 36,
+      "listings": 14,
       "failure": null,
       "detail_errors": {},
       "duration_seconds": 11.0
     },
     {
       "source": "ashby",
-      "board": "docker",
-      "employer": "Docker",
-      "origin": "original",
+      "board": "dome-systems-inc",
+      "employer": "Dome Systems Inc",
+      "origin": "public directory",
       "ok": true,
-      "listings": 28,
+      "listings": 5,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 12.2
+      "duration_seconds": 12.3
     },
     {
       "source": "ashby",
-      "board": "elevenlabs",
-      "employer": "ElevenLabs",
-      "origin": "original",
+      "board": "lambda",
+      "employer": "Lambda",
+      "origin": "public directory",
       "ok": true,
-      "listings": 66,
+      "listings": 116,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 13.3
+      "duration_seconds": 13.6
     },
     {
       "source": "ashby",
-      "board": "gamma",
-      "employer": "Gamma",
-      "origin": "original",
+      "board": "fs-studio",
+      "employer": "FS Studio",
+      "origin": "public directory",
       "ok": true,
-      "listings": 18,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 14.5
-    },
-    {
-      "source": "ashby",
-      "board": "harvey",
-      "employer": "Harvey",
-      "origin": "original",
-      "ok": true,
-      "listings": 329,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 15.8
-    },
-    {
-      "source": "ashby",
-      "board": "langchain",
-      "employer": "LangChain",
-      "origin": "original",
-      "ok": true,
-      "listings": 99,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 17.0
-    },
-    {
-      "source": "ashby",
-      "board": "linear",
-      "employer": "Linear",
-      "origin": "original",
-      "ok": true,
-      "listings": 30,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 18.1
-    },
-    {
-      "source": "ashby",
-      "board": "lovable",
-      "employer": "Lovable",
-      "origin": "original",
-      "ok": true,
-      "listings": 72,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 19.3
-    },
-    {
-      "source": "ashby",
-      "board": "modal",
-      "employer": "Modal",
-      "origin": "original",
-      "ok": true,
-      "listings": 73,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 20.4
-    },
-    {
-      "source": "ashby",
-      "board": "notion",
-      "employer": "Notion",
-      "origin": "original",
-      "ok": true,
-      "listings": 174,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 21.6
-    },
-    {
-      "source": "ashby",
-      "board": "openai",
-      "employer": "OpenAI",
-      "origin": "original",
-      "ok": true,
-      "listings": 878,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 23.2
-    },
-    {
-      "source": "ashby",
-      "board": "openrouter",
-      "employer": "OpenRouter",
-      "origin": "original",
-      "ok": true,
-      "listings": 29,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 24.3
-    },
-    {
-      "source": "ashby",
-      "board": "perplexity",
-      "employer": "Perplexity",
-      "origin": "original",
-      "ok": true,
-      "listings": 152,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 25.5
-    },
-    {
-      "source": "ashby",
-      "board": "plaid",
-      "employer": "Plaid",
-      "origin": "original",
-      "ok": true,
-      "listings": 126,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 26.6
-    },
-    {
-      "source": "ashby",
-      "board": "posthog",
-      "employer": "PostHog",
-      "origin": "original",
-      "ok": true,
-      "listings": 6,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 27.8
-    },
-    {
-      "source": "ashby",
-      "board": "ramp",
-      "employer": "Ramp",
-      "origin": "original",
-      "ok": true,
-      "listings": 178,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 29.0
-    },
-    {
-      "source": "ashby",
-      "board": "render",
-      "employer": "Render",
-      "origin": "original",
-      "ok": true,
-      "listings": 48,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 30.2
-    },
-    {
-      "source": "ashby",
-      "board": "replit",
-      "employer": "Replit",
-      "origin": "original",
-      "ok": true,
-      "listings": 31,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 31.3
-    },
-    {
-      "source": "ashby",
-      "board": "sentry",
-      "employer": "Sentry",
-      "origin": "original",
-      "ok": true,
-      "listings": 32,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 32.5
-    },
-    {
-      "source": "ashby",
-      "board": "snowflake",
-      "employer": "Snowflake",
-      "origin": "original",
-      "ok": true,
-      "listings": 399,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 33.8
-    },
-    {
-      "source": "ashby",
-      "board": "supabase",
-      "employer": "Supabase",
-      "origin": "original",
-      "ok": true,
-      "listings": 78,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 34.9
-    },
-    {
-      "source": "ashby",
-      "board": "vanta",
-      "employer": "Vanta",
-      "origin": "original",
-      "ok": true,
-      "listings": 37,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 36.1
-    },
-    {
-      "source": "ashby",
-      "board": "writer",
-      "employer": "Writer",
-      "origin": "original",
-      "ok": true,
-      "listings": 46,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 37.3
-    },
-    {
-      "source": "ashby",
-      "board": "zapier",
-      "employer": "Zapier",
-      "origin": "original",
-      "ok": true,
-      "listings": 2,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 38.4
-    },
-    {
-      "source": "greenhouse",
-      "board": "adyen",
-      "employer": "Adyen",
-      "origin": "original",
-      "ok": true,
-      "listings": 194,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 1.4
-    },
-    {
-      "source": "greenhouse",
-      "board": "affirm",
-      "employer": "Affirm",
-      "origin": "original",
-      "ok": true,
-      "listings": 202,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 2.9
-    },
-    {
-      "source": "greenhouse",
-      "board": "airbnb",
-      "employer": "Airbnb",
-      "origin": "original",
-      "ok": true,
-      "listings": 198,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 4.2
-    },
-    {
-      "source": "greenhouse",
-      "board": "applovin",
-      "employer": "AppLovin",
-      "origin": "original",
-      "ok": true,
-      "listings": 34,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 5.4
-    },
-    {
-      "source": "greenhouse",
-      "board": "asana",
-      "employer": "Asana",
-      "origin": "original",
-      "ok": true,
-      "listings": 117,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 6.7
-    },
-    {
-      "source": "greenhouse",
-      "board": "axon",
-      "employer": "Axon",
-      "origin": "original",
-      "ok": true,
-      "listings": 447,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 8.2
-    },
-    {
-      "source": "greenhouse",
-      "board": "block",
-      "employer": "Block",
-      "origin": "original",
-      "ok": true,
-      "listings": 174,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 9.4
-    },
-    {
-      "source": "greenhouse",
-      "board": "brex",
-      "employer": "Brex",
-      "origin": "original",
-      "ok": true,
-      "listings": 283,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 10.7
-    },
-    {
-      "source": "greenhouse",
-      "board": "canonical",
-      "employer": "Canonical",
-      "origin": "original",
-      "ok": true,
-      "listings": 319,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 12.0
-    },
-    {
-      "source": "greenhouse",
-      "board": "carvana",
-      "employer": "Carvana",
-      "origin": "original",
-      "ok": true,
-      "listings": 1495,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 13.7
-    },
-    {
-      "source": "greenhouse",
-      "board": "checkr",
-      "employer": "Checkr",
-      "origin": "original",
-      "ok": true,
-      "listings": 33,
+      "listings": 9,
       "failure": null,
       "detail_errors": {},
       "duration_seconds": 14.8
     },
     {
       "source": "greenhouse",
-      "board": "chime",
-      "employer": "Chime",
-      "origin": "original",
+      "board": "chicagotradingcampus",
+      "employer": "Chicago Trading Company",
+      "origin": "public directory",
       "ok": true,
-      "listings": 75,
+      "listings": 4,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 16.1
+      "duration_seconds": 7.6
     },
     {
       "source": "greenhouse",
-      "board": "cloudflare",
-      "employer": "Cloudflare",
-      "origin": "original",
+      "board": "ctccampusboard",
+      "employer": "Chicago Trading Company",
+      "origin": "public directory",
       "ok": true,
-      "listings": 542,
+      "listings": 2,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 17.5
+      "duration_seconds": 8.8
     },
     {
       "source": "greenhouse",
-      "board": "cockroachlabs",
-      "employer": "Cockroach Labs",
-      "origin": "original",
+      "board": "muonspace",
+      "employer": "Muon Space",
+      "origin": "public directory",
       "ok": true,
-      "listings": 7,
+      "listings": 113,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 18.6
+      "duration_seconds": 10.0
+    },
+    {
+      "source": "ashby",
+      "board": "emerald-ai",
+      "employer": "Emerald AI",
+      "origin": "public directory",
+      "ok": true,
+      "listings": 12,
+      "failure": null,
+      "detail_errors": {},
+      "duration_seconds": 16.0
     },
     {
       "source": "greenhouse",
-      "board": "coinbase",
-      "employer": "Coinbase",
-      "origin": "original",
+      "board": "freeformfuturecorp",
+      "employer": "Freeform",
+      "origin": "public directory",
       "ok": true,
-      "listings": 214,
+      "listings": 80,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 19.9
+      "duration_seconds": 11.2
     },
     {
       "source": "greenhouse",
-      "board": "coreweave",
-      "employer": "CoreWeave",
-      "origin": "original",
+      "board": "dvtrading",
+      "employer": "DV Trading",
+      "origin": "public directory",
       "ok": true,
-      "listings": 332,
+      "listings": 57,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 21.3
+      "duration_seconds": 12.4
     },
     {
-      "source": "greenhouse",
-      "board": "databricks",
-      "employer": "Databricks",
-      "origin": "original",
-      "ok": true,
-      "listings": 719,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 22.7
-    },
-    {
-      "source": "greenhouse",
-      "board": "datacamp",
-      "employer": "DataCamp",
-      "origin": "original",
-      "ok": true,
-      "listings": 48,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 23.9
-    },
-    {
-      "source": "greenhouse",
-      "board": "datadog",
-      "employer": "Datadog",
-      "origin": "original",
-      "ok": true,
-      "listings": 375,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 25.3
-    },
-    {
-      "source": "greenhouse",
-      "board": "discord",
-      "employer": "Discord",
-      "origin": "original",
-      "ok": true,
-      "listings": 27,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 26.5
-    },
-    {
-      "source": "greenhouse",
-      "board": "dropbox",
-      "employer": "Dropbox",
-      "origin": "original",
-      "ok": true,
-      "listings": 82,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 27.7
-    },
-    {
-      "source": "greenhouse",
-      "board": "duolingo",
-      "employer": "Duolingo",
-      "origin": "original",
-      "ok": true,
-      "listings": 61,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 28.9
-    },
-    {
-      "source": "greenhouse",
-      "board": "elastic",
-      "employer": "Elastic",
-      "origin": "original",
-      "ok": true,
-      "listings": 316,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 30.3
-    },
-    {
-      "source": "greenhouse",
-      "board": "figma",
-      "employer": "Figma",
-      "origin": "original",
-      "ok": true,
-      "listings": 152,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 31.5
-    },
-    {
-      "source": "greenhouse",
-      "board": "fivetran",
-      "employer": "Fivetran",
-      "origin": "original",
-      "ok": true,
-      "listings": 170,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 32.8
-    },
-    {
-      "source": "greenhouse",
-      "board": "flatironhealth",
-      "employer": "Flatiron Health",
-      "origin": "original",
-      "ok": true,
-      "listings": 39,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 34.0
-    },
-    {
-      "source": "greenhouse",
-      "board": "flex",
-      "employer": "Flex",
-      "origin": "original",
-      "ok": true,
-      "listings": 47,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 35.2
-    },
-    {
-      "source": "greenhouse",
-      "board": "flexport",
-      "employer": "Flexport",
-      "origin": "original",
-      "ok": true,
-      "listings": 231,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 36.5
-    },
-    {
-      "source": "greenhouse",
-      "board": "gitlab",
-      "employer": "GitLab",
-      "origin": "original",
-      "ok": true,
-      "listings": 246,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 37.8
-    },
-    {
-      "source": "greenhouse",
-      "board": "gocardless",
-      "employer": "GoCardless",
-      "origin": "original",
-      "ok": true,
-      "listings": 27,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 39.0
-    },
-    {
-      "source": "greenhouse",
-      "board": "grafanalabs",
-      "employer": "Grafana Labs",
-      "origin": "original",
-      "ok": true,
-      "listings": 97,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 40.3
-    },
-    {
-      "source": "greenhouse",
-      "board": "gusto",
-      "employer": "Gusto",
-      "origin": "original",
-      "ok": true,
-      "listings": 87,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 41.6
-    },
-    {
-      "source": "greenhouse",
-      "board": "healthie",
-      "employer": "Healthie",
-      "origin": "original",
-      "ok": true,
-      "listings": 10,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 42.8
-    },
-    {
-      "source": "greenhouse",
-      "board": "instacart",
-      "employer": "Instacart",
-      "origin": "original",
-      "ok": true,
-      "listings": 67,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 44.0
-    },
-    {
-      "source": "greenhouse",
-      "board": "khanacademy",
-      "employer": "Khan Academy",
-      "origin": "original",
-      "ok": true,
-      "listings": 5,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 45.2
-    },
-    {
-      "source": "greenhouse",
-      "board": "klaviyo",
-      "employer": "Klaviyo",
-      "origin": "original",
-      "ok": true,
-      "listings": 114,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 46.4
-    },
-    {
-      "source": "greenhouse",
-      "board": "lyft",
-      "employer": "Lyft",
-      "origin": "original",
-      "ok": true,
-      "listings": 154,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 47.7
-    },
-    {
-      "source": "greenhouse",
-      "board": "mongodb",
-      "employer": "MongoDB",
-      "origin": "original",
-      "ok": true,
-      "listings": 441,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 49.0
-    },
-    {
-      "source": "greenhouse",
-      "board": "natera",
-      "employer": "Natera",
-      "origin": "original",
-      "ok": true,
-      "listings": 207,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 50.3
-    },
-    {
-      "source": "greenhouse",
-      "board": "okta",
-      "employer": "Okta",
-      "origin": "original",
-      "ok": true,
-      "listings": 314,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 51.6
-    },
-    {
-      "source": "greenhouse",
-      "board": "oscar",
-      "employer": "Oscar Health",
-      "origin": "original",
-      "ok": true,
-      "listings": 160,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 52.8
-    },
-    {
-      "source": "greenhouse",
-      "board": "pinterest",
-      "employer": "Pinterest",
-      "origin": "original",
-      "ok": true,
-      "listings": 136,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 54.1
-    },
-    {
-      "source": "greenhouse",
-      "board": "purestorage",
-      "employer": "Everpure",
-      "origin": "original",
-      "ok": true,
-      "listings": 454,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 55.4
-    },
-    {
-      "source": "greenhouse",
-      "board": "qualtrics",
-      "employer": "Qualtrics",
-      "origin": "original",
-      "ok": true,
-      "listings": 207,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 56.7
-    },
-    {
-      "source": "greenhouse",
-      "board": "reddit",
-      "employer": "Reddit",
-      "origin": "original",
-      "ok": true,
-      "listings": 170,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 57.9
-    },
-    {
-      "source": "greenhouse",
-      "board": "riotgames",
-      "employer": "Riot Games",
-      "origin": "original",
-      "ok": true,
-      "listings": 189,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 59.2
-    },
-    {
-      "source": "greenhouse",
-      "board": "robinhood",
-      "employer": "Robinhood",
-      "origin": "original",
-      "ok": true,
-      "listings": 218,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 60.5
-    },
-    {
-      "source": "greenhouse",
-      "board": "roblox",
-      "employer": "Roblox",
-      "origin": "original",
-      "ok": true,
-      "listings": 254,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 61.9
-    },
-    {
-      "source": "greenhouse",
-      "board": "samsara",
-      "employer": "Samsara",
-      "origin": "original",
-      "ok": true,
-      "listings": 312,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 63.3
-    },
-    {
-      "source": "greenhouse",
-      "board": "scaleai",
-      "employer": "Scale AI",
-      "origin": "original",
-      "ok": true,
-      "listings": 145,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 64.5
-    },
-    {
-      "source": "greenhouse",
-      "board": "smartsheet",
-      "employer": "Smartsheet",
-      "origin": "original",
-      "ok": true,
-      "listings": 76,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 65.8
-    },
-    {
-      "source": "greenhouse",
-      "board": "sofi",
-      "employer": "SoFi",
-      "origin": "original",
-      "ok": true,
-      "listings": 70,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 67.0
-    },
-    {
-      "source": "greenhouse",
-      "board": "squarespace",
-      "employer": "Squarespace",
-      "origin": "original",
-      "ok": true,
-      "listings": 28,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 68.3
-    },
-    {
-      "source": "greenhouse",
-      "board": "starburst",
-      "employer": "Starburst",
-      "origin": "original",
-      "ok": true,
-      "listings": 29,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 69.5
-    },
-    {
-      "source": "greenhouse",
-      "board": "stripe",
-      "employer": "Stripe",
-      "origin": "original",
-      "ok": true,
-      "listings": 721,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 71.0
-    },
-    {
-      "source": "greenhouse",
-      "board": "thetradedesk",
-      "employer": "The Trade Desk",
-      "origin": "original",
-      "ok": true,
-      "listings": 159,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 72.2
-    },
-    {
-      "source": "greenhouse",
-      "board": "toast",
-      "employer": "Toast",
-      "origin": "original",
-      "ok": true,
-      "listings": 307,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 73.5
-    },
-    {
-      "source": "greenhouse",
-      "board": "twilio",
-      "employer": "Twilio",
-      "origin": "original",
-      "ok": true,
-      "listings": 111,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 74.8
-    },
-    {
-      "source": "greenhouse",
-      "board": "vercel",
-      "employer": "Vercel",
-      "origin": "original",
-      "ok": true,
-      "listings": 81,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 76.0
-    },
-    {
-      "source": "greenhouse",
-      "board": "waymo",
-      "employer": "Waymo",
-      "origin": "original",
-      "ok": true,
-      "listings": 303,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 77.3
-    },
-    {
-      "source": "greenhouse",
-      "board": "xometry",
-      "employer": "Xometry",
-      "origin": "original",
-      "ok": true,
-      "listings": 275,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 78.9
-    },
-    {
-      "source": "greenhouse",
-      "board": "ziprecruiter",
-      "employer": "ZipRecruiter",
-      "origin": "original",
-      "ok": true,
-      "listings": 38,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 80.1
-    },
-    {
-      "source": "greenhouse",
-      "board": "zoominfo",
-      "employer": "ZoomInfo",
-      "origin": "original",
-      "ok": true,
-      "listings": 76,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 81.4
-    },
-    {
-      "source": "greenhouse",
-      "board": "zscaler",
-      "employer": "Zscaler",
-      "origin": "original",
-      "ok": true,
-      "listings": 320,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 82.7
-    },
-    {
-      "source": "greenhouse",
-      "board": "zuora",
-      "employer": "Zuora",
-      "origin": "original",
+      "source": "lever",
+      "board": "plus-2",
+      "employer": "PlusAI",
+      "origin": "public directory",
       "ok": true,
       "listings": 42,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 83.9
+      "duration_seconds": 3.8
     },
     {
-      "source": "lever",
-      "board": "allegiantair",
-      "employer": "Allegiant Air",
-      "origin": "original",
+      "source": "smartrecruiters",
+      "board": "ERPAnalysts1",
+      "employer": "ERPA",
+      "origin": "public directory",
       "ok": true,
-      "listings": 55,
+      "listings": 1,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 2.8
+      "duration_seconds": 2.2
     },
     {
-      "source": "lever",
-      "board": "belvederetrading",
-      "employer": "Belvedere Trading",
-      "origin": "original",
+      "source": "smartrecruiters",
+      "board": "AccentureFederalServices",
+      "employer": "Accenture",
+      "origin": "public directory",
       "ok": true,
-      "listings": 9,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 4.2
-    },
-    {
-      "source": "lever",
-      "board": "hive",
-      "employer": "Hive",
-      "origin": "original",
-      "ok": true,
-      "listings": 76,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 5.7
-    },
-    {
-      "source": "lever",
-      "board": "includedhealth",
-      "employer": "Included Health",
-      "origin": "original",
-      "ok": true,
-      "listings": 23,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 7.1
-    },
-    {
-      "source": "lever",
-      "board": "jumpcloud",
-      "employer": "JumpCloud",
-      "origin": "original",
-      "ok": true,
-      "listings": 29,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 8.6
-    },
-    {
-      "source": "lever",
-      "board": "matchgroup",
-      "employer": "Match Group",
-      "origin": "original",
-      "ok": true,
-      "listings": 65,
+      "listings": 3,
       "failure": null,
       "detail_errors": {},
       "duration_seconds": 10.5
     },
     {
-      "source": "lever",
-      "board": "palantir",
-      "employer": "Palantir",
-      "origin": "original",
+      "source": "smartrecruiters",
+      "board": "DunnSolutionsGroup",
+      "employer": "Dunn Solutions Group",
+      "origin": "public directory",
       "ok": true,
-      "listings": 315,
+      "listings": 4,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 12.2
+      "duration_seconds": 13.2
     },
     {
-      "source": "lever",
-      "board": "sysdig",
-      "employer": "Sysdig",
-      "origin": "original",
+      "source": "smartrecruiters",
+      "board": "SiglaLLC",
+      "employer": "Sigla",
+      "origin": "public directory",
       "ok": true,
-      "listings": 43,
+      "listings": 1,
+      "failure": null,
+      "detail_errors": {},
+      "duration_seconds": 6.4
+    },
+    {
+      "source": "greenhouse",
+      "board": "relativity",
+      "employer": "Relativity Space",
+      "origin": "public directory",
+      "ok": true,
+      "listings": 342,
       "failure": null,
       "detail_errors": {},
       "duration_seconds": 13.7
     },
     {
-      "source": "lever",
-      "board": "theathletic",
-      "employer": "The Athletic",
-      "origin": "original",
+      "source": "greenhouse",
+      "board": "trueanomalyinc",
+      "employer": "True Anomaly",
+      "origin": "public directory",
       "ok": true,
-      "listings": 7,
+      "listings": 194,
       "failure": null,
       "detail_errors": {},
       "duration_seconds": 15.0
     },
     {
-      "source": "lever",
-      "board": "veeva",
-      "employer": "Veeva Systems",
-      "origin": "original",
-      "ok": true,
-      "listings": 869,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 23.4
-    },
-    {
-      "source": "lever",
-      "board": "wealthfront",
-      "employer": "Wealthfront",
-      "origin": "original",
-      "ok": true,
-      "listings": 12,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 24.7
-    },
-    {
-      "source": "lever",
-      "board": "zoox",
-      "employer": "Zoox",
-      "origin": "original",
-      "ok": true,
-      "listings": 286,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 26.3
-    },
-    {
-      "source": "workday",
-      "board": "ucar.wd5.myworkdayjobs.com/UCAR_Careers",
-      "employer": "UCAR",
-      "origin": "startup",
-      "ok": true,
-      "listings": 18,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 33.8
-    },
-    {
-      "source": "oracle",
-      "board": "utulsa-ibvjjb.fa.ocs.oraclecloud.com/CX_1",
-      "employer": "University of Tulsa",
-      "origin": "startup",
-      "ok": true,
-      "listings": 20,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 2.5
-    },
-    {
-      "source": "icims",
-      "board": "careers-cotiviti.icims.com",
-      "employer": "Cotiviti",
-      "origin": "startup",
-      "ok": false,
-      "listings": 0,
-      "failure": "URLError",
-      "detail_errors": {},
-      "duration_seconds": 0.4
-    },
-    {
-      "source": "smartrecruiters",
-      "board": "CityAndCountyOfSanFrancisco1",
-      "employer": "City and County of San Francisco",
-      "origin": "startup",
-      "ok": true,
-      "listings": 1,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 1.4
-    },
-    {
-      "source": "icims",
-      "board": "careers-sri.icims.com",
-      "employer": "SRI International",
-      "origin": "USCIS + directory",
-      "ok": false,
-      "listings": 0,
-      "failure": "URLError",
-      "detail_errors": {},
-      "duration_seconds": 0.4
-    },
-    {
-      "source": "workday",
-      "board": "columbiasportswearcompany.wd5.myworkdayjobs.com/CSC_Careers",
-      "employer": "Columbia Sportswear Company",
-      "origin": "USCIS + directory",
-      "ok": true,
-      "listings": 20,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 22.1
-    },
-    {
-      "source": "workday",
-      "board": "cat.wd5.myworkdayjobs.com/CaterpillarCareers",
-      "employer": "Caterpillar Inc.",
-      "origin": "USCIS + directory",
-      "ok": true,
-      "listings": 20,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 24.3
-    },
-    {
-      "source": "workday",
-      "board": "columbiasportswearcompany.wd5.myworkdayjobs.com/Columbia_Career_Site",
-      "employer": "Columbia Sportswear Company",
-      "origin": "USCIS + directory",
-      "ok": true,
-      "listings": 20,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 36.0
-    },
-    {
-      "source": "workday",
-      "board": "umiami.wd1.myworkdayjobs.com/UMCareerStaff",
-      "employer": "University of Miami",
-      "origin": "USCIS + directory",
-      "ok": true,
-      "listings": 20,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 26.6
-    },
-    {
-      "source": "workday",
-      "board": "aamc.wd5.myworkdayjobs.com/aamc",
-      "employer": "Association of American Medical Colleges",
-      "origin": "USCIS + directory",
-      "ok": true,
-      "listings": 9,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 18.1
-    },
-    {
-      "source": "workday",
-      "board": "cmu.wd5.myworkdayjobs.com/cmu",
-      "employer": "Carnegie Mellon University",
-      "origin": "USCIS + directory",
-      "ok": false,
-      "listings": 0,
-      "failure": "HTTP 422",
-      "detail_errors": {},
-      "duration_seconds": 9.7
-    },
-    {
-      "source": "ashby",
-      "board": "cogent-security",
-      "employer": "Cogent Security",
+      "source": "greenhouse",
+      "board": "mw-tech-grad",
+      "employer": "Marshall Wace",
       "origin": "public directory",
       "ok": true,
-      "listings": 55,
+      "listings": 3,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 39.6
-    },
-    {
-      "source": "workday",
-      "board": "genpt.wd1.myworkdayjobs.com/Careers",
-      "employer": "Genuine Parts Company",
-      "origin": "USCIS + directory",
-      "ok": true,
-      "listings": 20,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 28.3
-    },
-    {
-      "source": "workday",
-      "board": "kla.wd1.myworkdayjobs.com/search",
-      "employer": "KLA Corporation",
-      "origin": "USCIS + directory",
-      "ok": true,
-      "listings": 20,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 30.2
-    },
-    {
-      "source": "workday",
-      "board": "fmr.wd1.myworkdayjobs.com/fidelitycareers",
-      "employer": "Fidelity Investments",
-      "origin": "USCIS + directory",
-      "ok": true,
-      "listings": 20,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 32.3
+      "duration_seconds": 16.1
     },
     {
       "source": "lever",
-      "board": "synergyecp",
-      "employer": "Synergy ECP",
+      "board": "glsllc",
+      "employer": "Global Lending Services",
       "origin": "public directory",
       "ok": true,
-      "listings": 48,
+      "listings": 43,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 27.8
+      "duration_seconds": 5.0
     },
     {
       "source": "lever",
-      "board": "shyftlabs",
-      "employer": "ShyftLabs",
+      "board": "crestoperations",
+      "employer": "Crest Industries",
       "origin": "public directory",
       "ok": true,
-      "listings": 23,
+      "listings": 106,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 29.2
+      "duration_seconds": 7.3
     },
     {
-      "source": "ashby",
-      "board": "makai-labs",
-      "employer": "Makai Labs",
+      "source": "greenhouse",
+      "board": "gingerlabsinc",
+      "employer": "Notability",
+      "origin": "public directory",
+      "ok": true,
+      "listings": 2,
+      "failure": null,
+      "detail_errors": {},
+      "duration_seconds": 17.3
+    },
+    {
+      "source": "lever",
+      "board": "wisdomtree",
+      "employer": "WisdomTree",
       "origin": "public directory",
       "ok": true,
       "listings": 5,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 40.8
-    },
-    {
-      "source": "ashby",
-      "board": "julius",
-      "employer": "Julius AI",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 6,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 42.0
+      "duration_seconds": 8.4
     },
     {
       "source": "lever",
-      "board": "lumotive",
-      "employer": "Lumotive",
+      "board": "humble-robotics",
+      "employer": "Humble Robotics",
       "origin": "public directory",
       "ok": true,
-      "listings": 14,
+      "listings": 20,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 30.6
+      "duration_seconds": 19.4
     },
     {
       "source": "lever",
-      "board": "field-ai",
-      "employer": "Field AI",
+      "board": "wintermute-trading",
+      "employer": "Wintermute",
       "origin": "public directory",
       "ok": true,
-      "listings": 68,
+      "listings": 21,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 32.5
+      "duration_seconds": 20.8
     },
     {
-      "source": "icims",
-      "board": "careers-usu.icims.com",
-      "employer": "Utah State University",
-      "origin": "USCIS + directory",
-      "ok": false,
-      "listings": 0,
-      "failure": "URLError",
-      "detail_errors": {},
-      "duration_seconds": 0.4
-    },
-    {
-      "source": "icims",
-      "board": "careers-gdeb.icims.com",
-      "employer": "General Dynamics",
-      "origin": "public directory",
-      "ok": false,
-      "listings": 0,
-      "failure": "URLError",
-      "detail_errors": {},
-      "duration_seconds": 0.4
-    },
-    {
-      "source": "greenhouse",
-      "board": "spacex",
-      "employer": "SpaceX",
+      "source": "lever",
+      "board": "kitware",
+      "employer": "Kitware",
       "origin": "public directory",
       "ok": true,
-      "listings": 3636,
+      "listings": 16,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 86.6
+      "duration_seconds": 22.0
     },
     {
-      "source": "greenhouse",
-      "board": "virtu",
-      "employer": "Virtu Financial",
+      "source": "lever",
+      "board": "erg",
+      "employer": "Eastern Research Group",
       "origin": "public directory",
       "ok": true,
-      "listings": 41,
+      "listings": 47,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 87.4
+      "duration_seconds": 23.1
     },
     {
-      "source": "greenhouse",
-      "board": "transmarketgroup",
-      "employer": "TransMarket Group",
+      "source": "lever",
+      "board": "schmidt-entities",
+      "employer": "Schmidt Sciences",
       "origin": "public directory",
       "ok": true,
-      "listings": 17,
+      "listings": 21,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 88.6
+      "duration_seconds": 24.3
     },
     {
       "source": "oracle",
-      "board": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
-      "employer": "Nokia",
+      "board": "fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
+      "employer": "TriNet",
+      "origin": "public directory",
+      "ok": true,
+      "listings": 20,
+      "failure": null,
+      "detail_errors": {},
+      "duration_seconds": 2.4
+    },
+    {
+      "source": "oracle",
+      "board": "fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
+      "employer": "eClerx",
       "origin": "public directory",
       "ok": true,
       "listings": 20,
@@ -1596,493 +722,140 @@
       "duration_seconds": 3.0
     },
     {
-      "source": "smartrecruiters",
-      "board": "TTP1",
-      "employer": "TTP",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 2,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 7.1
-    },
-    {
       "source": "oracle",
-      "board": "fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/CX_2",
-      "employer": "EXL",
+      "board": "fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001",
+      "employer": "Chubb",
       "origin": "public directory",
       "ok": true,
       "listings": 20,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 2.8
-    },
-    {
-      "source": "greenhouse",
-      "board": "evolver",
-      "employer": "Evolver",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 15,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 89.8
-    },
-    {
-      "source": "ashby",
-      "board": "marianaminerals",
-      "employer": "Mariana Minerals",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 95,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 43.2
-    },
-    {
-      "source": "greenhouse",
-      "board": "innodatainc",
-      "employer": "Innodata",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 125,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 91.0
-    },
-    {
-      "source": "greenhouse",
-      "board": "andurilindustries",
-      "employer": "Anduril",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 2649,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 93.8
-    },
-    {
-      "source": "ashby",
-      "board": "people-culture-talent",
-      "employer": "People Culture Talent",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 6,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 44.4
-    },
-    {
-      "source": "greenhouse",
-      "board": "americaninstitutesforresearch",
-      "employer": "American Institutes for Research",
-      "origin": "USCIS + directory",
-      "ok": true,
-      "listings": 27,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 94.6
-    },
-    {
-      "source": "lever",
-      "board": "agile-defense",
-      "employer": "Agile Defense",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 160,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 35.6
-    },
-    {
-      "source": "lever",
-      "board": "hatchit",
-      "employer": "Hatch IT",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 28,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 37.0
-    },
-    {
-      "source": "ashby",
-      "board": "cylake-inc",
-      "employer": "Cylake",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 16,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 45.6
-    },
-    {
-      "source": "greenhouse",
-      "board": "jumio",
-      "employer": "Jumio",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 12,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 95.9
-    },
-    {
-      "source": "ashby",
-      "board": "meticulous",
-      "employer": "Meticulous",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 6,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 46.8
-    },
-    {
-      "source": "ashby",
-      "board": "saronic",
-      "employer": "Saronic",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 347,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 48.0
-    },
-    {
-      "source": "greenhouse",
-      "board": "pathrobotics",
-      "employer": "Path Robotics",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 88,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 97.1
-    },
-    {
-      "source": "ashby",
-      "board": "moab",
-      "employer": "Moab",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 7,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 49.2
-    },
-    {
-      "source": "ashby",
-      "board": "Preference-Model",
-      "employer": "Preference Model",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 5,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 50.4
-    },
-    {
-      "source": "greenhouse",
-      "board": "headlandstechnologiesllc",
-      "employer": "Headlands Tech Holdings",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 8,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 98.3
-    },
-    {
-      "source": "lever",
-      "board": "salesdemo-jr",
-      "employer": "Parkdepot",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 21,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 38.5
-    },
-    {
-      "source": "ashby",
-      "board": "cerebras",
-      "employer": "Cerebras",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 109,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 51.6
-    },
-    {
-      "source": "ashby",
-      "board": "quantcast",
-      "employer": "Quantcast",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 17,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 52.8
-    },
-    {
-      "source": "lever",
-      "board": "revenueanalytics",
-      "employer": "Revenue Analytics",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 2,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 39.8
-    },
-    {
-      "source": "lever",
-      "board": "weloglobal",
-      "employer": "Welo Global",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 419,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 42.2
-    },
-    {
-      "source": "ashby",
-      "board": "pylon-labs",
-      "employer": "Pylon",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 11,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 54.0
-    },
-    {
-      "source": "greenhouse",
-      "board": "thealleninstitute",
-      "employer": "The Allen Institute for AI",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 21,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 99.5
+      "duration_seconds": 2.9
     },
     {
       "source": "oracle",
-      "board": "tulane-ibqejb.fa.ocs.oraclecloud.com/CX_1",
-      "employer": "Tulane University",
-      "origin": "USCIS + directory",
-      "ok": true,
-      "listings": 20,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 2.7
-    },
-    {
-      "source": "greenhouse",
-      "board": "drweng",
-      "employer": "DRW",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 138,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 100.9
-    },
-    {
-      "source": "greenhouse",
-      "board": "fiveringsllc",
-      "employer": "Five Rings Capital",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 22,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 102.0
-    },
-    {
-      "source": "greenhouse",
-      "board": "instalilyai",
-      "employer": "InstaLILY",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 22,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 103.2
-    },
-    {
-      "source": "ashby",
-      "board": "faros-ai",
-      "employer": "Faros AI",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 11,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 55.1
-    },
-    {
-      "source": "lever",
-      "board": "artera-2",
-      "employer": "Artera",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 13,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 44.0
-    },
-    {
-      "source": "smartrecruiters",
-      "board": "9to9SoftwareSolutionsLLC",
-      "employer": "9to9 Software Solutions",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 6,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 13.7
-    },
-    {
-      "source": "smartrecruiters",
-      "board": "SymphonyCorp1",
-      "employer": "Symphony",
-      "origin": "public directory",
-      "ok": true,
-      "listings": 1,
-      "failure": null,
-      "detail_errors": {},
-      "duration_seconds": 5.8
-    },
-    {
-      "source": "oracle",
-      "board": "fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/CSXCareers",
-      "employer": "CSX",
+      "board": "fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/ULSolutionsCareers",
+      "employer": "UL Solutions",
       "origin": "public directory",
       "ok": true,
       "listings": 20,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 2.6
+      "duration_seconds": 2.3
     },
     {
       "source": "oracle",
-      "board": "fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
-      "employer": "Mayo Clinic",
-      "origin": "USCIS + directory",
-      "ok": true,
-      "listings": 20,
-      "failure": null,
+      "board": "jpmc.fa.oraclecloud.com/CX_1001",
+      "employer": "JP Morgan Chase",
+      "origin": "public directory",
+      "ok": false,
+      "listings": 0,
+      "failure": "HTTP 302",
       "detail_errors": {},
-      "duration_seconds": 3.1
+      "duration_seconds": 0.3
     },
     {
       "source": "oracle",
-      "board": "iaziqy.fa.ocs.oraclecloud.com/CX_1",
-      "employer": "Uber",
+      "board": "iazuqy.fa.ocs.oraclecloud.com/CX_1",
+      "employer": "UCSF",
       "origin": "public directory",
       "ok": true,
       "listings": 20,
       "failure": null,
       "detail_errors": {},
-      "duration_seconds": 3.4
+      "duration_seconds": 3.7
+    },
+    {
+      "source": "oracle",
+      "board": "fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
+      "employer": "Cummins",
+      "origin": "public directory",
+      "ok": true,
+      "listings": 20,
+      "failure": null,
+      "detail_errors": {},
+      "duration_seconds": 6.6
     }
   ],
   "http_by_host": {
-    "www.uscis.gov": {
+    "careers-foley.icims.com": {
+      "URLError": 1
+    },
+    "careers-markon.icims.com": {
+      "URLError": 1
+    },
+    "careers-sig.icims.com": {
+      "URLError": 1
+    },
+    "careers-peraton.icims.com": {
+      "URLError": 1
+    },
+    "fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com": {
+      "404": 1,
+      "ok": 1
+    },
+    "fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com": {
+      "404": 1,
+      "ok": 1
+    },
+    "fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com": {
+      "404": 1,
+      "ok": 1
+    },
+    "fa-eups-saasfaprod1.fa.ocs.oraclecloud.com": {
+      "404": 1,
+      "ok": 1
+    },
+    "jpmc.fa.oraclecloud.com": {
+      "302": 1
+    },
+    "iazuqy.fa.ocs.oraclecloud.com": {
+      "404": 1,
       "ok": 2
     },
-    "raw.githubusercontent.com": {
+    "fa-espx-saasfaprod1.fa.ocs.oraclecloud.com": {
       "404": 1,
-      "ok": 1
+      "ok": 4
     },
-    "index.commoncrawl.org": {
-      "ok": 1,
-      "504": 1
-    },
-    "aamc.wd5.myworkdayjobs.com": {
-      "ok": 3
-    },
-    "api.ashbyhq.com": {
-      "ok": 47
+    "axos.wd5.myworkdayjobs.com": {
+      "429": 1
     },
     "boards-api.greenhouse.io": {
-      "ok": 80
+      "ok": 15
+    },
+    "api.ashbyhq.com": {
+      "ok": 14
     },
     "api.lever.co": {
-      "ok": 23
-    },
-    "utulsa-ibvjjb.fa.ocs.oraclecloud.com": {
-      "404": 1,
-      "ok": 1
-    },
-    "careers-cotiviti.icims.com": {
-      "URLError": 1
+      "ok": 11
     },
     "jobs.smartrecruiters.com": {
       "404": 1,
-      "ok": 10
+      "ok": 9
     },
-    "careers-sri.icims.com": {
-      "URLError": 1
+    "highmarkhealth.wd1.myworkdayjobs.com": {
+      "429": 1
     },
-    "careers-usu.icims.com": {
-      "URLError": 1
-    },
-    "careers-gdeb.icims.com": {
-      "URLError": 1
-    },
-    "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com": {
-      "404": 1,
-      "ok": 1
-    },
-    "fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com": {
-      "404": 1,
-      "ok": 1
-    },
-    "tulane-ibqejb.fa.ocs.oraclecloud.com": {
-      "404": 1,
-      "ok": 1
-    },
-    "fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com": {
-      "404": 1,
-      "ok": 1
-    },
-    "fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com": {
-      "404": 1,
-      "ok": 1
-    },
-    "iaziqy.fa.ocs.oraclecloud.com": {
-      "404": 1,
-      "ok": 1
-    },
-    "ucar.wd5.myworkdayjobs.com": {
-      "ok": 3
-    },
-    "columbiasportswearcompany.wd5.myworkdayjobs.com": {
-      "ok": 3
-    },
-    "cat.wd5.myworkdayjobs.com": {
+    "texascapitalbank.wd12.myworkdayjobs.com": {
       "ok": 2
     },
-    "umiami.wd1.myworkdayjobs.com": {
-      "ok": 2
+    "usc.wd5.myworkdayjobs.com": {
+      "429": 1
     },
-    "cmu.wd5.myworkdayjobs.com": {
-      "422": 1
+    "ucf.wd1.myworkdayjobs.com": {
+      "429": 1
     },
-    "genpt.wd1.myworkdayjobs.com": {
-      "ok": 2
+    "byu.wd1.myworkdayjobs.com": {
+      "429": 1
+    },
+    "american.wd1.myworkdayjobs.com": {
+      "429": 1
+    },
+    "mjhlifesciences.wd1.myworkdayjobs.com": {
+      "429": 1
     },
     "kla.wd1.myworkdayjobs.com": {
-      "ok": 2
-    },
-    "fmr.wd1.myworkdayjobs.com": {
-      "ok": 2
+      "429": 1
     }
   }
 }

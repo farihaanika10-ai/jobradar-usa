@@ -1,31 +1,469 @@
 [
   {
-    "source": "greenhouse",
-    "slug": "relativity",
-    "title": "System Administrator II",
-    "location": "Stennis Space Center, Mississippi, United States",
-    "url": "https://boards.greenhouse.io/relativity/jobs/8944931002?gh_jid=8944931002",
-    "date": "2026-11-16",
-    "pay": "$86,000 \u2014 $128,000",
+    "source": "ashby",
+    "slug": "openai",
+    "title": "Technical Intelligence Analyst, Data",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/openai/782b0e3d-7ad3-46c9-98e2-d12af7710083",
+    "date": "2026-12-23",
+    "pay": "$153K - $170K",
     "keys": [
-      "37a8736f491d41f07abe0b02802a34f39446f710c03db13f9ee2f79653aca1b0",
-      "0c432c6260bc2fc81287e318561a47617588f03c5e79c68615de6bebf445b7bb"
+      "7b87b46f0c0e1df09a606e5afbdc7ca4637d73f5f8cd9ba2b9910923f17771e9"
+    ],
+    "fresh": true,
+    "recent": true,
+    "years": null,
+    "preferred": null,
+    "skills": [
+      "sql",
+      "python"
+    ],
+    "score": 5,
+    "name": "OpenAI",
+    "education": null,
+    "sponsorship": "Not stated",
+    "date_basis": "published",
+    "status": "seen",
+    "first_seen": 1798239196.775568,
+    "latency": 178761.68
+  },
+  {
+    "source": "greenhouse",
+    "slug": "reddit",
+    "title": "Analytics Engineer",
+    "location": "Remote - United States",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
+    "date": "2026-10-14",
+    "pay": "$164,200 \u2014 $229,990",
+    "keys": [
+      "1e80d18493454af43e48fc6ca05ee76d0b5f9cadf5ead9902a300660b9c3c5f1",
+      "ff7255814e3124d1de7e7aa4bcbc6fcec68200ad9ba39f8bd46260571d3f68bc"
     ],
     "fresh": false,
     "recent": false,
     "years": 3,
     "preferred": null,
     "skills": [
-      "linux",
-      "performance tuning"
+      "sql",
+      "python",
+      "etl",
+      "data quality",
+      "reporting"
     ],
-    "score": 6,
-    "name": "Relativity Space",
+    "score": 10,
+    "name": "Reddit",
+    "uscis_name": "REDDIT INC",
+    "approvals": 40,
     "education": null,
     "sponsorship": "Not stated",
     "date_basis": "published",
     "status": "report_only",
-    "first_seen": 1798239803.911835,
-    "latency": 3382309.91
+    "first_seen": 1798239231.559133,
+    "latency": 6223835.56
+  },
+  {
+    "source": "greenhouse",
+    "slug": "robinhood",
+    "title": "Analytics Engineer, Finance & Strategy",
+    "location": "Menlo Park, CA",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8464636?gh_jid=8464636",
+    "date": "2026-12-21",
+    "pay": "$154,000 \u2014 $181,000 (one of multiple ranges)",
+    "keys": [
+      "e0a79c92a4d43586b442995e29a7d080764c1fc9c2c4bc49eebf095474613b5e",
+      "8f0464f1a3873a5c64dc7cec1e8b7aab19e54704dbb89baf73155b3a362c744c"
+    ],
+    "fresh": false,
+    "recent": true,
+    "years": 3,
+    "preferred": null,
+    "skills": [
+      "sql",
+      "python",
+      "etl",
+      "reporting"
+    ],
+    "score": 9,
+    "name": "Robinhood",
+    "uscis_name": "ROBINHOOD MARKETS INC",
+    "approvals": 37,
+    "education": null,
+    "sponsorship": "Not stated",
+    "date_basis": "published",
+    "status": "seen",
+    "first_seen": 1798239234.147119,
+    "latency": 358488.15
+  },
+  {
+    "source": "lever",
+    "slug": "palantir",
+    "title": "Data Engineer - Talent Acquisition Operations",
+    "location": "New York, NY",
+    "url": "https://jobs.lever.co/palantir/1b690123-1766-4e75-a0ef-0f58afa864b4",
+    "date": "2026-10-07",
+    "pay": "$100,000 - $145,000/year",
+    "keys": [
+      "94a30036a79c04cdcb1ec0ff337e60bd54f9c6719e1bd694bf0c8e1be91f599e"
+    ],
+    "fresh": false,
+    "recent": false,
+    "years": 1,
+    "preferred": null,
+    "skills": [
+      "sql",
+      "python",
+      "data quality",
+      "reporting"
+    ],
+    "score": 9,
+    "name": "Palantir",
+    "uscis_name": "PALANTIR TECHNOLOGIES INC",
+    "approvals": 24,
+    "education": null,
+    "sponsorship": "Not stated",
+    "date_basis": "created",
+    "status": "seen",
+    "first_seen": 1798239185.856844,
+    "latency": null
+  },
+  {
+    "source": "ashby",
+    "slug": "snowflake",
+    "title": "Software Engineer - Database Engineering",
+    "location": "US-CA-Menlo Park",
+    "url": "https://jobs.ashbyhq.com/snowflake/db1375f0-ea5d-404a-b640-259f94dbc995",
+    "date": "2026-07-28",
+    "pay": "$160K - $230K",
+    "keys": [
+      "d1cb6c27718d1b4bf53231ddb8767041d1a4687e8b367a1f1c23a7354ddaa312"
+    ],
+    "fresh": false,
+    "recent": false,
+    "years": 2,
+    "preferred": null,
+    "skills": [
+      "mysql",
+      "postgresql",
+      "sql",
+      "linux"
+    ],
+    "score": 9,
+    "name": "Snowflake",
+    "uscis_name": "SNOWFLAKE INC",
+    "approvals": 110,
+    "education": null,
+    "sponsorship": "Not stated",
+    "date_basis": "published",
+    "status": "report_only",
+    "first_seen": 1798239207.381351,
+    "latency": 12961960.35
+  },
+  {
+    "source": "greenhouse",
+    "slug": "robinhood",
+    "title": "Analytics Engineer, Platforms Data Science",
+    "location": "Menlo Park, CA",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8502582?gh_jid=8502582",
+    "date": "2026-12-22",
+    "pay": "$154,000 \u2014 $181,000 (one of multiple ranges)",
+    "keys": [
+      "7eabc1240059b0f0994f13ebc7dafb5f2810bc993359536c6de5b20801776278",
+      "069d471f35c89ca9ec68aa7ad7e31f607a73ef3f047b6c5b7912e1431b4b80ae"
+    ],
+    "fresh": false,
+    "recent": true,
+    "years": 3,
+    "preferred": null,
+    "skills": [
+      "sql",
+      "python",
+      "reporting"
+    ],
+    "score": 8,
+    "name": "Robinhood",
+    "uscis_name": "ROBINHOOD MARKETS INC",
+    "approvals": 37,
+    "education": null,
+    "sponsorship": "Not stated",
+    "date_basis": "published",
+    "status": "seen",
+    "first_seen": 1798239234.147119,
+    "latency": 258783.15
+  },
+  {
+    "source": "greenhouse",
+    "slug": "discord",
+    "title": "Data Engineer",
+    "location": "San Francisco Bay Area",
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8942144002",
+    "date": "2026-11-26",
+    "pay": "$160,000 \u2014 $200,000",
+    "keys": [
+      "cd1172187edcb6824a0beba9f2d4e0b3912f045e947dfbde86ef932bf266a403",
+      "01473f89225c81b0050fd5e6292e422b0817e7b818d5eddc57c254c49126f6d5"
+    ],
+    "fresh": false,
+    "recent": false,
+    "years": 2,
+    "preferred": null,
+    "skills": [
+      "sql",
+      "python",
+      "data quality"
+    ],
+    "score": 8,
+    "name": "Discord",
+    "uscis_name": "DISCORD INC",
+    "approvals": 6,
+    "education": null,
+    "sponsorship": "Not stated",
+    "date_basis": "published",
+    "status": "seen",
+    "first_seen": 1798239200.091998,
+    "latency": 2583576.09
+  },
+  {
+    "source": "ashby",
+    "slug": "plaid",
+    "title": "Data Engineer",
+    "location": "San Francisco HQ",
+    "url": "https://jobs.ashbyhq.com/plaid/fe58a130-5893-48fe-9557-663e0753f6a7",
+    "date": "2026-10-30",
+    "pay": "$176.4K - $210K",
+    "keys": [
+      "5458b0e5cd81cfa879322f9603efaef816faded9fd3992ebb63663f2a5a58112"
+    ],
+    "fresh": false,
+    "recent": false,
+    "years": 2,
+    "preferred": null,
+    "skills": [
+      "sql",
+      "python",
+      "data quality"
+    ],
+    "score": 8,
+    "name": "Plaid",
+    "uscis_name": "PLAID INC",
+    "approvals": 9,
+    "education": null,
+    "sponsorship": "Not stated",
+    "date_basis": "published",
+    "status": "report_only",
+    "first_seen": 1798239200.267169,
+    "latency": 4861604.79
+  },
+  {
+    "source": "ashby",
+    "slug": "snowflake",
+    "title": "Software Engineer - Postgres",
+    "location": "US-CA-Menlo Park",
+    "url": "https://jobs.ashbyhq.com/snowflake/6e96b818-2350-4601-8bdd-7ddd6c4a5f6d",
+    "date": "2026-09-25",
+    "pay": "$160K - $230K",
+    "keys": [
+      "e69992c97505f0021f12ea8325c73daab00eb8b88ea4dca5babbf892d29c7831"
+    ],
+    "fresh": false,
+    "recent": false,
+    "years": 2,
+    "preferred": null,
+    "skills": [
+      "postgresql",
+      "python",
+      "rbac"
+    ],
+    "score": 8,
+    "name": "Snowflake",
+    "uscis_name": "SNOWFLAKE INC",
+    "approvals": 110,
+    "education": null,
+    "sponsorship": "Not stated",
+    "date_basis": "published",
+    "status": "report_only",
+    "first_seen": 1798239207.381351,
+    "latency": 7863053.54
+  },
+  {
+    "source": "ashby",
+    "slug": "ashby",
+    "title": "Data Engineer",
+    "location": "Remote - US",
+    "url": "https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+    "date": "2026-12-21",
+    "pay": "$180K - $240K",
+    "keys": [
+      "129adcc8c127553bc083e08faec32b0e985da2dbf1128eb44904c69e4afdc780"
+    ],
+    "fresh": false,
+    "recent": true,
+    "years": null,
+    "preferred": null,
+    "skills": [
+      "postgresql",
+      "sql",
+      "python",
+      "etl",
+      "reporting"
+    ],
+    "score": 8,
+    "name": "Ashby",
+    "education": null,
+    "sponsorship": "Not stated",
+    "date_basis": "published",
+    "status": "report_only",
+    "first_seen": 1798239176.307943,
+    "latency": 341670.2
+  },
+  {
+    "source": "ashby",
+    "slug": "lovable",
+    "title": "Analytics Engineer",
+    "location": "Boston",
+    "url": "https://jobs.ashbyhq.com/lovable/d92292d5-a9f5-4637-9d86-77e95bf66970",
+    "date": "2026-12-07",
+    "pay": "$141.5K - $192K",
+    "keys": [
+      "3e1cee4d412f1a5e4cf6da4bba50fa8e4b4774a07fad8f6152e5c8a2bc7ccd33"
+    ],
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": null,
+    "skills": [
+      "sql",
+      "python",
+      "etl",
+      "data quality",
+      "reporting"
+    ],
+    "score": 8,
+    "name": "Lovable",
+    "education": null,
+    "sponsorship": "Not stated",
+    "date_basis": "published",
+    "status": "report_only",
+    "first_seen": 1798239192.891904,
+    "latency": 1570070.95
+  },
+  {
+    "source": "ashby",
+    "slug": "solace",
+    "title": "Data Engineer",
+    "location": "United States",
+    "url": "https://jobs.ashbyhq.com/Solace/c1dbfca6-6b0e-47a5-a161-2412af9cdaf3",
+    "date": "2026-12-07",
+    "pay": "$145K - $195K",
+    "keys": [
+      "10034b3e6e540d2662311035acc7908479564c5d8ad4f810d6e07f82ee61466f"
+    ],
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": null,
+    "skills": [
+      "postgresql",
+      "sql",
+      "python",
+      "rbac",
+      "data quality"
+    ],
+    "score": 8,
+    "name": "Solace Health",
+    "education": null,
+    "sponsorship": "Not stated",
+    "date_basis": "published",
+    "status": "report_only",
+    "first_seen": 1798241161.177764,
+    "latency": 1559304.79
+  },
+  {
+    "source": "ashby",
+    "slug": "modal",
+    "title": "Analytics Engineer",
+    "location": "New York",
+    "url": "https://jobs.ashbyhq.com/modal/a518f2cd-e0c7-4105-9004-d7971f7b1daf",
+    "date": "2026-09-23",
+    "pay": "$150K - $250K",
+    "keys": [
+      "a5f78ee644962ab36821dbe873f42291e9c7a0211cc158508b79a255a43b9d58"
+    ],
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": null,
+    "skills": [
+      "sql",
+      "python",
+      "reporting"
+    ],
+    "score": 6,
+    "name": "Modal",
+    "education": null,
+    "sponsorship": "Not stated",
+    "date_basis": "published",
+    "status": "report_only",
+    "first_seen": 1798239194.046344,
+    "latency": 8049828.75
+  },
+  {
+    "source": "ashby",
+    "slug": "openai",
+    "title": "Data Engineer, People Innovation Labs",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62",
+    "date": "2026-12-14",
+    "pay": "$266K - $385K",
+    "keys": [
+      "5600c1bba9810a89ff53efb4431bd3d579c6f60f97da1d5c7a83abe989966c34"
+    ],
+    "fresh": false,
+    "recent": true,
+    "years": null,
+    "preferred": null,
+    "skills": [
+      "python",
+      "data quality"
+    ],
+    "score": 5,
+    "name": "OpenAI",
+    "education": null,
+    "sponsorship": "Not stated",
+    "date_basis": "published",
+    "status": "seen",
+    "first_seen": 1798239196.775568,
+    "latency": 972965.39
+  },
+  {
+    "source": "ashby",
+    "slug": "snowflake",
+    "title": "Analytics Engineer",
+    "location": "US-CA-Dublin",
+    "url": "https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a",
+    "date": "2026-12-09",
+    "pay": "$157K - $236K",
+    "keys": [
+      "341230b941c676772bb36380e22b4c4145f86bb52597d0ca304369c685f6edd7"
+    ],
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": null,
+    "skills": [
+      "sql",
+      "python",
+      "data quality",
+      "reporting"
+    ],
+    "score": 5,
+    "name": "Snowflake",
+    "uscis_name": "SNOWFLAKE INC",
+    "approvals": 110,
+    "education": null,
+    "sponsorship": "Not stated",
+    "date_basis": "published",
+    "status": "report_only",
+    "first_seen": 1798239207.381351,
+    "latency": 1461221.37
   }
 ]

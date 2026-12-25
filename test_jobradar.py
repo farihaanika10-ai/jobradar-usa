@@ -67,6 +67,22 @@ class Screening(unittest.TestCase):
         self.assertIsNone(candidate(location={"name": "Toronto, Canada"}))
         self.assertIsNone(candidate(absolute_url="javascript:bad()"))
 
+    def test_numbered_eligibility_conditions(self):
+        for rule in ("Applicant must be a (i) U.S. citizen or national, (ii) permanent resident.",
+                     "Applicants must be one of the following:\n1. A US person or 2. an authorized resident.",
+                     "Must be (a) a U.S. citizen or (b) eligible for export authorization."):
+            with self.subTest(rule=rule):
+                self.assertIsNone(candidate(content="Build data pipelines with SQL and Python. " + rule))
+        self.assertIsNotNone(candidate(content="Build data pipelines with SQL and Python. "
+                                               "Experience with ITAR reporting preferred."))
+
+    def test_clearance_or_sponsorship_in_title(self):
+        for title in ("System Administrator (Active Clearance), Intelligence Systems",
+                      "Data Engineer - Active DoD Secret Clearance",
+                      "Data Analyst - Clearance Required", "SQL Developer - No Visa Sponsorship"):
+            self.assertIsNone(candidate(title=title),title)
+        self.assertIsNotNone(candidate(title="Data Engineer - No Clearance Needed"))
+
     def test_ashby_secondary_location_and_salary(self):
         row = dict(title="Database Administrator", id="A", location="Toronto",
                    address={"postalAddress": {"addressCountry": "Canada"}},

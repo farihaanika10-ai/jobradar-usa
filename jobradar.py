@@ -42,6 +42,9 @@ US = re.compile(
     r"VT|VA|WA|WV|WI|WY|DC)\b", re.I)
 BLOCKED = re.compile(
     r"\b(?:u\.?s\.? (?:citizenship (?:is )?required|citizens? only|persons? only)|"
+    # Export eligibility clauses can put a numbered list between the condition and nationality.
+    r"(?:must\s+be|shall\s+be|requires?)\s+(?:(?:an?|either|one of the following)\s*:?\s+)?"
+    r"(?:\(?[a-ivx0-9]{1,4}[.)]\s*)?(?:an?\s+)?u\.?s\.?\s+(?:citizens?(?:hip)?|nationals?|persons?)|"
     r"must (?:be|hold) (?:an? )?(?:u\.?s\.? citizen|green card|active .{0,12}clearance)|"
     r"(?:active |obtain (?:a )?|hold (?:a )?)(?:security|secret|top secret) clearance|"
     r"(?:security|secret|top secret) clearance (?:is )?required|ts/sci|green card holders only|"
@@ -51,6 +54,10 @@ BLOCKED = re.compile(
     r"not available for|not (?:currently )?providing) [^.\n]{0,65}sponsor(?:ship|ing)?|"
     r"sponsorship (?:for [^.\n]{1,50} )?(?:is |will be )?(?:unavailable|not (?:available|provided|offered)))\b",
     re.I)
+CLEARANCE_TITLE = re.compile(
+    r"\b(?:(?:active|current|security|secret|top[- ]secret|dod|ts|ts/sci)[ -]+"
+    r"(?:(?:dod|security|secret|top[- ]secret|ts|ts/sci)[ -]+){0,2}clearance|"
+    r"clearance[ -]+(?:is[ -]+)?required|ts/sci)\b", re.I)
 SKILLS = ("mysql", "mariadb", "postgresql", "sql", "linux", "python", "power bi",
           "etl", "database migration", "data validation", "backup", "recovery", "indexing",
           "performance tuning", "rbac", "data quality", "reporting")
@@ -186,7 +193,7 @@ def normalize(source, slug, row):
 
 def screen(job, now):
     desc = job.pop("description")
-    if BLOCKED.search(desc):
+    if BLOCKED.search(desc) or BLOCKED.search(job["title"]) or CLEARANCE_TITLE.search(job["title"]):
         return
     skills = [s for s in SKILLS if re.search(r"\b" + re.escape(s) + r"\b", desc, re.I)]
     if len(skills) < 2 or TECH.isdisjoint(skills):

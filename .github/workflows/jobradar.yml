@@ -3,7 +3,7 @@ name: JobRadar USA Search
 on:
   workflow_dispatch:
   schedule:
-    - cron: '13,43 * * * *'
+    - cron: '3-58/5 * * * *'
 
 permissions:
   contents: write
@@ -14,26 +14,15 @@ concurrency:
 
 jobs:
   search:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
-      - name: Validate filters and duplicate protection
+      - name: Validate filters, rotation and durable delivery
         run: python3 -m unittest -v
-      - name: Scan public job boards and alert on new matches
+      - name: Discover employers, scan due boards and send new matches
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python3 jobradar.py --deliver
-      - name: Save matches and board coverage
-        if: always()
-        uses: actions/upload-artifact@v7
-        with:
-          name: JobRadar-Results
-          path: |
-            jobradar.html
-            jobradar_results.json
-            jobradar_coverage.json
-          retention-days: 7
-          if-no-files-found: warn
+        run: python3 -B github_batch.py

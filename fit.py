@@ -179,6 +179,10 @@ def experience(parts,cv):
 
 
 RESTRICTION=re.compile(
+    r"\b(?:visa |employment |immigration |work )?sponsorship (?:available|offered|provided|supported)?\s*[:–-]?\s*no\b|"
+    r"\bwithout (?:restriction or )?(?:requiring|(?:the )?need (?:of|for))[, ]+(?:now or in the future,? |current or future |any |employment |employer |visa |work )*sponsorship\b|"
+    r"\b(?:not (?:currently )?offering|no) (?:visa transfers? and/or )?(?:visa )?sponsorships\b|"
+    r"\b(?:secret|security) clearance,? or the ability to obtain one\b|"
     r"\b(?:must be|must hold|must have|requires?|limited to|only (?:open|available) to|restricted to)\s+(?:an? |either |active |current |valid |the |eligible )*(?:\([a-z0-9]+\) )?(?:u\.?s\.? (?:citizens?|citizenship|persons?|nationals?)|permanent resident|green card|(?:dod |top |secret |security |ts/sci )+clearance)|"
     r"(?:active|current) (?:dod |top |secret |security |poly |polygraph |full.scope |ci )*clearance|(?:must have|require[sd]?|active|current) (?:an? )?(?:full.scope |ci )?poly(?:graph)?\b|(?:ability|eligible|eligibility|able) to (?:obtain|maintain|secure)[^.\n]{0,50}clearance|"
     r"(?:clearance|u\.?s\.? citizenship) (?:is )?(?:mandatory|required)|u\.?s\.? (?:citizens?|persons?) only|"
@@ -198,7 +202,13 @@ def sponsor(s):
                 r"or (?:be )?(?:eligible|able) to obtain (?:the )?(?:required )?(?:export |government )?authori[sz]ation",clean,re.I):
             return "Eligibility review","export authorization alternative"
         return "Restricted",reason[0]
+    limited=re.search(r"\bmay not be able to (?:employ|sponsor|support)[^.\n]{0,150}(?:work authorization|visa|sponsorship)",clean,re.I)
+    if limited:return "Eligibility review","conditional work authorization"
     if CAUTION.search(clean):return "Eligibility review",CAUTION.search(clean)[0]
+    conditional=re.search(r"\b(?:visa|immigration) sponsorship\b.{0,95}(?:case.by.case|dependent on|role.by.role)",clean,re.I)
+    if conditional:return "May consider","case dependent"
+    stated=re.search(r"\b(?:visa sponsorship(?: available)?\s*:\s*yes|(?:role|position) is eligible for (?:visa |immigration )?sponsorship|we sponsor (?:h-?1b )?visas|we offer [^.\n]{0,110}\bvisa sponsorship and relocation support)\b",clean,re.I)
+    if stated:return "Explicit offer",stated[0]
     if OFFER.search(clean):return "Explicit offer",OFFER.search(clean)[0]
     if MAY.search(clean):return "May consider",MAY.search(clean)[0]
     return "Unknown",""

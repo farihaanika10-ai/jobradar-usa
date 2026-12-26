@@ -91,6 +91,13 @@ class QualificationTests(unittest.TestCase):
         self.assertEqual(a['category'],fit.STRONG,a)
     def test_speculative_vacancy(self):
         self.assertIsNone(grade(title="Data Analyst - Future Opportunities")["category"])
+    def test_sponsorship_values(self):
+        for text in ("Visa Sponsorship Available: No", "Visa Sponsorship Available\nNo", "Without need of employer sponsorship", "without requiring, now or in the future, sponsorship for employment visa status.", "Not offering Visa transfers and/or sponsorships"):
+            self.assertEqual(fit.sponsor(text)[0],"Restricted",text)
+        self.assertEqual(fit.sponsor("US Visa Sponsorship: Yes")[0],"Explicit offer")
+        self.assertEqual(fit.sponsor("This role is eligible for visa sponsorship.")[0],"Explicit offer")
+        self.assertEqual(fit.sponsor("The company may not be able to employ candidates who have work authorization related to certain visa categories.")[0],"Eligibility review")
+        self.assertEqual(fit.sponsor("We provide visa sponsorship support on a case-by-case basis.")[0],"May consider")
     def test_closed_and_us(self):
         for state in worker.STATES+["DC"]+fit.CODES:
             self.assertTrue(fit.in_us("Anywhere, "+state),state)

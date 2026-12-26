@@ -21,12 +21,14 @@ def card(job):
     history = "No verified history in this sample"
     if job.get("approvals"):
         history = f'{e(job["uscis_name"])} · {job["approvals"]} H-1B approvals in FY2023 data'
+    checks = " · ".join(job.get("gaps",[])+job.get("review",[]))
+    detail = ("<p>"+e(checks)+"</p>") if checks else ""
     return f"""<article>
       <div class="meta"><b>{e(job['name'])}</b><time>{e(date)}</time></div>
       <h3><a href="{e(job['url'])}" target="_blank" rel="noopener noreferrer">{e(job['title'])} ↗</a></h3>
       <div class="location">{e(job['location'])}</div>
       <p>{e(exp)}<br>{e(job['pay'] or "Pay unavailable")}</p>
-      <p class="skills">{e(skills(job))}</p><small>{history}</small></article>"""
+      <p class="skills">{e(skills(job))}</p><small>{history}<br>Current sponsorship · {e(job.get("sponsorship","Unknown"))}</small>{detail}</article>"""
 
 
 def write_report(jobs, boards, now):
@@ -36,8 +38,12 @@ def write_report(jobs, boards, now):
               ("pending_review", "Delivery needs review"), ("seen", "Previously alerted"),
               ("report_only", "Other matches")]
     sections = []
+    classified=any(j.get("category") for j in jobs)
+    if classified:
+        import fit
+        groups=[(k,k) for k in fit.LEVELS]
     for code, label in groups:
-        rows = [card(j) for j in jobs if j["status"] == code]
+        rows = [card(j) for j in jobs if j.get("category" if classified else "status") == code]
         if rows:
             sections.append(f'<section><h2>{label} <span>{len(rows)}</span></h2>'
                             f'<div class="grid">{"".join(rows)}</div></section>')
@@ -67,7 +73,7 @@ small{border-top:1px solid #e2e9e7;padding-top:10px}footer{padding-top:30px}
 <strong>{count} of {len(boards)} boards checked · {total:,} openings screened · {len(jobs)} matches</strong>
 <p>Open a title to review the employer’s requirements. Past H-1B approvals do not establish sponsorship for a particular opening.</p>
 {status}</header>{content}
-<footer>Alerts prioritize roles from the last 72 hours. Older matches and listings with unclear dates remain available here.
+<footer>Open roles of any age are included. Review the current requirements at the linked employer.
 Salary ranges may depend on location. H-1B counts are historical employer-name matches from the
 <a href="https://www.uscis.gov/tools/reports-studies/h-1b-employer-data-hub-files">USCIS FY2023 file</a>.</footer>
 </main></body></html>""", encoding="utf-8")

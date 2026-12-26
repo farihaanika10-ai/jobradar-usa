@@ -207,7 +207,7 @@ async def common_crawl(client, number):
     sites = ["jobs.ashbyhq.com", "job-boards.greenhouse.io", "jobs.lever.co", "jobs.smartrecruiters.com"]
     prefix = (" " + "abcdefghijklmnopqrstuvwxyz0123456789")[(number//len(sites)) % 37].strip()
     params = urlencode({"url": sites[number % len(sites)] + "/" + prefix + "*",
-                        "output": "json", "filter": "status:200", "fl": "url", "limit": 150})
+                        "output": "json", "filter": "status:200", "fl": "url", "page": number//(len(sites)*37)})
     raw = await client.request(f"{INDEX}/{collection}-index?{params}")
     return [json.loads(line)["url"] for line in raw.splitlines() if line]
 
@@ -342,7 +342,9 @@ async def listings(client, source, slug, offset=0):
             jobs.append(dict(id=path.rsplit("_",1)[-1], title=row["title"],
                              location=row.get("locationsText",""), date=None, kind=row.get("timeType",""),
                              url="https://"+slug+path, detail=api+path))
-        return jobs, offset+20 if len(jobs)==20 and offset+20<int(data.get("total") or 0) else 0
+        received=len(data["jobPostings"])
+        more=(offset+received<int(data["total"])) if data.get("total") else received==20
+        return jobs, offset+received if received and more else 0
     if source == "oracle":
         host,site = slug.split("/")
         base = f"https://{host}/hcmRestApi/resources/latest/"
@@ -354,10 +356,11 @@ async def listings(client, source, slug, offset=0):
             if not re.fullmatch(SLUG,key):
                 continue
             jobs.append(dict(id=key,title=row["Title"],location=row.get("PrimaryLocation") or row.get("PrimaryLocationCountry") or "",
-                             date=row.get("PostedDate"),kind=row.get("JobSchedule") or "",
+                             date=row.get("PostedDate"),end=row.get("PostingEndDate"),kind=row.get("JobSchedule") or "",
                              url=f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{key}",
                              detail=base+"recruitingCEJobRequisitionDetails?onlyData=true&finder=ById;Id="+key))
-        return jobs, offset+20 if jobs and offset+20<int(data["TotalJobsCount"]) else 0
+        received=len(data["requisitionList"])
+        return jobs, offset+received if received and offset+received<int(data["TotalJobsCount"]) else 0
     if source == "icims":
         data = await client.request(f"https://{slug}/jobs/search?pr={offset}&in_iframe=1")
         text = data.decode("utf8","replace")
@@ -369,10 +372,12 @@ async def details(client, source, row):
     if source == "workday":
         info = (await client.json(row["detail"]))["jobPostingInfo"]
         row.update(description=radar.clean(info.get("jobDescription")), date=info.get("startDate"),
-                   location=info.get("location") or row["location"],kind=info.get("timeType") or row["kind"])
+                   location="; ".join(filter(None,[info.get("location") or row["location"]]+
+                       [x for x in (info.get("additionalLocations") or []) if isinstance(x,str)])),
+                   kind=info.get("timeType") or row["kind"],closed=info.get("canApply") is False,end=info.get("endDate"))
     elif source == "oracle":
         info = (await client.json(row["detail"]))["items"][0]
-        row.update(description=radar.clean("\n".join(info.get(k) or "" for k in
+        row.update(end=info.get("PostingEndDate") or row.get("end"),description=radar.clean("\n".join(info.get(k) or "" for k in
                    ["ExternalDescriptionStr","ExternalQualificationsStr","ExternalResponsibilitiesStr"])))
     elif source in ("icims","smartrecruiters"):
         data = await client.request(row["url"]+("?in_iframe=1" if source=="icims" else ""))

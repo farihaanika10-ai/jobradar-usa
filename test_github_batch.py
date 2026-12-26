@@ -8,7 +8,7 @@ from pathlib import Path
 import tempfile
 import time
 import unittest
-from unittest.mock import patch
+from unittest.mock import patch,AsyncMock
 
 import github_batch as batch
 from history import History,git
@@ -97,7 +97,7 @@ class RunnerTests(unittest.TestCase):
         now = time.time()
         selected = batch.plan(self.db,now)
         self.assertEqual(sum(b["origin"]=="original" for b in selected),110)
-        self.assertEqual(sum(b["source"]=="workday" for b in selected),batch.BUDGET["workday"])
+        self.assertEqual(sum(b["source"]=="workday" for b in selected),self.db.execute("SELECT COUNT(*) FROM sources WHERE source='workday'").fetchone()[0])
         self.db.executemany("UPDATE sources SET due=? WHERE source=? AND slug=?",
             [(now+3600,b["source"],b["slug"]) for b in selected])
         self.db.commit()
@@ -106,7 +106,7 @@ class RunnerTests(unittest.TestCase):
         self.runner("second")
         batch.Snapshot().restore(self.db)
         upcoming = batch.plan(self.db,now)
-        self.assertEqual(len(upcoming),batch.BUDGET["workday"])
+        self.assertEqual(len(upcoming),0)
         self.assertFalse(set(b["slug"] for b in selected) & set(b["slug"] for b in upcoming))
 
     def test_no_send_on_checkpoint_error(self):
@@ -119,3 +119,27 @@ class RunnerTests(unittest.TestCase):
                          "https://example.org/role?id=123")
         with self.assertRaises(ValueError):
             batch.public_link("https://private:secret@example.org/jobs")
+
+
+    def test_profile_batch_restores_decisions(self):
+        import backfill
+        from test_fit import CV, vacancy
+        def run():
+            with patch.object(backfill,'refresh',new=AsyncMock(return_value={})), \
+                 patch("discovery.listings",new=AsyncMock(return_value=([vacancy(),vacancy(id='2',location='Toronto, Canada')],0))), \
+                 contextlib.redirect_stdout(io.StringIO()):
+                return asyncio.run(batch.batch(self.db,History(remote=True),batch.Snapshot(),
+                    send=lambda j:self.events.append(j['url']) or 0,cv=CV))
+        worker.set_state(self.db,"seeded",1)
+        worker.add_board(self.db,"ashby","sample","Example","directory")
+        self.db.commit()
+        r,m=run()
+        self.assertEqual(len(self.events),1)
+        self.assertEqual(r["funnel"]["stages"]["US"],1)
+        self.assertEqual(r["funnel"]["stages"]["strong"],1)
+        self.runner("second")
+        r,m=run()
+        self.assertEqual(r['checked'],0)
+        self.assertEqual(self.db.execute("SELECT COUNT(*) FROM decisions").fetchone()[0],2)
+        self.assertEqual(self.db.execute("SELECT reason FROM decisions WHERE category IS NULL").fetchone()[0],"outside US or location unverified")
+        self.assertEqual(len(self.events),1)

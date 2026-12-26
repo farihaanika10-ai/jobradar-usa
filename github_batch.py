@@ -11,6 +11,8 @@ import time
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 import continuous as worker
+import backfill
+import fit
 from discovery import PublicClient
 from history import History, REF as RECEIPTS, git
 from report import write_report
@@ -24,10 +26,6 @@ TABLES = {
 JOB_COLS = ("fingerprint,source,slug,title,location,url,published,date_basis,"
             "first_seen,last_seen,latency,match,keyset,status,retry")
 SHARDS = "0123456789abcdef"
-BUDGET = {"workday": 10, "icims": 4, "oracle": 7, "smartrecruiters": 4,
-          "greenhouse": 14, "lever": 10, "ashby": 14}
-
-
 def encode(obj):
     return json.dumps(obj, separators=(",", ":"), ensure_ascii=True, allow_nan=False)
 
@@ -44,20 +42,7 @@ def public_link(url):
 
 
 def plan(db, now):
-    # The original 110 stay on their existing cooldown. New sources have separate
-    # quotas so even a long Workday queue cannot block the other directories.
-    rows = db.execute("""SELECT * FROM sources WHERE due<=?
-                         ORDER BY due, rowid""",(now,)).fetchall()
-    extra = Counter()
-    selected = []
-    for row in rows:
-        kind = row["source"]
-        if row["origin"] != "original":
-            if extra[kind] >= BUDGET[kind]:
-                continue
-            extra[kind] += 1
-        selected.append(row)
-    return selected
+    return [b for group in backfill.ordered(db,now).values() for b in group]
 
 
 class Snapshot:
@@ -69,10 +54,11 @@ class Snapshot:
             self.parent = git("rev-parse","FETCH_HEAD")
 
     def restore(self, db):
+        backfill.ensure(db)
         if not self.parent:
             return
         manifest = json.loads(git("show",self.parent + ":manifest.json"))
-        if manifest["version"] != 1:
+        if manifest["version"] not in (1,2):
             raise ValueError("Unsupported JobRadar snapshot")
         with db:
             for table, columns in [*TABLES.items(),("jobs",JOB_COLS)]:
@@ -84,11 +70,18 @@ class Snapshot:
                     lines = body.splitlines()
                     if len(lines) != manifest["counts"][name]:
                         raise ValueError("Incomplete snapshot: " + name)
-                    db.executemany(statement,(json.loads(line) for line in lines))
+                    if table=="jobs" and manifest["version"]==2:
+                        parsed=[json.loads(line) for line in lines]
+                        db.executemany(statement,(r[:-1] for r in parsed))
+                        db.executemany("INSERT INTO decisions VALUES (?,?,?,?,?,?,?)",
+                            ([r[0]]+r[-1] for r in parsed if r[-1]))
+                    else:
+                        db.executemany(statement,(json.loads(line) for line in lines))
         if db.execute("PRAGMA quick_check").fetchone()[0] != "ok":
             raise ValueError("Database validation failed")
 
     def save(self, db, reports=False):
+        backfill.ensure(db)
         files, counts = [], {}
         def put(name, data):
             oid = git("hash-object","-w","--stdin",data=data)
@@ -101,11 +94,23 @@ class Snapshot:
             rows = db.execute(f"SELECT {columns} FROM {table} ORDER BY rowid")
             lines(table, (tuple(row) for row in rows))
         for s in SHARDS:
-            rows = db.execute(f"SELECT {JOB_COLS} FROM jobs WHERE fingerprint GLOB ? ORDER BY fingerprint",
+            rows = db.execute("""SELECT j.*,a.stage,a.reason,a.category,a.eligibility,a.flags,a.active
+                               FROM jobs j LEFT JOIN decisions a USING(fingerprint)
+                               WHERE j.fingerprint GLOB ? ORDER BY j.fingerprint""",
                               (s+"*",))
             lines("jobs-"+s, (public_job(row) for row in rows))
-        put("manifest.json",encode({"version":1,"counts":counts})+"\n")
+        put("manifest.json",encode({"version":2,"counts":counts})+"\n")
         if reports:
+            # Batch reports are kept separate from the cumulative deduplicated inventory.
+            inventory=[]
+            for record in db.execute("""SELECT j.match,j.status,j.slug,j.source FROM jobs j
+                JOIN decisions a USING(fingerprint) WHERE a.active=1 AND a.category IS NOT NULL
+                AND j.match IS NOT NULL AND j.status NOT IN ('closed','legacy')"""):
+                item=json.loads(record["match"])
+                item["url"]=public_link(item["url"])
+                item["status"]=record["status"]
+                inventory.append(item)
+            put("current_openings.jsonl","".join(encode(j)+"\n" for j in backfill.dedupe(inventory)))
             for name in ("jobradar.html","jobradar_results.json","jobradar_coverage.json"):
                 put(name,Path(name).read_text(encoding="utf-8"))
         elif self.parent:
@@ -128,14 +133,16 @@ def public_job(row):
     data["url"] = public_link(data["url"])
     # Stable archive rows avoid rewriting every old timestamp on every poll.
     # Occurrences in this run use the live SQLite last_seen timestamp.
-    data["last_seen"] = data["first_seen"]
+    if data["source"] in worker.radar.FEEDS:
+        data["last_seen"] = data["first_seen"]
     if data["match"]:
         job = json.loads(data["match"])
         job["url"] = public_link(job["url"])
         data["match"] = encode(job)
     if data["status"] == "filtered":
         data["keyset"] = "[]"
-    return [data[k] for k in JOB_COLS.split(",")]
+    audit=[data.get(k) for k in ("stage","reason","category","eligibility","flags","active")]
+    return [data[k] for k in JOB_COLS.split(",")]+[audit if audit[0] else None]
 
 
 def known_status(history, keys):
@@ -155,13 +162,13 @@ def reconcile(db, history):
 
 def current_matches(db, started):
     results = []
-    for row in db.execute("""SELECT * FROM jobs WHERE match IS NOT NULL AND
+    for row in db.execute("""SELECT * FROM jobs WHERE match IS NOT NULL AND status NOT IN ('closed','legacy') AND
                           (last_seen>=? OR status='queued')""",(started,)):
         job = json.loads(row["match"])
         job["url"] = public_link(job["url"])
         job.update(status=row["status"],first_seen=row["first_seen"],latency=row["latency"])
         results.append(job)
-    return list(worker.radar.rank(results))
+    return list(backfill.dedupe(results))
 
 
 async def notify(matches, history, send=worker.send_one):
@@ -215,16 +222,22 @@ def summary(db, metrics, matches, restored):
     md += "\n[Latest HTML report and coverage files](https://github.com/farihaanika10-ai/jobradar-usa/tree/jobradar-state)\n"
     if metrics["discovery"]:
         md += "\nDiscovery results · " + " · ".join(f"{k} {v}" for k,v in metrics["discovery"].items()) + "\n"
+    if "funnel" in metrics:
+        a=metrics["funnel"]
+        md += "\n\n### Decision counts\n"
+        md += "\n\n".join(f"{k} · {v:,}" for k,v in {**a["stages"],**a["category_counts"]}.items())+"\n"
+        md += f'\nDistinct confirmed eligibility restrictions · {a["eligibility"].get("Restricted",0)}\n'
+        md += f'\nDistinct employer labels in directory · {a["discovered_labels"]:,}\n'
     if matches:
         md += "\n### Screened matches\n"
         for job in matches:
             label = re.sub(r"[^a-zA-Z0-9 .,&/+_-]", "",job["name"]+" · "+job["title"])[:170]
             url = job["url"].replace("(","%28").replace(")","%29").replace("<","%3C").replace(">","%3E")
-            md += f"- [{label}]({url}) · {job['status']}\n"
+            md += f"- {job.get('category','Match')} · [{label}]({url}) · {job['status']}\n"
     print(md,flush=True)
     if os.getenv("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as f:
-            f.write(md)
+            f.write(md if len(md.encode()) < 990000 else md.split("### Screened matches")[0]+"\nFull list in jobradar_results.json\n")
     for job in matches:
         if job["status"] == "queued":
             job["status"] = "new"
@@ -248,31 +261,38 @@ async def scan_board(db,client,board):
                     origin=board["origin"],listings=0,ok=False,failure=reason,detail_errors={})
 
 
-async def batch(db,history,snapshot,client=None,send=worker.send_one):
+async def batch(db,history,snapshot,client=None,send=worker.send_one,cv=None):
     client = client or PublicClient(db)
     started = time.time()
     restored = bool(snapshot.parent)
     snapshot.restore(db)
     worker.seed(db)
     reconcile(db,history)
-    discovered = await worker.refresh(db,client)
-    boards = plan(db,time.time())
-    tasks = [asyncio.create_task(scan_board(db,client,b)) for b in boards]
-    try:
-        results = await asyncio.gather(*tasks)
-    finally:
-        for task in tasks:
-            if not task.done():
-                task.cancel()
-        await asyncio.gather(*tasks,return_exceptions=True)
+    if cv is not None:
+        discovered=await backfill.refresh(db,client)
+        results=await backfill.run(db,client,cv)
+    else:
+        discovered = await worker.refresh(db,client)
+        boards = plan(db,time.time())
+        tasks = [asyncio.create_task(scan_board(db,client,b)) for b in boards]
+        try:
+            results = await asyncio.gather(*tasks)
+        finally:
+            for task in tasks:
+                if not task.done():
+                    task.cancel()
+            await asyncio.gather(*tasks,return_exceptions=True)
     metrics = worker.metrics(db,client,results,discovered,started)
+    if cv is not None:
+        metrics["funnel"]=backfill.counts(db,started)
+        metrics["active_funnel"]=backfill.counts(db,0)
     matches = current_matches(db,started)
     try:
         # Save first. If interrupted during delivery, next run reconciles the
         # saved queue against the authoritative per-message receipt branch.
         if any(j["status"] == "queued" for j in matches):
             snapshot.save(db)
-        if boards and not metrics["successful_boards"]:
+        if results and not metrics["successful_boards"]:
             raise RuntimeError("All selected boards failed. Cooldowns were saved.")
         await notify(matches,history,send)
     finally:
@@ -294,7 +314,7 @@ def main():
     with tempfile.TemporaryDirectory() as folder:
         db = worker.storage(Path(folder))
         try:
-            asyncio.run(batch(db,history,snapshot))
+            asyncio.run(batch(db,history,snapshot,cv=fit.profile()))
         finally:
             db.close()
 

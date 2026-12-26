@@ -170,6 +170,8 @@ def classify(source,slug,row,profile,now):
 
 def format_alert(job):
     message = radar.alert_text(job)
+    if job.get("category"):
+        message = "<b>"+html.escape(job["category"])+"</b>\n"+message
     if job["date_basis"] == "start day":
         message = message.replace("Posted ", "Start date ")
     if job.get("education"):
@@ -327,11 +329,9 @@ def profile_for(db,source,slug,name):
 def discover_dataset(db,rows):
     found=set()
     for r in rows:
-        name=r.get("company_name","").strip()
+        name=(r.get("company_name") or "").strip()
         hit=db.execute("SELECT 1 FROM sponsors WHERE name=?",(feeds.employer_key(name),)).fetchone()
         # Historical employers can contribute a live board even if the seed vacancy expired.
-        if not r.get("active") and not hit:
-            continue
         if not r.get("active") and "smartrecruiters.com" in r.get("url",""):
             continue
         pair=add_url(db,r.get("url",""),name,"USCIS + directory" if hit else "public directory")
@@ -521,6 +521,19 @@ async def cycle(db,root,client,opts):
     started=time.time()
     client.count.clear()
     client.by_host.clear()
+    if os.getenv("JOBRADAR_PROFILE"):
+        import backfill, fit
+        backfill.ensure(db)
+        discovered=await backfill.refresh(db,client) if not opts.offline_directory else {}
+        results=await backfill.run(db,client,fit.profile())
+        report=metrics(db,client,results,discovered,started)
+        report["funnel"]=backfill.counts(db,started)
+        save_json(root/"latest.json",report)
+        if results:save_json(root/"last-scan.json",report)
+        with db:
+            set_state(db,"last_cycle",time.time())
+            if report["successful_boards"]:set_state(db,"last_success",time.time())
+        return report
     discovered=await refresh(db,client) if not opts.offline_directory else {}
     work=due_boards(db,opts.limit)
     tasks=[asyncio.create_task(scan(db,client,b)) for b in work]

@@ -28,7 +28,7 @@ ALIASES={
     "Office":r"(?:ms|microsoft) office(?: suite)?","Microsoft 365":r"(?:office|microsoft|ms|o) ?365|m365",
     "Windows Server":r"windows server","Windows":r"windows(?! server)","Entra ID":r"entra id|azure ad",
     "Python":r"python(?:3)?","Git":r"git(?:hub|lab)?|bitbucket","CI/CD":r"ci[/ -]cd|continuous integration",
-    "Power BI":r"power ?bi","Excel":r"excel(?!lent)|pivottables?|vlookup","ETL":r"etl|elt|extract,? transform",
+    "Power BI":r"power ?bi","Excel":r"(?<!to )excel(?!lent| at | in )|pivottables?|vlookup","ETL":r"etl|elt|extract,? transform",
     "data modeling":r"data model(?:ling|ing|s)?|relational (?:database )?design|erds?|schema design",
     "data validation":r"data (?:integrity|cleansing|cleaning|quality|validation|reconciliation)|validat\w+ (?:the )?data",
     "performance tuning":r"(?:query|sql|database|performance) (?:performance|optimization|tuning)|index tuning",
@@ -42,7 +42,7 @@ ALIASES={
     "virtual machines":r"virtual machines?|virtualization","firewalls":r"firewalls?","TLS":r"ssl|tls",
     "AWS":r"aws|amazon web services","GCP":r"gcp|google cloud","R":r"(?-i:R)(?=,|/| programming| and Python| or Python| statistical)",
     "SAS":r"(?-i:SAS)","Epic":r"(?-i:Epic)(?! story)","Java":r"java(?!script)","C#":r"c#","C++":r"c\+\+",
-    "ML":r"machine learning|deep learning","Kubernetes":r"kubernetes|k8s","Spark":r"(?:apache |py)?spark",
+    "ML":r"machine learning|deep learning","Kubernetes":r"kubernetes|k8s","Spark":r"apache spark|pyspark|(?-i:Spark)(?! meaningful| connections| curiosity| interest| joy| change| innovation)",
     "certification":r"compTIA \w+\+?|cissp|pmp|ccna|cisa|cism|rhce|rhcsa|itil certification|security\+|azure certified",
     "warehouse":r"data warehous(?:e|ing)|dimensional modeling","finance domain":r"financial instruments|market data symbology|investment banking experience",
     "clinical domain":r"clinical workflows?|medical coding|healthcare claims|claims data|clinical trial management",
@@ -81,7 +81,7 @@ OUT=re.compile(r"\b(?:intern(?:ship)?|chief|vp|vice president|executive director
 SENIOR=re.compile(r"\b(?:sr|senior|lead|architect|manager|supervisor|iii|iv|staff)\b",re.I)
 ANCHOR=set("SQL|MySQL|MariaDB|PostgreSQL|Python|Linux|Bash|data validation|data modeling|Power BI|Tableau|Microsoft 365|Windows Server|Active Directory|ETL|migration|backup|RBAC|support|performance tuning|testing|requirements|dashboards|reporting|replication|virtual machines|firewalls|Entra ID|DNS".split("|"))
 HARD=re.compile(r"\b(?:requires?|must(?: have| be| possess)?|required|minimum|at least|mandatory|essential|needs? to|should have|you(?:'ll| will) need|proficien\w* in|expertise in|experience (?:with|using|in)|hands.on|working knowledge of|ability to|knowledge of|familiarity with|demonstrated)\b",re.I)
-SOFT=re.compile(r"\b(?:preferred|preferably|preference|bonus(?: points)?|desirable|optional|nice[ -]to[ -]have|is a plus|a plus|an asset|advantageous|would be great|added advantage|not (?:strictly )?required|ideally|plus if|would be helpful|extra credit)\b",re.I)
+SOFT=re.compile(r"\b(?:preferred|preferably|preference|bonus(?: points)?|desirable|optional|nice[ -]to[ -]have|is (?:also )?a (?:strong |big |major |huge )?plus|a plus|an asset|advantageous|would be great|added advantage|not (?:strictly )?required|ideally|plus if|would be helpful|extra credit)\b",re.I)
 HEADER=re.compile(r"^(?:what (?:you(?:'ll| will) (?:need|bring)|we(?:'re| are) looking for)|what it takes|qualifications|requirements|skills|experience|minimum|basic qualifications|who you are|your background|must.haves?|you have|you bring|education|about you|you should|technical competencies|key qualifications|you are|you might thrive|to be successful|the ideal candidate|we need)",re.I)
 RESET=re.compile(r"^(?:about |compensation|benefits|perks|salary|responsibilities|duties|in this role|what you(?:'ll| will) do|the role|your role|what we offer|equal opportunity|why join|how we work|what we do|job description|additional information)",re.I)
 def clauses(text):
@@ -96,9 +96,17 @@ def clauses(text):
             elif re.match(r"^(?:must.haves?|basic qualifications|minimum (?:education|experience|skills|qualifications|requirements)|required (?:skills|qualifications|experience)|core competencies|other qualifications|technical qualifications|qualifications|what (?:you|we)|you will need|your (?:background|qualifications)|your skills|education and|(?:job )?requirements|essential (?:skills|qualifications)|skills and experience|who you are|what it takes|you$|experience$|about you$)",heading,re.I):mode="required"
         line=re.sub(r"\s+\(([^()]{0,80}(?:preferred|nice to have|optional|bonus|a plus)[^()]{0,15})\)",r"; \1",line,flags=re.I)
         line=re.sub(r"(\brequired\b)\s*(?:,|and)\s*",r"\1; ",line,flags=re.I)
+        # Separate a mandatory minimum following an inline preference.
+        line=re.sub(r"(,\s*preferably [^,;]+),\s*(?:and )?(?=(?:have |with )?(?:at least |a minimum of )?\d)",r"\1; ",line,flags=re.I)
         for piece in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])|[;•]|,\s+(?=(?:but |and )?(?:ideally|preferably|preferred|bonus|nice to have|optional|(?:\d+\+? years? )?[^,]{1,40}\b(?:preferred|a plus)\b))",line):
             piece=piece.strip()
             if not piece or re.fullmatch(r"(?:required|preferred|basic|minimum|technical|other|core)?\s*(?:skills|experience|education|qualifications|requirements|nice to haves?|skills & qualifications|education and/or experience)\s*:?",piece,re.I):continue
+            # Recruitment copy and responsibilities to learn after hiring do
+            # not impose a pre-hire experience or product requirement.
+            if re.search(r"^(?:we believe in investing|build (?:increasing )?(?:expertise|knowledge) in|develop and maintain current knowledge|actual compensation may vary|equivalent practical experience is welcome|we welcome applicants|we encourage you to apply|our ideal candidate is interested in learning|we know that diverse|as an equal opportunity employer)|(?:100% (?:skill|experience)|even if you (?:aren't|don't) meet|years (?:of age|old to apply))",piece,re.I):continue
+            if re.search(r"\bor (?:you are |are |you're |the )?(?:motivated|willing|ability|willingness|eager) to learn(?: quickly)?[.!]?$",piece,re.I) and not re.search(r"\b(?:must have|minimum|mandatory|required)\b",piece,re.I):
+                yield piece,"preferred"
+                continue
             mandatory=bool(re.search(r"\b(?:must|mandatory|required|minimum|bachelor(?:'s|s)? degree|master(?:'s|s)? degree|Ph\.?D\.?|doctorate)\b",piece,re.I))
             if mode=="preferred" and not re.search(r"\b(?:must|mandatory|required|minimum)\b",piece,re.I):mandatory=False
             soft=SOFT.search(piece) or (mode=="preferred" and not mandatory)
@@ -241,7 +249,7 @@ def requirements(parts,cv):
             if re.search(r"degree in|bachelor.{0,20} in |master.{0,20} in ",s,re.I):
                 if not re.search(r"information systems|information (?:technology|management)|\bmis\b|related (?:technical )?(?:discipline|field|area|degree|major)|similar (?:field|discipline)|or equivalent|computer information|business information",s,re.I):
                     review.add("degree field")
-            if re.search(r"bachelor.{0,38}\bin\b",s,re.I) and not re.search(r"equivalent|master|higher|advanced degree|any field|any discipline|english",s,re.I):review.add("bachelor's field")
+            if re.search(r"bachelor(?:\x27s|s)?(?: degree)?\s+in\b",s,re.I) and not re.search(r"equivalent|master|higher|advanced degree|any field|any discipline|or education in",s,re.I):review.add("bachelor's field")
         if mode=="required" and re.search(r"\b(?:Linux (?:system administration and )?internals|hardware and software issues|(?:help ?desk|desktop support) role|network hardware|cluster administration|imaging desktops)\b",s,re.I):review.add("specialized systems experience")
         if re.search(r"\b(?:certifi(?:ed|cation)|licens(?:ed|ure|e))\b",s,re.I) and mode=="required" and not re.search(r"driver|obtain within|after hire",s,re.I):review.add("credential details")
         if mode=="required" and re.search(r"(?:production|professional|enterprise|hands.on).{0,38}(?:cloud|aws|azure|sql server|rds|snowflake|oracle|sap|fabric|intune|ehr)|(?:sql server|oracle|snowflake|aws|azure|rds).{0,32}(?:administration|production|expertise)",s,re.I):
@@ -254,7 +262,7 @@ def requirements(parts,cv):
             evidence.append(s[:270])
             if not terms and re.search(r"early.career .{0,64}analytics,? or|^0[–-].*years of experience|^ability to (?:use|write) (?:SQL|python)|(?:^| )experience (?:in|with) (?:systems administration|application support|data analysis|database management|reporting or analytics|help desk|analytics|providing technical support)(?:\.|$)|(?:^| )experience working with relational databases|^experience (?:building|creating) (?:reports|dashboards)",s,re.I):
                 continue
-            if not terms and not re.search(r"participate in employee stock purchase|ability to independently manage tasks|work effectively with cross.functional teams|communication|collaborat|attention to detail|organizational|interpersonal|problem.solving|team player|multi.task|bachelor|master|degree|documentation|troubleshoot|customer service skills|presentations?|teamwork|verbal|written|analytical skills",s,re.I) and not re.search(r"\b(?:years?|months?) (?:of )?(?:(?:relevant|professional|related) )?experience\s*$|^ability to (?:work|communicate|lift|prioriti[sz]e|handle|manage multiple|learn|adapt|collaborate|explain)|willingness to learn|work (?:well |effectively )?(?:independently|in a team)|working (?:collaboratively|independently)|equal (?:employment|opportunity)|ability to quickly|completion of (?:a )?background|ability to meet deadlines",s,re.I) and len(s)>24:
+            if not terms and not re.search(r"participate in employee stock purchase|ability to independently manage tasks|^demonstrated ability to work on complex projects with multiple stakeholders|^ability to tell a compelling and data.driven story|^ability to work effectively|^experience working in cross.functional team|^0\s*[-–]\s*\d+ years of (?:work |prior )?experience\b|^equivalent (?:work |practical )?experience (?:will|may) (?:also )?be considered|^education and.or work experience requirements|^other knowledge, skills and abilities|work effectively with cross.functional teams|communication|collaborat|attention to detail|organizational|interpersonal|problem.solving|team player|multi.task|bachelor|master|degree|documentation|troubleshoot|customer service skills|presentations?|teamwork|verbal|written|analytical skills",s,re.I) and not re.search(r"\b(?:years?|months?) (?:of )?(?:(?:relevant|professional|related|work or internship|work|internship or work) )?experience[.]?\s*$|^ability to (?:work|communicate|lift|prioriti[sz]e|handle|manage multiple|learn|adapt|collaborate|explain)|willingness to learn|work (?:well |effectively )?(?:independently|in a team)|working (?:collaboratively|independently)|equal (?:employment|opportunity)|ability to quickly|completion of (?:a )?background|ability to meet deadlines",s,re.I) and len(s)>24:
                 open_questions.append(s[:210])
         if not terms:continue
         if mode=="other":
@@ -290,6 +298,8 @@ def analyze(source,slug,row,cv,now=None):
     if not us or re.search(r"eligible [–-] (?:costa rica|canada|india)|outside (?:the )?(?:united states|US) only",title,re.I):return stop("outside US or location unverified")
     result["stage"]="US"
     if not body.strip():return stop("description unavailable")
+    if re.search(r"\b(?:talent (?:pool|network|community|pipeline)|evergreen requisition|general application|future (?:opportunities|openings|roles)|expression of interest|join our network|resume drop)\b",title,re.I) or re.search(r"(?:not (?:a |an |for a )?(?:specific|current|active|open) (?:position|opening|role|vacancy)|no (?:active|current) openings|no immediate opening|not (?:currently )?hiring for this (?:position|role))",body,re.I):
+        return stop("no current vacancy indicated")
     if OUT.search(title) or re.search(r"\bintern(?:ship)?\b",kind,re.I):return stop("unrelated occupation or internship")
     title_signal=bool(TITLE.search(title))
     duties=list(dict.fromkeys(m[0].strip() for m in DUTY.finditer(body)))
@@ -356,9 +366,9 @@ def analyze(source,slug,row,cv,now=None):
         review.append("specialized technology or workflow")
     if unresolved:review.append("unresolved requirement")
     if not req and exp["months"] is None:review.append("no explicit minimum")
-    if len(anchor)<2 and not (set(skills)&{"SQL","Linux","PostgreSQL","MySQL","Microsoft 365","Windows Server","Active Directory","Tableau","Power BI","Python"} and len(skills)>=2):review.append("limited evidence")
+    if len(anchor)<2 and not (title_signal and set(req)&{"Excel"} and duties and exp["months"] is not None) and not (set(skills)&{"SQL","Linux","PostgreSQL","MySQL","Microsoft 365","Windows Server","Active Directory","Tableau","Power BI","Python"} and len(skills)>=2):review.append("limited evidence")
     if not title_signal and re.search(r"software engineer|developer|full stack|security engineer|site reliability|devops|data scien|product management|infrastructure engineer",title,re.I):review.append("scope of engineering work")
-    if not title_signal and len(duties)<2 and not ({"SQL","Tableau","Power BI","Linux","MySQL","PostgreSQL"}&anchor and len(anchor)>=2):review.append("transferable duties")
+    if not title_signal and len(duties)<2 and not (len(set(req)&set(skills))>=2 and len(anchor)>=3) and not ({"SQL","Tableau","Power BI","Linux","MySQL","PostgreSQL"}&anchor and len(anchor)>=2):review.append("transferable duties")
     if re.search(r"\b(?:software engineer|data engineer|programmer|develop(?:er|ment engineer)|architect|engineer(?:ing)?,? data|analytics engineer|data scien\w+|sre|research engineer)\b",title,re.I):review.append("production engineering scope")
 
     if not title_signal and len(anchor)<2 and (not duties or not re.search(r"analyst|data|implementation|support|systems|administrat|research",title,re.I)):return stop("incidental duty only")

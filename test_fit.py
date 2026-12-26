@@ -79,6 +79,18 @@ class QualificationTests(unittest.TestCase):
         client.json.return_value={"total":30,"jobPostings":[{"externalPath":"/job/example_123","title":"Data Analyst"}]}
         _,offset=asyncio.run(discovery.listings(client,"workday","testing.wd2.myworkdayjobs.com/Jobs"))
         self.assertEqual(offset,1)
+    def test_inline_preference_before_experience(self):
+        a=grade(requirements="Bachelor's degree, preferably in accounting, and have at least 1 year of work or internship experience, preferably in retail. Experience in Oracle is a strong plus. SQL required.")
+        self.assertEqual(a['months'],12)
+        self.assertEqual(a['category'],fit.STRONG)
+        self.assertIn('Oracle',a['preferred_skills'])
+    def test_training_and_employer_copy(self):
+        self.assertFalse(fit.tools("designed to spark meaningful connections and to excel"))
+        self.assertIn('Spark',fit.tools("Experience with Apache Spark"))
+        a=grade(requirements="Build increasing expertise in business workflows.\nYou have experience with Oracle or are motivated to learn quickly.\nOne year of SQL experience required.")
+        self.assertEqual(a['category'],fit.STRONG,a)
+    def test_speculative_vacancy(self):
+        self.assertIsNone(grade(title="Data Analyst - Future Opportunities")["category"])
     def test_closed_and_us(self):
         for state in worker.STATES+["DC"]+fit.CODES:
             self.assertTrue(fit.in_us("Anywhere, "+state),state)

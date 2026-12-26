@@ -285,6 +285,65 @@
     "latency": 7863053.54
   },
   {
+    "source": "greenhouse",
+    "slug": "perpay",
+    "title": "Data Engineer",
+    "location": "Philadelphia, Pennsylvania, United States",
+    "url": "https://job-boards.greenhouse.io/perpay/jobs/4089104007",
+    "date": "2026-05-13",
+    "pay": null,
+    "keys": [
+      "a8c0fc5af2b1e8b033262935ca92be9fa048f77283a3f98300e2ee561ee7d261",
+      "c92ee03d6e28e0e154eed96d7cb311b24c8d94079d6cfddf6573f59ccab8270d"
+    ],
+    "fresh": false,
+    "recent": false,
+    "years": 2,
+    "preferred": null,
+    "skills": [
+      "sql",
+      "python",
+      "data quality",
+      "reporting"
+    ],
+    "score": 8,
+    "name": "Perpay",
+    "education": null,
+    "sponsorship": "Not stated",
+    "date_basis": "published",
+    "status": "report_only",
+    "first_seen": 1798243167.163006,
+    "latency": 19544905.16
+  },
+  {
+    "title": "Junior Data Engineer | $65K - $85K | Industry Leading Real Estate Platform | Python | Bash Scripting | Advance Your Career",
+    "location": "Collingswood, New Jersey, United States",
+    "date": "2020-02-07",
+    "url": "https://jobs.smartrecruiters.com/SmarterAgent/743999706496509",
+    "source": "smartrecruiters",
+    "slug": "SmarterAgent",
+    "keys": [
+      "3cd2a389f93b9ebab5c238463bb776d44646fb28344bf2f48f531fc2f64ae868"
+    ],
+    "pay": "$65K - $85K",
+    "fresh": false,
+    "recent": false,
+    "years": 1,
+    "preferred": null,
+    "skills": [
+      "mysql",
+      "python"
+    ],
+    "score": 7,
+    "name": "Smarter Agent",
+    "education": null,
+    "sponsorship": "Not stated",
+    "date_basis": "published",
+    "status": "report_only",
+    "first_seen": 1798243164.918343,
+    "latency": 217153590.92
+  },
+  {
     "source": "ashby",
     "slug": "ashby",
     "title": "Data Engineer",
@@ -347,35 +406,33 @@
     "latency": 1570070.95
   },
   {
-    "source": "ashby",
-    "slug": "solace",
-    "title": "Data Engineer",
-    "location": "United States",
-    "url": "https://jobs.ashbyhq.com/Solace/c1dbfca6-6b0e-47a5-a161-2412af9cdaf3",
-    "date": "2026-12-07",
-    "pay": "$145K - $195K",
+    "title": "Data Analyst - Commercial Property Insurance Programs",
+    "location": "Jersey City, NJ, United States",
+    "date": "2026-12-21",
+    "url": "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5278",
+    "source": "oracle",
+    "slug": "fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
     "keys": [
-      "10034b3e6e540d2662311035acc7908479564c5d8ad4f810d6e07f82ee61466f"
+      "44579fd7611cadc0fad61fa68e21fa643dc329f52d164366b8f1f425c662db86"
     ],
+    "pay": null,
     "fresh": false,
-    "recent": false,
+    "recent": true,
     "years": null,
     "preferred": null,
     "skills": [
-      "postgresql",
       "sql",
-      "python",
-      "rbac",
-      "data quality"
+      "data quality",
+      "reporting"
     ],
-    "score": 8,
-    "name": "Solace Health",
+    "score": 6,
+    "name": "Verisk",
     "education": null,
     "sponsorship": "Not stated",
-    "date_basis": "published",
+    "date_basis": "publication day",
     "status": "report_only",
-    "first_seen": 1798241161.177764,
-    "latency": 1559304.79
+    "first_seen": 1798243166.647634,
+    "latency": null
   },
   {
     "source": "ashby",
@@ -465,5 +522,35 @@
     "status": "report_only",
     "first_seen": 1798239207.381351,
     "latency": 1461221.37
+  },
+  {
+    "source": "greenhouse",
+    "slug": "flowtraders",
+    "title": "Core Data Engineer",
+    "location": "New York",
+    "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8304623",
+    "date": "2026-10-22",
+    "pay": "$165,000 to $210,000",
+    "keys": [
+      "b27e0bc67ccb59ba7b646ddc1ea9dfb2f1e99a13074fb8009630e4cc8cbad3b2",
+      "016aed10427a3f2fafe3606f6d99aece8d5e75e449daf5a76efe5910aeaa2bb4"
+    ],
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": null,
+    "skills": [
+      "sql",
+      "python",
+      "data quality"
+    ],
+    "score": 5,
+    "name": "Flow Traders",
+    "education": null,
+    "sponsorship": "Not stated",
+    "date_basis": "published",
+    "status": "report_only",
+    "first_seen": 1798243168.343104,
+    "latency": 5550160.34
   }
 ]

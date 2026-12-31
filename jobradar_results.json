@@ -1,1072 +1,113 @@
 [
   {
-    "name": "unitq",
-    "source": "lever",
-    "slug": "unitq",
-    "title": "Customer Engagement Analyst",
-    "location": "Bay Area",
-    "url": "https://jobs.lever.co/unitq/54057682-754a-4e09-864c-7ea7086413ad",
-    "date": "2026-05-28",
+    "name": "Codat",
+    "source": "ashby",
+    "slug": "codat",
+    "title": "Customer Support Engineer",
+    "location": "New York",
+    "url": "https://jobs.ashbyhq.com/codat/68160f0e-b0f7-4e98-9996-fa740ad133dd",
+    "date": "2026-12-16",
     "skills": [
+      "JSON",
+      "Python",
       "SQL",
-      "dashboards",
       "support"
     ],
     "keys": [
-      "77ade21088babf601b5332f8efec84dff8050aec1206e90e4330871a1fc84ca0"
+      "28f6dce7b99197a1d4149c49442d1a52a77cdc76741dc7e4f37ba071d9bcae8a"
     ],
-    "score": 12,
-    "pay": "USD 80000\u2013130000 per-year-salary",
+    "score": 6,
+    "pay": "$74K - $115K",
     "fresh": false,
     "recent": false,
     "years": 1.0,
     "preferred": null,
-    "date_basis": "created",
+    "date_basis": "published",
     "sponsorship": "Unknown",
     "category": "Strong match",
     "education": null,
     "checks": [
-      "SQL",
       "support"
     ],
     "review": [],
     "gaps": [],
     "status": "seen",
-    "first_seen": 1798250043.284333,
-    "latency": null
+    "first_seen": 1798284294.338754,
+    "latency": 844849.78
   },
   {
-    "name": "Confido",
-    "source": "ashby",
-    "slug": "confido",
-    "title": "Data Analyst",
-    "location": "NYC Office",
-    "url": "https://jobs.ashbyhq.com/confido/f455c33f-5721-4bfb-9deb-0aeb9c0ea407",
-    "date": "2026-09-28",
-    "skills": [
-      "SQL",
-      "dashboards",
-      "data modeling",
-      "reporting"
-    ],
-    "keys": [
-      "92ae5f2e85c92d1e90cf8ce3e191b3add4917f366602ef1adc1fc209775f11f7"
-    ],
-    "score": 23,
-    "pay": "$120K - $180K",
-    "fresh": false,
-    "recent": false,
-    "years": 2.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "SQL",
-      "dashboards",
-      "reporting"
-    ],
-    "review": [
-      "unresolved requirement"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798284159.512592,
-    "latency": 7671448.11
-  },
-  {
-    "name": "Uber",
-    "source": "oracle",
-    "slug": "iaziqy.fa.ocs.oraclecloud.com/CX_1",
-    "title": "Application Engineer, AV & Collaboration Platforms",
-    "location": "San Francisco, CA, United States",
-    "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/157820",
-    "date": "2026-12-04",
-    "skills": [
-      "CI/CD",
-      "Git",
-      "JSON",
-      "Jira",
-      "Python",
-      "dashboards",
-      "data modeling",
-      "documentation",
-      "requirements",
-      "troubleshooting"
-    ],
-    "keys": [
-      "7c527a7a813b73604721ef23cac1e7fe99e8729644e72b350be6a0c40927cf52"
-    ],
-    "score": 21,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": null,
-    "preferred": null,
-    "date_basis": "publication day",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "JSON",
-      "Python",
-      "dashboards",
-      "documentation",
-      "troubleshooting"
-    ],
-    "review": [
-      "unresolved requirement"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798319804.808556,
-    "latency": null
-  },
-  {
-    "name": "Chicago Trading Company",
-    "source": "greenhouse",
-    "slug": "chicagotrading",
-    "title": "Trade Support Engineer",
-    "location": "Chicago, Illinois, United States; New York, New York, United States",
-    "url": "https://job-boards.greenhouse.io/chicagotrading/jobs/4709585005",
-    "date": "2026-07-15",
-    "skills": [
-      "Bash",
-      "Linux",
-      "Python",
-      "SQL",
-      "documentation",
-      "troubleshooting"
-    ],
-    "keys": [
-      "d581afebc42218cf34b3194979c1c261ba271bb326000d1ae0ece198e761dffd",
-      "670ceefa467ebc40802db630770145fd9064964a8cc67df22abedbfee6aaa642"
-    ],
-    "score": 18,
-    "pay": "$175,000 \u2014 $225,000",
-    "fresh": false,
-    "recent": false,
-    "years": null,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "Bash",
-      "Linux",
-      "Python",
-      "SQL",
-      "troubleshooting"
-    ],
-    "review": [
-      "unresolved requirement"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798270372.304312,
-    "latency": 14121713.3
-  },
-  {
-    "name": "alloy",
+    "name": "Subsense",
     "source": "lever",
-    "slug": "alloy",
-    "title": "Data Engineer",
-    "location": "Washington, DC",
-    "url": "https://jobs.lever.co/alloy/985c832a-40f7-434d-9a24-d3aec381a48e",
-    "date": "2026-09-14",
+    "slug": "subsense",
+    "title": "Scientific Data Engineer",
+    "location": "319 N Bernardo Ave, Mountain View, CA 94043",
+    "url": "https://jobs.lever.co/subsense/927444d9-a2de-4e93-89d2-14662fb94df8",
+    "date": "2026-12-16",
     "skills": [
       "ETL",
       "PostgreSQL",
       "Python",
-      "data modeling"
-    ],
-    "keys": [
-      "abafc0387d919c375dc8b3e026e80d8f8fe9e47af72d59298f9680d0c02c00fd"
-    ],
-    "score": 16,
-    "pay": "USD 85000\u2013110000 per-year-salary",
-    "fresh": false,
-    "recent": false,
-    "years": 1.0,
-    "preferred": 1.0,
-    "date_basis": "created",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "ETL",
-      "PostgreSQL",
-      "data modeling"
-    ],
-    "review": [
-      "unresolved requirement",
-      "production engineering scope"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798246770.148443,
-    "latency": null
-  },
-  {
-    "name": "Graham Capital Management",
-    "source": "greenhouse",
-    "slug": "grahamcapitalmanagement",
-    "title": "End User Services (IT Support) Analyst",
-    "location": "Norwalk, Connecticut, United States",
-    "url": "https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4692138005?gh_jid=4692138005",
-    "date": "2026-05-04",
-    "skills": [
-      "Microsoft 365",
-      "Windows",
-      "backup",
-      "support",
-      "troubleshooting"
-    ],
-    "keys": [
-      "5a8bae6de9304343ccad7d4bd000ea66e28c11d2c3d348224b5558cd280ff5b2",
-      "efca9b2a46b6bf65f00e59f630666cc5b88f9d580c6c1f6883392f2811315ea8"
-    ],
-    "score": 16,
-    "pay": "$120,000 to $160,000",
-    "fresh": false,
-    "recent": false,
-    "years": 2.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "Microsoft 365",
-      "Windows",
-      "backup",
-      "support",
-      "troubleshooting"
-    ],
-    "review": [
-      "domain experience",
-      "experience equivalency",
-      "unresolved requirement"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798270310.808122,
-    "latency": 20357231.81
-  },
-  {
-    "name": "OpenEye",
-    "source": "greenhouse",
-    "slug": "openeye",
-    "title": "Software QA Specialist II",
-    "location": "Liberty Lake, Washington",
-    "url": "https://job-boards.greenhouse.io/openeye/jobs/8597515002",
-    "date": "2026-06-17",
-    "skills": [
-      "Jira",
-      "SQL",
-      "support",
-      "testing",
-      "troubleshooting"
-    ],
-    "keys": [
-      "23c372e389abe1030ac2a1c39d5501fc63b21f775da22b10b8e9f7c917532dde",
-      "53c2fa9b170b2e745c27f9081ace44265c89b4b133a7fa1b57ba4f4689f2a420"
-    ],
-    "score": 14,
-    "pay": "$22.00 - $28.00 per hour (one of multiple ranges)",
-    "fresh": false,
-    "recent": false,
-    "years": 2.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "Jira",
-      "SQL",
-      "testing",
-      "troubleshooting"
-    ],
-    "review": [
-      "experience equivalency",
-      "unresolved requirement"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798270237.946159,
-    "latency": 16544977.95
-  },
-  {
-    "name": "Sigma Computing",
-    "source": "greenhouse",
-    "slug": "sigmacomputing",
-    "title": "GTM Engineer",
-    "location": "New York, New York",
-    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8242008003",
-    "date": "2026-12-23",
-    "skills": [
-      "Git",
-      "Python",
       "SQL",
       "dashboards",
-      "data modeling"
-    ],
-    "keys": [
-      "44cae32a05974f9d03af4545d3cf8e79717e4fdc640ac93f35011c8f38a554f5",
-      "5871a3bd9a937a21b32be8a6583bce6609f583a58cbcd2c17b8aa6933782e527"
-    ],
-    "score": 14,
-    "pay": "$100K \u2013 $140K",
-    "fresh": false,
-    "recent": true,
-    "years": 0.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "Git",
-      "SQL",
-      "data modeling"
-    ],
-    "review": [
-      "unresolved requirement"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798270319.320645,
-    "latency": 221895.32
-  },
-  {
-    "name": "Base Power",
-    "source": "ashby",
-    "slug": "base-power",
-    "title": "Field Reliability & Quality Engineer",
-    "location": "Austin, TX",
-    "url": "https://jobs.ashbyhq.com/base-power/01d90134-1fc2-4a24-89b9-e79fe5b001ad",
-    "date": "2026-12-03",
-    "skills": [
-      "Grafana",
-      "Python",
-      "SQL",
-      "backup",
-      "dashboards"
-    ],
-    "keys": [
-      "8f3736a72b786c4d0083f209533b65e6b478d3ee15defb1d45d48b67ba061cea"
-    ],
-    "score": 11,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": null,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "Grafana",
-      "Python",
-      "SQL"
-    ],
-    "review": [
-      "BigQuery",
-      "bachelor's field",
-      "industry scope",
-      "unresolved requirement",
-      "seniority unclear"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798284097.701359,
-    "latency": 1975639.6
-  },
-  {
-    "name": "centuria",
-    "source": "lever",
-    "slug": "centuria",
-    "title": "Administrative Assistant - Budget Office",
-    "location": "Norman, Oklahoma",
-    "url": "https://jobs.lever.co/centuria/2bc67e81-46c1-4a60-b36e-bbe80c6d5542",
-    "date": "2026-10-19",
-    "skills": [
-      "Excel",
-      "Office",
-      "dashboards",
-      "reporting",
-      "support"
-    ],
-    "keys": [
-      "df38c951b6cb724311aeef0ddd67298e16d52cbda30c1bf288173a583aacb630"
-    ],
-    "score": 11,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": 2.0,
-    "preferred": null,
-    "date_basis": "created",
-    "sponsorship": "Eligibility review",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "Excel",
-      "Office"
-    ],
-    "review": [
-      "eligibility conditions",
-      "experience equivalency",
-      "unresolved requirement"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798250103.082926,
-    "latency": null
-  },
-  {
-    "name": "OpenEye",
-    "source": "greenhouse",
-    "slug": "openeye",
-    "title": "Systems Technician",
-    "location": "Liberty Lake, Washington",
-    "url": "https://job-boards.greenhouse.io/openeye/jobs/8949184002",
-    "date": "2026-11-17",
-    "skills": [
-      "Jira",
-      "Linux",
-      "TCP/IP",
-      "Windows",
-      "testing",
-      "troubleshooting"
-    ],
-    "keys": [
-      "a47dc3d2e8804902734eaf23a3b000fa24d1564b7d27029987ba94464ca29d57",
-      "524d475743c10ec90a9962623cd1d03afc5c28a0c4e6a435a038151e0425f5d8"
-    ],
-    "score": 11,
-    "pay": "$20.00 - $28.00 per hour (one of multiple ranges)",
-    "fresh": false,
-    "recent": false,
-    "years": 2.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "Linux",
-      "TCP/IP",
-      "Windows",
-      "testing",
-      "troubleshooting"
-    ],
-    "review": [
-      "experience equivalency"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798270237.967039,
-    "latency": 3312564.97
-  },
-  {
-    "name": "Checkr - Chile",
-    "source": "greenhouse",
-    "slug": "chile",
-    "title": "Support Engineer",
-    "location": "Santiago, Regi\u00f3n Metropolitana, Chile",
-    "url": "https://job-boards.greenhouse.io/chile/jobs/8401143",
-    "date": "2026-11-26",
-    "skills": [
-      "Jira",
-      "Prometheus",
-      "Python",
-      "REST",
-      "SQL",
-      "documentation",
-      "support",
-      "troubleshooting"
-    ],
-    "keys": [
-      "27c7fb4e3e8ae3966b9d14d622de66be0cdab84f0b94b2ee1fff3bac6333a449",
-      "6e98038ca23a92965b91da833f500cb62320acd5dfcf732c9aa3ad7b34d05142"
-    ],
-    "score": 10,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": 2.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "Prometheus",
-      "REST",
-      "SQL",
-      "troubleshooting"
-    ],
-    "review": [
-      "Confluence",
-      "Salesforce",
-      "experience equivalency"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798270288.47871,
-    "latency": 2562955.48
-  },
-  {
-    "name": "Verkada",
-    "source": "greenhouse",
-    "slug": "verkada",
-    "title": "Technical Support Engineer - University Graduate 2027",
-    "location": "San Mateo, CA United States",
-    "url": "https://job-boards.greenhouse.io/verkada/jobs/5121488007",
-    "date": "2026-09-08",
-    "skills": [
-      "Linux",
-      "Python",
-      "support",
-      "troubleshooting"
-    ],
-    "keys": [
-      "88b0b4f68228c1dd54543b06cf7b66ae2b974070e924bcd462244208eb962085",
-      "1909c38124b51ec79eb444fe5a24aa5638c5cce6c243c783ecc98c6082542790"
-    ],
-    "score": 10,
-    "pay": "$46 \u2014 $50",
-    "fresh": false,
-    "recent": false,
-    "years": null,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Explicit offer",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "Linux",
-      "troubleshooting"
-    ],
-    "review": [
-      "duties unclear",
-      "seniority unclear"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798270212.19716,
-    "latency": 9358751.2
-  },
-  {
-    "name": "Confido",
-    "source": "ashby",
-    "slug": "confido",
-    "title": "Analytics Engineer, Finance",
-    "location": "NYC Office",
-    "url": "https://jobs.ashbyhq.com/confido/50c22a78-47d1-4c7d-a05c-deaa4912e824",
-    "date": "2026-11-04",
-    "skills": [
-      "SQL",
-      "Tableau",
-      "dashboards",
-      "data modeling"
-    ],
-    "keys": [
-      "0553631abc7ba1ef2146beabf883399d1fe98088c73e348a21e6e985487a38fe"
-    ],
-    "score": 9,
-    "pay": "$125K - $175K",
-    "fresh": false,
-    "recent": false,
-    "years": 2.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "SQL"
-    ],
-    "review": [
-      "CRM",
-      "ERP",
-      "Snowflake",
-      "dbt",
-      "unresolved requirement",
-      "production engineering scope"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798284159.532847,
-    "latency": 4455614.84
-  },
-  {
-    "name": "deleteme",
-    "source": "lever",
-    "slug": "deleteme",
-    "title": "Revenue Operations Engineer",
-    "location": "United States",
-    "url": "https://jobs.lever.co/deleteme/3cf2140b-24e3-4eb5-8cb5-46c824d92e4b",
-    "date": "2026-12-08",
-    "skills": [
-      "Excel",
-      "Git",
-      "SQL",
-      "dashboards",
-      "data modeling"
-    ],
-    "keys": [
-      "57317ca8d817520c118249539ae0f48a7e8168872a2a8bd1cbda8522882ce41f"
-    ],
-    "score": 9,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": 2.0,
-    "preferred": null,
-    "date_basis": "created",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "Excel",
-      "Git",
-      "SQL",
-      "data modeling"
-    ],
-    "review": [
-      "HubSpot",
-      "Salesforce",
-      "data science",
-      "experience equivalency",
-      "unresolved requirement"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798246777.524345,
-    "latency": null
-  },
-  {
-    "name": "OpenEye",
-    "source": "greenhouse",
-    "slug": "openeye",
-    "title": "Hardware Qualification Technician II",
-    "location": "Liberty Lake, Washington",
-    "url": "https://job-boards.greenhouse.io/openeye/jobs/8986040002",
-    "date": "2026-12-17",
-    "skills": [
-      "Jira",
-      "Linux",
-      "TCP/IP",
-      "Windows",
-      "support",
-      "troubleshooting"
-    ],
-    "keys": [
-      "935df066d32455fb62ef38bd7550270fb6ba7f5aea1e32c0f69e08d3cd47ec5f",
-      "a2e73cf384180450b8023a413d7bcc9235076d659aa52a3d926f88298079cb4b"
-    ],
-    "score": 9,
-    "pay": "$20.00 - $25.00 per hour (one of multiple ranges)",
-    "fresh": false,
-    "recent": true,
-    "years": 2.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "Linux",
-      "TCP/IP",
-      "support",
-      "troubleshooting"
-    ],
-    "review": [
-      "experience equivalency",
-      "unresolved requirement"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798270237.917348,
-    "latency": 737069.92
-  },
-  {
-    "name": "Sigma Computing",
-    "source": "greenhouse",
-    "slug": "sigmacomputing",
-    "title": "AVP, Commercial and Scale Customer Success",
-    "location": "New York City, NY",
-    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8011873003",
-    "date": "2026-10-03",
-    "skills": [
-      "Python",
-      "SQL",
-      "dashboards"
-    ],
-    "keys": [
-      "78531360f1d6879cda15413ec252f58491187b4f42fddaecc1ce76bf7e500e6b",
-      "1f1a348c0b1361bdc69db1d1182502c917dcc7376392c10ab7a735c93b5684b3"
-    ],
-    "score": 9,
-    "pay": "$210k - $240k",
-    "fresh": false,
-    "recent": false,
-    "years": null,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "dashboards"
-    ],
-    "review": [
-      "depth of experience",
-      "unresolved requirement",
-      "seniority unclear"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798270319.171285,
-    "latency": 7280078.17
-  },
-  {
-    "name": "Verkada",
-    "source": "greenhouse",
-    "slug": "verkada",
-    "title": "Technical Support Engineer",
-    "location": "San Mateo, CA United States",
-    "url": "https://job-boards.greenhouse.io/verkada/jobs/5063200007",
-    "date": "2026-02-26",
-    "skills": [
-      "Linux",
-      "Python",
-      "support",
-      "troubleshooting"
-    ],
-    "keys": [
-      "ed6eabb48d73c373dc832f03c3e782c1197c714c8e9e4903b02600c7ded8cd44",
-      "fd14f6a237ab58908f56a8ef5b9a7833814d360515f84f61199afc302c576306"
-    ],
-    "score": 9,
-    "pay": "$48 \u2014 $54",
-    "fresh": false,
-    "recent": false,
-    "years": null,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Explicit offer",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "Linux"
-    ],
-    "review": [
-      "duties unclear",
-      "seniority unclear"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798270212.159502,
-    "latency": 26122766.16
-  },
-  {
-    "name": "Verkada",
-    "source": "greenhouse",
-    "slug": "verkada",
-    "title": "Technical Support Engineer - University Graduate 2026",
-    "location": "San Mateo, CA United States",
-    "url": "https://job-boards.greenhouse.io/verkada/jobs/4715534007",
-    "date": "2025-08-08",
-    "skills": [
-      "Linux",
-      "Python",
-      "support",
-      "troubleshooting"
-    ],
-    "keys": [
-      "ee1552eda2b32049bf998ba1a23a30aca1fc795a0e251a29ab5cfd433438bbd9",
-      "0b0d239042d04c686697bf9c853e720628598ba664978f2bcf9706cfaf777ec2"
-    ],
-    "score": 9,
-    "pay": "$46 \u2014 $50",
-    "fresh": false,
-    "recent": false,
-    "years": null,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Explicit offer",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "Linux"
-    ],
-    "review": [
-      "duties unclear",
-      "seniority unclear"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798270212.18023,
-    "latency": 43574633.18
-  },
-  {
-    "name": "Cara",
-    "source": "ashby",
-    "slug": "cara-ai",
-    "title": "Business and Revenue Operations",
-    "location": "New York City",
-    "url": "https://jobs.ashbyhq.com/cara-ai/16593860-18e7-43ec-9d5e-fb5457030285",
-    "date": "2026-07-27",
-    "skills": [
-      "Excel",
-      "dashboards",
-      "data validation",
-      "reporting"
-    ],
-    "keys": [
-      "d8503a6a73b352e1eabe240bc5cfd028391b12cd4314b83c6979cc48cef9c81a"
-    ],
-    "score": 8,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": 2.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "Excel",
-      "dashboards"
-    ],
-    "review": [
-      "HubSpot",
-      "domain experience",
-      "experience equivalency",
-      "unresolved requirement"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798284164.115659,
-    "latency": 13117945.15
-  },
-  {
-    "name": "Ello",
-    "source": "ashby",
-    "slug": "ello",
-    "title": "Business Analyst",
-    "location": "San Francisco, CA",
-    "url": "https://jobs.ashbyhq.com/ello/2a114b63-2d51-43d9-96d5-bfc3ad303a5a",
-    "date": "2026-12-09",
-    "skills": [
-      "SQL",
-      "dashboards",
-      "data modeling"
-    ],
-    "keys": [
-      "ed24fa93c42dadb819f7950573dd3ad4bac6916124213aac7c6c08dca49a04d4"
-    ],
-    "score": 8,
-    "pay": "$90K - $130K",
-    "fresh": false,
-    "recent": false,
-    "years": 2.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [],
-    "review": [
-      "depth of experience",
-      "domain experience",
-      "experience equivalency",
-      "unresolved requirement"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798284245.998928,
-    "latency": 1430190.93
-  },
-  {
-    "name": "Humble Robotics",
-    "source": "lever",
-    "slug": "humble-robotics",
-    "title": "Autonomy Engineer, Data",
-    "location": "San Francisco",
-    "url": "https://jobs.lever.co/humble-robotics/93ca2ae3-c549-402f-b6a6-ff0b84f554f9",
-    "date": "2026-10-27",
-    "skills": [
-      "Python",
       "data modeling",
       "data validation",
-      "migration"
-    ],
-    "keys": [
-      "4477f467823dc40e4ed9d03930712c8773e9f0cf933ee95b1e539dbf17998247"
-    ],
-    "score": 8,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": null,
-    "preferred": null,
-    "date_basis": "created",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "Python"
-    ],
-    "review": [
-      "unresolved requirement",
-      "production engineering scope"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798239809.633765,
-    "latency": null
-  },
-  {
-    "name": "Hive",
-    "source": "lever",
-    "slug": "hive",
-    "title": "Data Operations Analyst",
-    "location": "San Francisco",
-    "url": "https://jobs.lever.co/hive/f00ef9bf-f943-495e-8936-e8cedb53ee46",
-    "date": "2026-10-15",
-    "skills": [
       "requirements"
     ],
     "keys": [
-      "a8de98377f127748aca5f2bd62ba9aade188402e52d28b654a75187918e8d9a1"
+      "8130175dfc0588bf3aaac8a2fee5f5bfe53d4963e800df2056e13d44ad41caa4"
     ],
-    "score": 7,
-    "pay": "$60,000 - $85,000",
+    "score": 38,
+    "pay": "USD 140000\u2013170000 per-year-salary",
     "fresh": false,
     "recent": false,
-    "years": 0.0,
+    "years": null,
     "preferred": null,
     "date_basis": "created",
     "sponsorship": "Unknown",
     "category": "Potential match",
     "education": null,
-    "checks": [],
+    "checks": [
+      "ETL",
+      "PostgreSQL",
+      "Python",
+      "SQL",
+      "dashboards",
+      "data modeling",
+      "data validation",
+      "requirements"
+    ],
     "review": [
-      "limited evidence"
+      "data science",
+      "unresolved requirement",
+      "production engineering scope"
     ],
     "gaps": [],
     "status": "report_only",
-    "first_seen": 1798239179.328216,
+    "first_seen": 1798252711.972848,
     "latency": null
   },
   {
-    "name": "Base Power",
+    "name": "Wayve",
     "source": "ashby",
-    "slug": "base-power",
-    "title": "Deployment Specialist (Field Operations)",
-    "location": "Austin, TX",
-    "url": "https://jobs.ashbyhq.com/base-power/2d211740-29ae-4306-a542-dff3d9a24531",
-    "date": "2026-11-19",
+    "slug": "wayve",
+    "title": "Data Engineer, Security Analytics",
+    "location": "Sunnyvale, California USA",
+    "url": "https://jobs.ashbyhq.com/wayve/330f5ef2-63e5-4de1-aa2c-a7581a07ea1a",
+    "date": "2026-11-13",
     "skills": [
-      "SQL",
-      "dashboards"
-    ],
-    "keys": [
-      "fb8af573e2d5fcf004721fd5d847eb747927c2a87db3ed2583cb682da12747ba"
-    ],
-    "score": 6,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": null,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "SQL",
-      "dashboards"
-    ],
-    "review": [
-      "depth of experience",
-      "unresolved requirement",
-      "seniority unclear"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798284097.710221,
-    "latency": 3154911.93
-  },
-  {
-    "name": "Base Power",
-    "source": "ashby",
-    "slug": "base-power",
-    "title": "Market Analyst",
-    "location": "Austin, TX",
-    "url": "https://jobs.ashbyhq.com/base-power/5427e135-c24f-4ddd-8c1a-0eeabee17ca4",
-    "date": "2026-10-22",
-    "skills": [
+      "ETL",
       "Python",
-      "SQL"
-    ],
-    "keys": [
-      "6a57ed503bf35f09bfa08a3c961b07cd23c6fbd0d56352f7721ebee0e3626468"
-    ],
-    "score": 6,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": null,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "Python",
-      "SQL"
-    ],
-    "review": [
-      "domain experience",
-      "unresolved requirement",
-      "seniority unclear"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798284097.754103,
-    "latency": 5582692.12
-  },
-  {
-    "name": "GitLab",
-    "source": "greenhouse",
-    "slug": "gitlab",
-    "title": "Intermediate Backend Engineer",
-    "location": "Remote, Canada; Remote, United States",
-    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952867002",
-    "date": "2026-12-08",
-    "skills": [
-      "CI/CD",
-      "Git",
-      "PostgreSQL",
+      "SQL",
+      "dashboards",
       "data modeling",
-      "migration"
+      "data validation",
+      "reporting"
     ],
     "keys": [
-      "926742d041520f60124ecf59514efeb969c0799594ba19b6e29a761c7eda33fb",
-      "2b13417cdf89d00acadfba62972685a5d021e0d12d730fe01ed91bc7144eb59a"
+      "7a66c6c47a78662ba1cee2e59a2baead25b81f4faf81aa99393de0956ed0d7d8"
     ],
-    "score": 6,
-    "pay": null,
+    "score": 26,
+    "pay": "$186.1K - $243.3K",
     "fresh": false,
     "recent": false,
     "years": null,
@@ -1077,32 +118,84 @@
     "education": null,
     "checks": [],
     "review": [
-      "Ruby",
       "depth of experience",
       "unresolved requirement",
-      "no explicit minimum"
+      "no explicit minimum",
+      "production engineering scope"
     ],
     "gaps": [],
     "status": "report_only",
-    "first_seen": 1798239211.409966,
-    "latency": 1474122.41
+    "first_seen": 1798286281.831343,
+    "latency": 3747096.3
   },
   {
-    "name": "Hive",
-    "source": "lever",
-    "slug": "hive",
-    "title": "Business Analyst, Deploy Models",
-    "location": "San Francisco",
-    "url": "https://jobs.lever.co/hive/fed48f5e-bb33-4c06-8414-576c6bb247cb",
-    "date": "2026-10-15",
+    "name": "Wellmark",
+    "source": "smartrecruiters",
+    "slug": "WellmarkInc",
+    "title": "Data Wrangler",
+    "location": "Des Moines, Iowa, United States",
+    "url": "https://jobs.smartrecruiters.com/WellmarkInc/744000169171599",
+    "date": "2026-12-28",
     "skills": [
-      "Python"
+      "Excel",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Tableau",
+      "dashboards",
+      "data modeling",
+      "data validation",
+      "requirements",
+      "support"
     ],
     "keys": [
-      "d13e9663872befb85749ea282afff29d310079f0cd8f830d21e49c202b8c9311"
+      "0d1ebf2757416d2e5c80bec35914ea0ed3eb9ae18aacaf9f4ec9f6311033cbd6"
     ],
-    "score": 6,
-    "pay": "$80,000 - $100,000",
+    "score": 22,
+    "pay": null,
+    "fresh": true,
+    "recent": true,
+    "years": null,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Potential match",
+    "education": null,
+    "checks": [
+      "Excel",
+      "SQL",
+      "data validation"
+    ],
+    "review": [
+      "bachelor's field",
+      "degree field",
+      "unresolved requirement"
+    ],
+    "gaps": [],
+    "status": "report_only",
+    "first_seen": 1798509245.539345,
+    "latency": 17852.34
+  },
+  {
+    "name": "Life.Church",
+    "source": "lever",
+    "slug": "life",
+    "title": "Infrastructure Engineer",
+    "location": "Edmond, OK",
+    "url": "https://jobs.lever.co/life/34a14720-0d19-452a-86eb-8cb021426381",
+    "date": "2026-05-28",
+    "skills": [
+      "Active Directory",
+      "Microsoft 365",
+      "Python",
+      "backup",
+      "replication"
+    ],
+    "keys": [
+      "e5e33ef97c4b1916c515f086e739ca6a9c318a99a95acfe58dececbd34739ff9"
+    ],
+    "score": 20,
+    "pay": null,
     "fresh": false,
     "recent": false,
     "years": 1.0,
@@ -1112,40 +205,167 @@
     "category": "Potential match",
     "education": null,
     "checks": [
-      "Python"
+      "Azure"
     ],
     "review": [
-      "ML",
-      "unresolved requirement",
-      "limited evidence"
+      "Azure",
+      "unresolved requirement"
     ],
     "gaps": [],
     "status": "report_only",
-    "first_seen": 1798239179.328216,
+    "first_seen": 1798252718.479143,
     "latency": null
   },
   {
-    "name": "Tastylive",
+    "name": "Life.Church",
+    "source": "lever",
+    "slug": "life",
+    "title": "Applications Administrator",
+    "location": "Edmond, OK",
+    "url": "https://jobs.lever.co/life/962835d4-56cc-4ad9-a52d-39b3bd20838d",
+    "date": "2026-07-20",
+    "skills": [
+      "Entra ID",
+      "Microsoft 365",
+      "Python",
+      "documentation",
+      "support",
+      "troubleshooting"
+    ],
+    "keys": [
+      "6cc08f3d917da7677be0e0cf5989f995d4812144f0d59be6c19b85d9b39ed194"
+    ],
+    "score": 19,
+    "pay": null,
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": 3.0,
+    "date_basis": "created",
+    "sponsorship": "Unknown",
+    "category": "Potential match",
+    "education": null,
+    "checks": [
+      "Entra ID",
+      "troubleshooting"
+    ],
+    "review": [
+      "unresolved requirement"
+    ],
+    "gaps": [],
+    "status": "report_only",
+    "first_seen": 1798252718.443657,
+    "latency": null
+  },
+  {
+    "name": "Monster Energy",
     "source": "greenhouse",
-    "slug": "tastylive",
-    "title": "AML Analyst (Governance)",
-    "location": "Chicago, Illinois",
-    "url": "https://job-boards.greenhouse.io/tastylive/jobs/6264923004",
-    "date": "2026-11-18",
+    "slug": "monsterenergy",
+    "title": "Logistics TMS Analyst",
+    "location": "USA - Corona, CA; USA - Rogers, AR",
+    "url": "https://job-boards.greenhouse.io/monsterenergy/jobs/4485737009",
+    "date": "2026-11-09",
+    "skills": [
+      "Office",
+      "Power BI",
+      "SQL",
+      "Tableau",
+      "data validation"
+    ],
+    "keys": [
+      "93531169f377ca9267e608fa708ab2c52013ac44ab31011653e58ff07efe2d39",
+      "0695dd922d0f3b14c2444d7c66de61e1e7f56b350e3837646fe4bce0865bfbda"
+    ],
+    "score": 18,
+    "pay": "$19 \u2014 $26",
+    "fresh": false,
+    "recent": false,
+    "years": 1.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Potential match",
+    "education": null,
+    "checks": [
+      "Office",
+      "Power BI",
+      "SQL",
+      "Tableau"
+    ],
+    "review": [
+      "bachelor's field",
+      "unresolved requirement"
+    ],
+    "gaps": [],
+    "status": "report_only",
+    "first_seen": 1798273169.818524,
+    "latency": 4011362.82
+  },
+  {
+    "name": "vCluster Labs",
+    "source": "ashby",
+    "slug": "vClusterLabs",
+    "title": "People Engineer (AI Engineer for HR)",
+    "location": "United States",
+    "url": "https://jobs.ashbyhq.com/vClusterLabs/3e372ebf-b7d7-4bec-bf9c-3e77f049bbb0",
+    "date": "2026-12-17",
+    "skills": [
+      "Git",
+      "Jira",
+      "Python",
+      "dashboards",
+      "data validation"
+    ],
+    "keys": [
+      "385e73d73f5d6b2e8f44c00592ddf5381bf5ed3c070c3d3c7a99a717e8f26cb9"
+    ],
+    "score": 13,
+    "pay": "$90K - $130K",
+    "fresh": false,
+    "recent": true,
+    "years": 2.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Potential match",
+    "education": null,
+    "checks": [
+      "Python",
+      "dashboards"
+    ],
+    "review": [
+      "Kubernetes",
+      "experience equivalency",
+      "unresolved requirement"
+    ],
+    "gaps": [],
+    "status": "report_only",
+    "first_seen": 1798286354.841656,
+    "latency": 740824.97
+  },
+  {
+    "name": "ConvenientMD",
+    "source": "greenhouse",
+    "slug": "convenientmd",
+    "title": "Financial Analyst",
+    "location": "Portsmouth, New Hampshire, United States",
+    "url": "https://job-boards.greenhouse.io/convenientmd/jobs/5519806008",
+    "date": "2026-12-23",
     "skills": [
       "Excel",
-      "SQL",
-      "dashboards",
+      "Office",
+      "Power BI",
+      "data validation",
       "reporting"
     ],
     "keys": [
-      "fb1d335c9be87db44253da19edd59d794e0078e5ffd1a946bc668137432baf0d",
-      "c259aabf6031e24f5d071407db15ea6c18d1b824b53ec7babed446685505ef33"
+      "516d707246be8515d191430a1d6c58f49ba393e95e385bea7bc992f56bb28acd",
+      "4a6af8eb07c0ea429b60acc643ed3c00399d0d58b5ecc380f4311324600d720e"
     ],
-    "score": 6,
-    "pay": "$75,000-$95,000",
+    "score": 12,
+    "pay": null,
     "fresh": false,
-    "recent": false,
+    "recent": true,
     "years": 2.0,
     "preferred": null,
     "date_basis": "published",
@@ -1154,26 +374,112 @@
     "education": null,
     "checks": [
       "Excel",
+      "Office",
+      "Power BI",
+      "data validation",
       "reporting"
     ],
     "review": [
-      "experience equivalency",
-      "unresolved requirement",
-      "transferable duties"
+      "bachelor's field",
+      "domain experience",
+      "industry scope"
     ],
     "gaps": [],
     "status": "report_only",
-    "first_seen": 1798266354.708942,
-    "latency": 3228402.71
+    "first_seen": 1798273245.706346,
+    "latency": 209719.71
   },
   {
-    "name": "Watershed",
+    "name": "Factory",
     "source": "ashby",
-    "slug": "Watershed",
-    "title": "Customer data specialist, US (fixed-term)",
-    "location": "New York City",
-    "url": "https://jobs.ashbyhq.com/Watershed/94a4a3bf-5a8c-44e4-ab78-de855d875d23",
-    "date": "2026-10-06",
+    "slug": "factory",
+    "title": "Technical Support Engineer - US",
+    "location": "San Francisco, CA",
+    "url": "https://jobs.ashbyhq.com/factory/fa8c6db5-7dbf-4366-aa64-88a6608895cd",
+    "date": "2026-08-24",
+    "skills": [
+      "CI/CD",
+      "Python",
+      "dashboards",
+      "firewalls",
+      "support"
+    ],
+    "keys": [
+      "94a9cbe379e1c1edf3ec571b02c1c741797fb23e1a5485cca4cd1eff003c5643"
+    ],
+    "score": 12,
+    "pay": null,
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Potential match",
+    "education": null,
+    "checks": [
+      "Python",
+      "firewalls"
+    ],
+    "review": [
+      "AWS",
+      "Azure",
+      "GCP",
+      "Palo Alto Networks",
+      "depth of experience",
+      "unresolved requirement",
+      "seniority unclear"
+    ],
+    "gaps": [],
+    "status": "report_only",
+    "first_seen": 1798286280.559388,
+    "latency": 10687166.75
+  },
+  {
+    "name": "NICE",
+    "source": "greenhouse",
+    "slug": "nice",
+    "title": "People Analytics Analyst",
+    "location": "USA - Hoboken, NJ",
+    "url": "https://boards.eu.greenhouse.io/nice/jobs/4935623101?gh_jid=4935623101",
+    "date": "2026-07-22",
+    "skills": [
+      "Excel",
+      "Power BI",
+      "dashboards",
+      "data modeling"
+    ],
+    "keys": [
+      "3e0be4978f32fe633396fabc38057aa8f69a87cfdffbd0a09c611d847cee420b",
+      "860b9c9edfcbed1b1d25149ef711f48d35ffdd278e056e18d6718903d1efea2f"
+    ],
+    "score": 12,
+    "pay": "$65,870 \u2013 $109,784 per year",
+    "fresh": false,
+    "recent": false,
+    "years": 2.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Potential match",
+    "education": null,
+    "checks": [],
+    "review": [
+      "unresolved requirement"
+    ],
+    "gaps": [],
+    "status": "report_only",
+    "first_seen": 1798273154.675744,
+    "latency": 13528933.68
+  },
+  {
+    "name": "certik",
+    "source": "lever",
+    "slug": "certik",
+    "title": "Financial Analyst",
+    "location": "New York, New York / Remote",
+    "url": "https://jobs.lever.co/certik/afd3ad02-a1e1-42a1-a2f8-b6c1d0353049",
+    "date": "2026-10-23",
     "skills": [
       "Excel",
       "Python",
@@ -1182,159 +488,10 @@
       "reporting"
     ],
     "keys": [
-      "9869508b50584089edfee5e81390b1729ee29c36c170e47c6fee7ae3dd55c570"
+      "5eeecccf591b3b2f90b4331ed5a90605dd74092e2f111e448c7a0e8534eb169e"
     ],
-    "score": 6,
-    "pay": "$57,690 - $70,500",
-    "fresh": false,
-    "recent": false,
-    "years": 2.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [],
-    "review": [
-      "employment type",
-      "experience equivalency",
-      "duties unclear",
-      "unresolved requirement"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798282541.870977,
-    "latency": 6983908.01
-  },
-  {
-    "name": "Atomic Industries, Inc.",
-    "source": "greenhouse",
-    "slug": "atomicindustriesinc",
-    "title": "Production Technician (1st and 2nd Shift)",
-    "location": "Shelby Township, MI",
-    "url": "https://job-boards.greenhouse.io/atomicindustriesinc/jobs/4505170009",
-    "date": "2026-11-12",
-    "skills": [
-      "dashboards",
-      "troubleshooting"
-    ],
-    "keys": [
-      "b0bc554bd0d9b31c290c3dc0475e1b6ceffd4288fee7b7809c170962f17e2e54",
-      "22ba6cb3a54621455c473f6e719fefee43a50a98a782ee6c20f870826738d9b7"
-    ],
-    "score": 5,
-    "pay": "$25 \u2013 $27 per hour",
-    "fresh": false,
-    "recent": false,
-    "years": null,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [],
-    "review": [
-      "unresolved requirement",
-      "no explicit minimum",
-      "limited evidence"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798270296.649522,
-    "latency": 3768534.65
-  },
-  {
-    "name": "Atomic Industries, Inc.",
-    "source": "greenhouse",
-    "slug": "atomicindustriesinc",
-    "title": "Production Technician (Nights\u20133rd Shift)",
-    "location": "Shelby Township, MI",
-    "url": "https://job-boards.greenhouse.io/atomicindustriesinc/jobs/4458865009",
-    "date": "2026-10-20",
-    "skills": [
-      "dashboards",
-      "troubleshooting"
-    ],
-    "keys": [
-      "67fe73c5b735e1796cc3b5c3425f0fcb39cb718a4a529340d818e38bd0e5a521",
-      "3a9a8ecc06705cb6321a0e86db8c466c6b260b2c4169ef458691d0327c3a065b"
-    ],
-    "score": 5,
-    "pay": "$25 \u2013 $27 per hour",
-    "fresh": false,
-    "recent": false,
-    "years": null,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [],
-    "review": [
-      "unresolved requirement",
-      "no explicit minimum",
-      "limited evidence"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798270296.667655,
-    "latency": 5742211.67
-  },
-  {
-    "name": "Turn/River Capital",
-    "source": "ashby",
-    "slug": "turn-river",
-    "title": "Analyst, Strategic Finance",
-    "location": "San Francisco, CA",
-    "url": "https://jobs.ashbyhq.com/turn-river/78746989-7ea3-45c9-be34-1357a8d3680b",
-    "date": "2026-11-03",
-    "skills": [
-      "SQL",
-      "dashboards"
-    ],
-    "keys": [
-      "fb9c593094300173599007e7045435c01fa0f205867136dda08db79a3b9110fe"
-    ],
-    "score": 5,
-    "pay": "$145,000 - $155,000,",
-    "fresh": false,
-    "recent": false,
-    "years": 2.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Potential match",
-    "education": null,
-    "checks": [
-      "SQL"
-    ],
-    "review": [
-      "domain experience",
-      "experience equivalency",
-      "unresolved requirement"
-    ],
-    "gaps": [],
-    "status": "report_only",
-    "first_seen": 1798284108.394092,
-    "latency": 4613156.44
-  },
-  {
-    "name": "duetti",
-    "source": "lever",
-    "slug": "duetti",
-    "title": "Business Analyst",
-    "location": "New York, NY",
-    "url": "https://jobs.lever.co/duetti/55407ba9-d30b-4c0d-a7f7-920d34bce312",
-    "date": "2026-12-11",
-    "skills": [
-      "Excel",
-      "SQL"
-    ],
-    "keys": [
-      "325b1577f2a96e0efebc6fac35c17df27b7a9e4faa9214dfe73a190c13685a94"
-    ],
-    "score": 4,
-    "pay": "USD 100000\u2013125000 per-year-salary",
+    "score": 11,
+    "pay": "$70,000 - $90,000",
     "fresh": false,
     "recent": false,
     "years": 1.0,
@@ -1347,35 +504,309 @@
       "Excel"
     ],
     "review": [
-      "bachelor's field",
       "domain experience",
-      "duties unclear",
+      "industry scope",
       "unresolved requirement"
     ],
     "gaps": [],
     "status": "report_only",
-    "first_seen": 1798250041.969684,
+    "first_seen": 1798250192.722426,
     "latency": null
   },
   {
-    "name": "Vestmark",
+    "name": "Charles River Associates",
     "source": "greenhouse",
-    "slug": "vestmark",
-    "title": "Trade Support Engineer",
-    "location": "Wakefield, MA",
-    "url": "https://job-boards.greenhouse.io/vestmark/jobs/8411897",
-    "date": "2026-11-24",
+    "slug": "charlesriverassociates",
+    "title": "Identity Access Management Engineer (IT Services)",
+    "location": "Boston, MA, United States; Chicago, IL, United States; College Station, TX, United States; Dallas, Texas, United States; Houston, Texas, United States; Oakland, CA, United States",
+    "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8303960",
+    "date": "2026-10-21",
     "skills": [
-      "Jira",
-      "SQL",
-      "support"
+      "Active Directory",
+      "Entra ID",
+      "REST"
     ],
     "keys": [
-      "bbf5fdf59c22fb6fae80c7dfe4d29d3aeef02aa54084d3e8cc3d9380270addd1",
-      "0bf101397c526c53ddd409baa7919494794494191357d0958e3eede7c43f44b7"
+      "c2f7cc3d2a539389499ea506b22e188b1f445eece6d3e62f60fdc0e148b3b62d",
+      "210c88a4bea8bb7b22a209f475116bfc9758090f164f268f941b1f6f226a6fd7"
     ],
-    "score": 0,
-    "pay": "$65,000 \u2014 $85,000",
+    "score": 10,
+    "pay": "$130,000-$152,500",
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": 8.0,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Potential match",
+    "education": null,
+    "checks": [],
+    "review": [
+      "Azure",
+      "IAM",
+      "PowerShell",
+      "unresolved requirement",
+      "no explicit minimum"
+    ],
+    "gaps": [],
+    "status": "report_only",
+    "first_seen": 1798273207.056155,
+    "latency": 5721603.06
+  },
+  {
+    "name": "NICE",
+    "source": "greenhouse",
+    "slug": "nice",
+    "title": "HR Operations Specialist",
+    "location": "USA - Sandy, UT",
+    "url": "https://boards.eu.greenhouse.io/nice/jobs/5036271101?gh_jid=5036271101",
+    "date": "2026-11-14",
+    "skills": [
+      "Excel",
+      "Office",
+      "Power BI",
+      "dashboards",
+      "data validation",
+      "migration"
+    ],
+    "keys": [
+      "5ac7cd663d64e552c3100bb775ddff406b68d39d3619b6da56de42f7585228ce",
+      "bfad97a68a751b4ffbca18315ac1f48419884280d07b821a52a9756d217a8644"
+    ],
+    "score": 10,
+    "pay": "$60,852 \u2013 $101,419 per year",
+    "fresh": false,
+    "recent": false,
+    "years": 1.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Potential match",
+    "education": null,
+    "checks": [
+      "Power BI"
+    ],
+    "review": [
+      "Oracle",
+      "SOC 2",
+      "bachelor's field",
+      "degree field",
+      "domain experience",
+      "specialized technology or workflow",
+      "unresolved requirement"
+    ],
+    "gaps": [],
+    "status": "report_only",
+    "first_seen": 1798273154.634068,
+    "latency": 3656007.63
+  },
+  {
+    "name": "Arthur AI",
+    "source": "ashby",
+    "slug": "arthur-ai",
+    "title": "Forward Deployed Engineer",
+    "location": "Main (Hybrid)",
+    "url": "https://jobs.ashbyhq.com/arthur-ai/71fdd6b2-93c5-47bd-91e5-e83084fb0d6a",
+    "date": "2026-06-22",
+    "skills": [
+      "SQL",
+      "dashboards"
+    ],
+    "keys": [
+      "31573d0c77db3d8f02c380c5f4531d6e70c5b0b29c663baf62c42658a61ea48d"
+    ],
+    "score": 9,
+    "pay": "$170,000 - $220,000,",
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Potential match",
+    "education": null,
+    "checks": [],
+    "review": [
+      "unresolved requirement",
+      "no explicit minimum"
+    ],
+    "gaps": [],
+    "status": "report_only",
+    "first_seen": 1798286267.637126,
+    "latency": 16149895.45
+  },
+  {
+    "name": "Helsing",
+    "source": "greenhouse",
+    "slug": "helsing",
+    "title": "People Operations Associate (Onboarding and Data)",
+    "location": "Washington, DC",
+    "url": "https://helsing.ai/jobs/5043812101?gh_jid=5043812101",
+    "date": "2026-11-23",
+    "skills": [
+      "Excel",
+      "dashboards",
+      "data validation",
+      "requirements"
+    ],
+    "keys": [
+      "4f06202855272e3159c0eaf971ddf4da2cfd4780f318419785dcba8f811d6703",
+      "ea04623e15e62b7bfa47b8d3ce3fccd981b56fb0b94b48d2517814521f9568a4"
+    ],
+    "score": 9,
+    "pay": "$75,000-$110,000",
+    "fresh": false,
+    "recent": false,
+    "years": 2.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Potential match",
+    "education": null,
+    "checks": [
+      "Excel"
+    ],
+    "review": [
+      "experience equivalency",
+      "specialized technology or workflow",
+      "unresolved requirement"
+    ],
+    "gaps": [],
+    "status": "report_only",
+    "first_seen": 1798273221.864932,
+    "latency": 2829726.86
+  },
+  {
+    "name": "Career Team",
+    "source": "greenhouse",
+    "slug": "careerteam",
+    "title": "Workforce Development Data Specialist",
+    "location": "Maryland, United States",
+    "url": "https://job-boards.greenhouse.io/careerteam/jobs/4764754005",
+    "date": "2026-12-15",
+    "skills": [
+      "dashboards"
+    ],
+    "keys": [
+      "e92d4ee2a26b64fe670d3c2fcad7334b547c88b3ab43f5200de6df7cd86df8ad",
+      "05c09e53785a01ff387614c7ae29e1de336fb7adda16e4bdc07978dc9fbdfa12"
+    ],
+    "score": 8,
+    "pay": "$45,000-$51,000",
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": 2.0,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Potential match",
+    "education": null,
+    "checks": [],
+    "review": [
+      "unresolved requirement",
+      "no explicit minimum",
+      "limited evidence"
+    ],
+    "gaps": [],
+    "status": "report_only",
+    "first_seen": 1798273174.474836,
+    "latency": 926743.47
+  },
+  {
+    "name": "eClerx",
+    "source": "oracle",
+    "slug": "fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
+    "title": "Voting Support Analyst",
+    "location": "Raleigh, North Carolina, United States",
+    "url": "https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86206",
+    "date": "2026-12-22",
+    "skills": [
+      "SQL",
+      "data modeling"
+    ],
+    "keys": [
+      "e79ce40957eb033916fa7bbb48becda929d04b273263b46b7b47a46e4df709f5"
+    ],
+    "score": 8,
+    "pay": "$45,000-$55,000",
+    "fresh": false,
+    "recent": true,
+    "years": null,
+    "preferred": null,
+    "date_basis": "publication day",
+    "sponsorship": "Unknown",
+    "category": "Potential match",
+    "education": null,
+    "checks": [
+      "SQL",
+      "data modeling"
+    ],
+    "review": [
+      "seniority unclear"
+    ],
+    "gaps": [],
+    "status": "report_only",
+    "first_seen": 1798239793.225959,
+    "latency": null
+  },
+  {
+    "name": "TerraFirma",
+    "source": "ashby",
+    "slug": "TerraFirma-Inc",
+    "title": "IT Technician",
+    "location": "Robot Ranch (Austin, TX)",
+    "url": "https://jobs.ashbyhq.com/TerraFirma-Inc/c53908c0-bf1e-46f4-bf16-472d32fae684",
+    "date": "2026-11-30",
+    "skills": [
+      "DHCP",
+      "Linux",
+      "Windows",
+      "support",
+      "troubleshooting"
+    ],
+    "keys": [
+      "d0a331f2d46d1576c8182b569dd8fdaa9f13b3fc63f41f7ebc690f9a8493c9b1"
+    ],
+    "score": 8,
+    "pay": null,
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": 1.0,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Potential match",
+    "education": null,
+    "checks": [
+      "Windows",
+      "troubleshooting"
+    ],
+    "review": [
+      "unresolved requirement",
+      "seniority unclear"
+    ],
+    "gaps": [],
+    "status": "report_only",
+    "first_seen": 1798286296.188676,
+    "latency": 2205824.25
+  },
+  {
+    "name": "Wayve",
+    "source": "ashby",
+    "slug": "wayve",
+    "title": "Safety Assurance Analyst",
+    "location": "Sunnyvale, California USA",
+    "url": "https://jobs.ashbyhq.com/wayve/221cde72-b8fc-4ab4-94e9-d525383c54dc",
+    "date": "2026-11-03",
+    "skills": [
+      "dashboards",
+      "data validation"
+    ],
+    "keys": [
+      "f32b63556094586549d30770353fddf1b6fee30c0da123f60bb7520fdef43aa7"
+    ],
+    "score": 8,
+    "pay": "$101K - $149.1K",
     "fresh": false,
     "recent": false,
     "years": null,
@@ -1385,310 +816,152 @@
     "category": "Potential match",
     "education": null,
     "checks": [
-      "Jira"
+      "dashboards",
+      "data validation"
     ],
     "review": [
-      "degree field",
-      "domain experience",
+      "depth of experience",
       "unresolved requirement",
-      "transferable duties",
       "seniority unclear"
     ],
     "gaps": [],
     "status": "report_only",
-    "first_seen": 1798270300.251441,
-    "latency": 2730256.25
+    "first_seen": 1798286281.924861,
+    "latency": 4557772.51
   },
   {
-    "name": "Cerebras",
+    "name": "Air Apps",
     "source": "ashby",
-    "slug": "cerebras",
-    "title": "Infrastructure Systems Engineer \u2013 Linux, Storage & Automation",
-    "location": "Sunnyvale, CA",
-    "url": "https://jobs.ashbyhq.com/cerebras/dbb21f89-1e93-4142-99da-8fe7c5d62e8b",
-    "date": "2026-10-19",
+    "slug": "airapps",
+    "title": "Quality Assurance Analyst",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/airapps/d0c85bbc-7ca7-4eda-b2a5-3c06b6413247",
+    "date": "2026-04-24",
     "skills": [
-      "Bash",
-      "DHCP",
-      "DNS",
-      "Git",
-      "Linux",
-      "Python",
-      "TCP/IP",
-      "backup",
-      "documentation",
-      "migration",
-      "replication",
-      "troubleshooting",
-      "virtual machines"
-    ],
-    "keys": [
-      "a5396c516edb152caecbabf743e9531cbbbd5a086f63c319087114c99c367d37"
-    ],
-    "score": 36,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": null,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Ansible",
-      "Bash",
-      "DHCP",
-      "DNS",
-      "Docker",
-      "Git",
-      "Kubernetes",
-      "Linux",
-      "Python",
-      "TCP/IP",
-      "migration",
-      "troubleshooting",
-      "virtual machines"
-    ],
-    "review": [
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "Ansible",
-      "Docker",
-      "Kubernetes"
-    ],
-    "status": "report_only",
-    "first_seen": 1798239225.276787,
-    "latency": 5804948.14
-  },
-  {
-    "name": "zeta",
-    "source": "lever",
-    "slug": "zeta",
-    "title": "PostgreSQL Database Administrator II",
-    "location": "Basking Ridge, New Jersey",
-    "url": "https://jobs.lever.co/zeta/9d7b99b5-f3b3-4974-9c8f-7e9c02cdaa61",
-    "date": "2026-05-22",
-    "skills": [
-      "Bash",
-      "CI/CD",
-      "Linux",
-      "PostgreSQL",
-      "Python",
-      "SQL",
-      "Windows",
-      "backup",
-      "dashboards",
-      "documentation",
-      "migration",
-      "performance tuning",
-      "replication",
+      "JSON",
+      "Jira",
+      "testing",
       "troubleshooting"
     ],
     "keys": [
-      "7b6cf50d895051b3c8dfb1dd6c69985d6c9ee6f5644d37fe3b35c7a9b7bef794"
+      "3f0618c70746b7c4e9297277c0d3aba3aee17930c1200313502eb918ac36ef9b"
     ],
-    "score": 34,
-    "pay": null,
+    "score": 6,
+    "pay": "$50K - $79K",
     "fresh": false,
     "recent": false,
-    "years": 4.0,
+    "years": 1.0,
     "preferred": null,
-    "date_basis": "created",
+    "date_basis": "published",
     "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
+    "category": "Potential match",
     "education": null,
     "checks": [
-      "AWS",
-      "Bash",
-      "IAM",
-      "Linux",
-      "PostgreSQL",
-      "Python",
-      "RDS"
+      "Jira",
+      "testing"
     ],
     "review": [
-      "AWS",
-      "RDS",
-      "Terraform"
+      "duties unclear",
+      "unresolved requirement",
+      "limited evidence"
     ],
-    "gaps": [
-      "IAM",
-      "production platform experience",
-      "experience shortfall"
-    ],
+    "gaps": [],
     "status": "report_only",
-    "first_seen": 1798250111.712915,
-    "latency": null
+    "first_seen": 1798286379.771673,
+    "latency": 21258678.23
   },
   {
-    "name": "CCT",
-    "source": "lever",
-    "slug": "casino-cash-trac",
-    "title": "Systems Consultant - Early Careers",
-    "location": "Tulsa",
-    "url": "https://jobs.lever.co/casino-cash-trac/61c48966-2359-40fe-a9e5-e2c80da746c5",
-    "date": "2026-12-04",
+    "name": "City and County of San Francisco",
+    "source": "smartrecruiters",
+    "slug": "CityAndCountyOfSanFrancisco1",
+    "title": "Technology Engineer - Associate (1041) - Applications Specialty - Citywide (C00086)",
+    "location": "San Francisco, California, United States",
+    "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990013780745",
+    "date": "2026-06-25",
     "skills": [
-      "Active Directory",
-      "DNS",
-      "Git",
-      "PostgreSQL",
-      "SSMS",
-      "TCP/IP",
-      "TLS",
-      "VPN",
-      "Windows",
-      "Windows Server",
-      "backup",
+      "SQL",
       "documentation",
-      "firewalls",
-      "replication",
-      "troubleshooting",
-      "virtual machines"
+      "support",
+      "troubleshooting"
     ],
     "keys": [
-      "6b0a69da19b9c5b357fe7a312eb9ec5293b061241e5f8071681a94fb75aa2b36"
+      "96d7ed4c33640473d3db6b29f30cdb954ff6a11230bc16c5aa381642c2dc192d"
     ],
-    "score": 29,
+    "score": 6,
     "pay": null,
     "fresh": false,
     "recent": false,
     "years": 1.0,
     "preferred": null,
-    "date_basis": "created",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "AWS",
-      "Active Directory",
-      "Cisco",
-      "DB2",
-      "DNS",
-      "Git",
-      "Oracle",
-      "PostgreSQL",
-      "SQL Server",
-      "SSMS",
-      "TCP/IP",
-      "TLS",
-      "VPN",
-      "Windows Server",
-      "backup",
-      "documentation",
-      "firewalls",
-      "replication",
-      "troubleshooting"
-    ],
-    "review": [
-      "AWS",
-      "SQL Server",
-      "credential details",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "Cisco",
-      "DB2",
-      "Oracle"
-    ],
-    "status": "report_only",
-    "first_seen": 1798250027.921492,
-    "latency": null
-  },
-  {
-    "name": "Secureframe",
-    "source": "ashby",
-    "slug": "secureframe",
-    "title": "Implementation Specialist, CMMC",
-    "location": "New York, NY",
-    "url": "https://jobs.ashbyhq.com/secureframe/ee36ed6c-60cb-470e-a859-b2d3569924a9",
-    "date": "2026-11-09",
-    "skills": [
-      "Active Directory",
-      "DNS",
-      "Entra ID",
-      "Microsoft 365",
-      "RBAC",
-      "VPN",
-      "Windows",
-      "Windows Server",
-      "backup",
-      "dashboards",
-      "documentation",
-      "firewalls",
-      "troubleshooting",
-      "virtual machines"
-    ],
-    "keys": [
-      "8498da3fdca288d6c4fee6b6cef902efc362f53ce349d1fef069fc0c0ec7631b"
-    ],
-    "score": 28,
-    "pay": "$100K - $140K",
-    "fresh": false,
-    "recent": false,
-    "years": 2.0,
-    "preferred": null,
     "date_basis": "published",
     "sponsorship": "Eligibility review",
-    "category": "Stretch opportunity",
+    "category": "Potential match",
     "education": null,
     "checks": [
-      "Active Directory",
-      "Azure",
-      "CMMC",
-      "DNS",
-      "Entra ID",
-      "Microsoft 365",
-      "NIST",
-      "Windows"
+      "SQL"
     ],
     "review": [
-      "Azure",
-      "Intune",
-      "PowerShell",
-      "SOC 2",
       "eligibility conditions",
-      "experience equivalency",
       "unresolved requirement"
     ],
-    "gaps": [
-      "CMMC",
-      "NIST",
-      "production platform experience"
-    ],
+    "gaps": [],
     "status": "report_only",
-    "first_seen": 1798284102.302703,
-    "latency": 4031081.43
+    "first_seen": 1798239175.066396,
+    "latency": 15893256.95
   },
   {
-    "name": "ASM",
-    "source": "greenhouse",
-    "slug": "asm",
-    "title": "Software Engineer (DevOps)",
-    "location": "US > Arizona > Phoenix",
-    "url": "https://www.asm.com/open-vacancies/?gh_jid=5019841101",
-    "date": "2026-11-24",
+    "name": "Osmo",
+    "source": "ashby",
+    "slug": "osmo",
+    "title": "Lab & Manufacturing IT Support Specialist",
+    "location": "Elizabeth, NJ",
+    "url": "https://jobs.ashbyhq.com/osmo/cb505d3c-47bf-47a6-8221-514aedbd5d51",
+    "date": "2026-12-01",
     "skills": [
-      "Bash",
-      "CI/CD",
-      "DHCP",
-      "DNS",
-      "Git",
-      "Linux",
-      "Python",
-      "REST",
-      "TCP/IP",
-      "Windows",
-      "troubleshooting",
-      "virtual machines"
+      "support"
     ],
     "keys": [
-      "4ab6b4fc67e6e86ae68c64474ccc05d17d58ce259d83bbc6e180ccd1ca7cb900",
-      "28d54c069738e1c474e0a1db213059fb49ef0694c98819d83fc1fc1c470a3595"
+      "a6edb09c7fc8aa213da6cdca7cbd1e7e319b03f36f103525500ee4655b1df184"
     ],
-    "score": 27,
+    "score": 6,
+    "pay": "$65K - $75K",
+    "fresh": false,
+    "recent": false,
+    "years": 1.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Potential match",
+    "education": null,
+    "checks": [
+      "support"
+    ],
+    "review": [
+      "domain experience",
+      "unresolved requirement",
+      "limited evidence"
+    ],
+    "gaps": [],
+    "status": "report_only",
+    "first_seen": 1798286253.441264,
+    "latency": 2146367.19
+  },
+  {
+    "name": "Partly",
+    "source": "ashby",
+    "slug": "partly.com",
+    "title": "Solutions Engineer, Expansion US",
+    "location": "Austin, Texas",
+    "url": "https://jobs.ashbyhq.com/partly.com/4b33ce37-d58c-48c2-8d24-197627fde30d",
+    "date": "2026-06-24",
+    "skills": [
+      "SQL",
+      "dashboards"
+    ],
+    "keys": [
+      "52c6b9d01e127d4b58ec2d1fa6320ca0fa6a042e8d7eacb931db3fd8b7600144"
+    ],
+    "score": 6,
     "pay": null,
     "fresh": false,
     "recent": false,
@@ -1696,458 +969,268 @@
     "preferred": null,
     "date_basis": "published",
     "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
+    "category": "Potential match",
     "education": null,
-    "checks": [
-      "Bash",
-      "C++",
-      "CI/CD",
-      "DHCP",
-      "DNS",
-      "Git",
-      "JavaScript",
-      "Linux",
-      "Python",
-      "REST",
-      "TCP/IP",
-      "TypeScript",
-      "Windows",
-      "troubleshooting",
-      "virtual machines"
-    ],
+    "checks": [],
     "review": [
       "unresolved requirement",
-      "production engineering scope"
+      "no explicit minimum"
     ],
-    "gaps": [
-      "C++",
-      "JavaScript",
-      "TypeScript"
-    ],
+    "gaps": [],
     "status": "report_only",
-    "first_seen": 1798270336.408954,
-    "latency": 2721495.41
+    "first_seen": 1798286298.53561,
+    "latency": 15954492.06
   },
   {
-    "name": "Specter",
+    "name": "Qualitate",
     "source": "ashby",
-    "slug": "specter",
-    "title": "Data Operations Engineer",
-    "location": "San Francisco",
-    "url": "https://jobs.ashbyhq.com/specter/af53e965-287d-4a18-9090-6e6302b4c78c",
-    "date": "2026-05-20",
+    "slug": "qualitate",
+    "title": "Research Analyst - Generalist",
+    "location": "New York City",
+    "url": "https://jobs.ashbyhq.com/qualitate/b5b22dba-5864-4eb2-a412-7420c949de35",
+    "date": "2026-08-06",
     "skills": [
-      "PostgreSQL",
-      "Python",
-      "SQL",
-      "dashboards",
-      "data modeling",
-      "data validation"
+      "SQL"
     ],
     "keys": [
-      "f872d8426c048723cbfe91ce080c8ec79942005805dd3e02bd85cf4f5ae9616c"
+      "e7bc1dbc4a133e2e9a86838bd9ef74bcf8ec4b643794fb36560ce801c17d934e"
     ],
-    "score": 24,
-    "pay": "$100,000 to $250,000,",
+    "score": 5,
+    "pay": "$130K - $170K",
     "fresh": false,
     "recent": false,
-    "years": null,
+    "years": 1.0,
     "preferred": null,
     "date_basis": "published",
     "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
+    "category": "Potential match",
     "education": null,
-    "checks": [
-      "AWS",
-      "PostgreSQL",
-      "Python",
-      "SQL",
-      "data modeling"
-    ],
+    "checks": [],
     "review": [
-      "AWS",
-      "unresolved requirement"
+      "depth of experience",
+      "unresolved requirement",
+      "limited evidence"
     ],
-    "gaps": [
-      "production platform experience"
-    ],
+    "gaps": [],
     "status": "report_only",
-    "first_seen": 1798282546.457947,
-    "latency": 19045190.22
+    "first_seen": 1798284285.05282,
+    "latency": 12231939.54
   },
   {
-    "name": "Star Catcher",
+    "name": "Vaniam Group LLC",
     "source": "greenhouse",
-    "slug": "star-catcher",
-    "title": "IT Support Technician",
-    "location": "Jacksonville, Florida, United States",
-    "url": "https://job-boards.greenhouse.io/star-catcher/jobs/4437498009",
-    "date": "2026-10-07",
+    "slug": "vaniamgroupllc",
+    "title": "Independent Contractor, Egnyte System Administrator / Data Steward",
+    "location": "United States",
+    "url": "https://job-boards.greenhouse.io/vaniamgroupllc/jobs/4507472009",
+    "date": "2026-11-13",
     "skills": [
-      "Active Directory",
-      "Bash",
-      "DHCP",
-      "DNS",
-      "Entra ID",
-      "Linux",
-      "Microsoft 365",
-      "Windows",
-      "macOS",
-      "support",
-      "troubleshooting"
+      "RBAC"
     ],
     "keys": [
-      "f3787338275adf6dc844c656df074b76939c7bdeacd50705c126ef5e8db63433",
-      "32f03accff43961ea56b3ccbf0ef5ead6927371455c17a75b7827514f0557e5e"
+      "56bd200009dd15df1e86ed90eb94ad4c6f3685101aef2fe72a3d32669e821d5b",
+      "abb79c3a8595736d272f7fb3512614f7a09e2a1081813e57dd9c4c39381d26a2"
     ],
-    "score": 24,
+    "score": 5,
     "pay": null,
     "fresh": false,
     "recent": false,
     "years": null,
     "preferred": null,
     "date_basis": "published",
-    "sponsorship": "Eligibility review",
-    "category": "Stretch opportunity",
+    "sponsorship": "Unknown",
+    "category": "Potential match",
     "education": null,
     "checks": [
+      "RBAC"
+    ],
+    "review": [
+      "employment type",
+      "unresolved requirement",
+      "limited evidence",
+      "seniority unclear"
+    ],
+    "gaps": [],
+    "status": "report_only",
+    "first_seen": 1798273132.295087,
+    "latency": 3666938.3
+  },
+  {
+    "name": "Charles River Associates",
+    "source": "greenhouse",
+    "slug": "charlesriverassociates",
+    "title": "Systems Engineer (IT Services)",
+    "location": "Boston, MA, United States; Chicago, IL, United States",
+    "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/1142524",
+    "date": "2026-10-23",
+    "skills": [
       "Active Directory",
-      "Entra ID",
-      "Google Workspace",
       "Microsoft 365",
+      "RBAC",
+      "Windows Server"
+    ],
+    "keys": [
+      "4781b41d90a65f1688e8619c9b8fefe8e776870a315a8b27a4d7e00bc6ec520f",
+      "a229c814634c5712b5f4f6130f65102b7741e95e3fa5e3855a335490b51a58e2"
+    ],
+    "score": 4,
+    "pay": "$100,000-$125,000",
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": 3.0,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Potential match",
+    "education": null,
+    "checks": [
+      "Azure"
+    ],
+    "review": [
+      "Azure",
+      "VMware",
+      "vSphere",
+      "unresolved requirement",
+      "seniority unclear"
+    ],
+    "gaps": [],
+    "status": "report_only",
+    "first_seen": 1798273207.135285,
+    "latency": 5487565.14
+  },
+  {
+    "name": "Budderfly",
+    "source": "greenhouse",
+    "slug": "budderfly",
+    "title": "Technical Support Associate - HVAC/R",
+    "location": "Remote - US",
+    "url": "https://www.budderfly.com/open-positions/?gh_jid=4731572006",
+    "date": "2026-11-23",
+    "skills": [
       "Windows",
-      "macOS",
       "support",
       "troubleshooting"
     ],
+    "keys": [
+      "55448a9f5aceff6ec154a0e09cc7878c75618203d83b7576d9c25b99d66b88c9",
+      "3c476a0b82791299563f50cffaca5a4ec9c89f6a373c55f83915a765728a91bd"
+    ],
+    "score": 3,
+    "pay": "$70,000 \u2014 $80,000",
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": 5.0,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Potential match",
+    "education": null,
+    "checks": [],
     "review": [
-      "Intune",
-      "JAMF",
+      "duties unclear",
+      "unresolved requirement",
+      "no explicit minimum",
+      "limited evidence"
+    ],
+    "gaps": [],
+    "status": "report_only",
+    "first_seen": 1798273119.547543,
+    "latency": 2828562.55
+  },
+  {
+    "name": "Skydio",
+    "source": "ashby",
+    "slug": "Skydio",
+    "title": "Advanced / NPI Quality Engineer",
+    "location": "Hayward, California, United States",
+    "url": "https://jobs.ashbyhq.com/skydio/b622c8f9-451f-466a-864e-d78489b61200",
+    "date": "2026-09-29",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "keys": [
+      "51074c6b34e1fb7dae58ce6c38a5ba85816f01879246d5e4afdf7fb1a39e795f"
+    ],
+    "score": 1,
+    "pay": "$145,000 - $257,000",
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Potential match",
+    "education": null,
+    "checks": [
+      "R"
+    ],
+    "review": [
+      "R",
       "credential details",
-      "eligibility conditions",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "Google Workspace"
-    ],
-    "status": "report_only",
-    "first_seen": 1798270327.391613,
-    "latency": 6873652.39
-  },
-  {
-    "name": "Sigma Computing",
-    "source": "greenhouse",
-    "slug": "sigmacomputing",
-    "title": "Technical Support Engineer",
-    "location": "New York City, NY",
-    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7767924003",
-    "date": "2026-06-10",
-    "skills": [
-      "CI/CD",
-      "Git",
-      "Python",
-      "SQL",
-      "Tableau",
-      "dashboards",
-      "data modeling",
-      "support",
-      "troubleshooting"
-    ],
-    "keys": [
-      "145997a2cd74011844cde8adbea7de64b99cd162d1aa4eae93001768274e50fe",
-      "caaa846da2b7823b63bca128cabc8396263d65e7d8cc792c30ed504293bc54a0"
-    ],
-    "score": 23,
-    "pay": "$90k - $115k",
-    "fresh": false,
-    "recent": false,
-    "years": 2.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "AWS",
-      "Azure",
-      "CI/CD",
-      "GCP",
-      "Git",
-      "SQL",
-      "Tableau",
-      "dashboards",
-      "data modeling",
-      "support",
-      "troubleshooting"
-    ],
-    "review": [
-      "AWS",
-      "Azure",
       "depth of experience",
-      "experience equivalency",
-      "role tenure",
-      "unresolved requirement"
+      "industry scope",
+      "unresolved requirement",
+      "seniority unclear"
     ],
-    "gaps": [
-      "GCP",
-      "production platform experience"
-    ],
+    "gaps": [],
     "status": "report_only",
-    "first_seen": 1798270319.464691,
-    "latency": 17199417.46
+    "first_seen": 1798286291.360342,
+    "latency": 7571339.4
   },
   {
-    "name": "Sigma Computing",
+    "name": "Monster Energy",
     "source": "greenhouse",
-    "slug": "sigmacomputing",
-    "title": "Technical Support Engineer",
-    "location": "San Francisco, CA",
-    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7767925003",
-    "date": "2026-06-10",
-    "skills": [
-      "CI/CD",
-      "Git",
-      "Python",
-      "SQL",
-      "Tableau",
-      "dashboards",
-      "data modeling",
-      "support",
-      "troubleshooting"
-    ],
-    "keys": [
-      "ceda6077a2ed510482264f401e9d9dd270cbc3d6d71bd899ebc8ca26263a9d0e",
-      "ad656e239bddf76256cb180dc1d6d3d5fe3fd3d82eb54b78fbe085b3cb27fc36"
-    ],
-    "score": 23,
-    "pay": "$90 - $115k",
-    "fresh": false,
-    "recent": false,
-    "years": 2.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "AWS",
-      "Azure",
-      "CI/CD",
-      "GCP",
-      "Git",
-      "SQL",
-      "Tableau",
-      "dashboards",
-      "data modeling",
-      "support",
-      "troubleshooting"
-    ],
-    "review": [
-      "AWS",
-      "Azure",
-      "depth of experience",
-      "experience equivalency",
-      "role tenure",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "GCP",
-      "production platform experience"
-    ],
-    "status": "report_only",
-    "first_seen": 1798270319.483629,
-    "latency": 17199386.48
-  },
-  {
-    "name": "Coretelligent",
-    "source": "greenhouse",
-    "slug": "coretelligent",
-    "title": "Client Support Engineer II - Boston",
-    "location": "Boston, Massachusetts, United States",
-    "url": "https://job-boards.greenhouse.io/coretelligent/jobs/5441614008",
-    "date": "2026-10-01",
+    "slug": "monsterenergy",
+    "title": "Systems Administrator",
+    "location": "USA - Corona, CA",
+    "url": "https://job-boards.greenhouse.io/monsterenergy/jobs/4485445009",
+    "date": "2026-11-16",
     "skills": [
       "Active Directory",
       "DHCP",
       "DNS",
-      "Microsoft 365",
-      "Office",
-      "VPN",
-      "Windows",
-      "backup",
-      "replication",
-      "support",
-      "troubleshooting"
-    ],
-    "keys": [
-      "f250be1e79117c717567f1292f6884096d44b088dcc964464a012000d852f827",
-      "6801a217c56ad3a39b4326ac387a2b93dfa3411fc294fd0e8cc9bbb7f31f8c70"
-    ],
-    "score": 21,
-    "pay": "$70,000 - $90,000",
-    "fresh": false,
-    "recent": false,
-    "years": 3.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Azure",
-      "Microsoft 365",
-      "Windows",
-      "support",
-      "troubleshooting"
-    ],
-    "review": [
-      "Azure",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "production platform experience",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798270227.556385,
-    "latency": 7383383.56
-  },
-  {
-    "name": "Navy Federal",
-    "source": "oracle",
-    "slug": "fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/nfcu",
-    "title": "Summer Associate (Business Intelligence & Data Analytics)",
-    "location": "Pensacola, FL, United States",
-    "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32107",
-    "date": "2026-09-09",
-    "skills": [
-      "Excel",
-      "Power BI",
-      "Python",
-      "SQL",
-      "Tableau",
-      "dashboards",
-      "data validation",
-      "reporting"
-    ],
-    "keys": [
-      "99ed8ce94a62f5c8138dcd03158482a2dbb365d683e7e4134609124968e8486d"
-    ],
-    "score": 21,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": null,
-    "preferred": null,
-    "date_basis": "publication day",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "SQL",
-      "dashboards",
-      "data science",
-      "reporting"
-    ],
-    "review": [
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "data science"
-    ],
-    "status": "report_only",
-    "first_seen": 1798284231.979268,
-    "latency": null
-  },
-  {
-    "name": "Soros Fund Management",
-    "source": "greenhouse",
-    "slug": "familyoffice",
-    "title": "ESG Quant Researcher",
-    "location": "New York",
-    "url": "https://job-boards.greenhouse.io/familyoffice/jobs/8220028003",
-    "date": "2026-12-04",
-    "skills": [
-      "Python",
-      "SQL",
-      "dashboards",
-      "data modeling",
-      "data validation",
-      "requirements"
-    ],
-    "keys": [
-      "fdcd2615558bd69026e57116776d7f79eb5fb037aafc54538650c3cf795e79c7",
-      "eeb6dbd6f9d53cdde4fc02062274f939fa765d0702710d0c4f2eb607e33eac36"
-    ],
-    "score": 21,
-    "pay": "$200,000-$250,000",
-    "fresh": false,
-    "recent": false,
-    "years": 7.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Python",
-      "SQL",
-      "data modeling",
-      "data validation",
-      "requirements"
-    ],
-    "review": [
-      "depth of experience",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798270210.365377,
-    "latency": 1857691.37
-  },
-  {
-    "name": "zeta",
-    "source": "lever",
-    "slug": "zeta",
-    "title": "Technical Support Engineer II",
-    "location": "Basking Ridge, New Jersey",
-    "url": "https://jobs.lever.co/zeta/147471fd-69a6-4881-aa50-d3e4b4971e82",
-    "date": "2025-12-03",
-    "skills": [
-      "Grafana",
+      "Entra ID",
       "Linux",
-      "PostgreSQL",
-      "SQL",
-      "dashboards",
+      "Microsoft 365",
+      "Windows Server",
+      "backup",
       "documentation",
+      "replication",
       "requirements",
       "support",
-      "troubleshooting"
+      "troubleshooting",
+      "virtual machines"
     ],
     "keys": [
-      "364e79c4ccc5ea31b73cf15482414da096b73248a72e8d8789a38a13e89660d0"
+      "ef6b5cd2a741e9845418ebe2b99afc9e477ecc99e8ba390acd5d9c60b102922e",
+      "000f32bfb71f8710715816cf5b72f41f491ab2a3293373eeb3947b2c1ba99407"
     ],
-    "score": 21,
-    "pay": null,
+    "score": 42,
+    "pay": "$70,304 \u2014 $93,500",
     "fresh": false,
     "recent": false,
     "years": 3.0,
     "preferred": null,
-    "date_basis": "created",
+    "date_basis": "published",
     "sponsorship": "Unknown",
     "category": "Stretch opportunity",
     "education": null,
     "checks": [
-      "Linux",
-      "SQL",
-      "support",
-      "troubleshooting"
+      "Active Directory",
+      "DHCP",
+      "DNS",
+      "Entra ID",
+      "Microsoft 365",
+      "Windows Server",
+      "backup",
+      "replication",
+      "troubleshooting",
+      "virtual machines"
     ],
     "review": [
-      "bachelor's field",
-      "domain experience",
+      "Azure",
+      "VMware",
       "unresolved requirement"
     ],
     "gaps": [
@@ -2155,478 +1238,36 @@
       "role tenure"
     ],
     "status": "report_only",
-    "first_seen": 1798250111.730314,
-    "latency": null
+    "first_seen": 1798273169.892006,
+    "latency": 3411894.89
   },
   {
-    "name": "anavationllc",
-    "source": "lever",
-    "slug": "anavationllc",
-    "title": "ETL/Data Migration Engineer (Mid)",
-    "location": "Huntsville, AL",
-    "url": "https://jobs.lever.co/anavationllc/a40ee015-9a27-4f4f-9765-17518868db34",
-    "date": "2026-09-28",
-    "skills": [
-      "Bash",
-      "CI/CD",
-      "ETL",
-      "Python",
-      "data validation",
-      "migration"
-    ],
-    "keys": [
-      "a3cf6b1ef6d144032a51157b85edc0fe6ad2cd9dccc631edd1e89afa94cec46a"
-    ],
-    "score": 17,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": 4.0,
-    "preferred": null,
-    "date_basis": "created",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "ETL",
-      "data validation",
-      "migration"
-    ],
-    "review": [
-      "depth of experience",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798250131.592324,
-    "latency": null
-  },
-  {
-    "name": "Avathon",
+    "name": "Real Chemistry",
     "source": "greenhouse",
-    "slug": "avathon",
-    "title": "IT Support Specialist",
-    "location": "Pleasanton, California, United States",
-    "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4736412005",
-    "date": "2026-09-21",
+    "slug": "realchemistry",
+    "title": "Analytics Engineer",
+    "location": "Remote - USA",
+    "url": "https://job-boards.greenhouse.io/realchemistry/jobs/5465044008",
+    "date": "2026-11-02",
     "skills": [
-      "Active Directory",
-      "backup",
-      "firewalls",
-      "support",
-      "troubleshooting"
-    ],
-    "keys": [
-      "1e3f25a375beafbc6d81410c7be0ac175b43b47dd869edfbfbc51e1bdfbbb20b",
-      "82d0bba7836573ad8110e6d2300377a41a0bb44bac062b5a452d7121b14a5541"
-    ],
-    "score": 16,
-    "pay": "$70,000 to $110,000",
-    "fresh": false,
-    "recent": false,
-    "years": 4.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Active Directory",
-      "support",
-      "troubleshooting"
-    ],
-    "review": [
-      "specialized systems experience",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798270352.144647,
-    "latency": 8250693.14
-  },
-  {
-    "name": "kobie",
-    "source": "lever",
-    "slug": "kobie",
-    "title": "Decision Science Analyst",
-    "location": "St. Petersburg, Florida",
-    "url": "https://jobs.lever.co/kobie/c1f24d06-8984-475e-aa4d-e47125aa1127",
-    "date": "2026-01-14",
-    "skills": [
+      "ETL",
       "Power BI",
       "Python",
       "SQL",
       "Tableau",
-      "dashboards"
-    ],
-    "keys": [
-      "0349b61cbf42a9be3baf48f926f5eee9e6253c09ffbc53f76d3fd49308db080c"
-    ],
-    "score": 15,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": 2.0,
-    "preferred": null,
-    "date_basis": "created",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "CRM",
-      "Power BI",
-      "Python",
-      "SQL",
-      "Tableau",
-      "dashboards"
-    ],
-    "review": [
-      "bachelor's field",
-      "degree field",
-      "experience equivalency",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "CRM"
-    ],
-    "status": "report_only",
-    "first_seen": 1798246711.170603,
-    "latency": null
-  },
-  {
-    "name": "anavationllc",
-    "source": "lever",
-    "slug": "anavationllc",
-    "title": "Data Engineer",
-    "location": "Huntsville, AL",
-    "url": "https://jobs.lever.co/anavationllc/7a6bbee7-06ee-47cc-adfe-fcaf182adf41",
-    "date": "2026-09-25",
-    "skills": [
-      "CI/CD",
-      "ETL",
+      "dashboards",
       "data modeling",
       "data validation",
-      "documentation"
-    ],
-    "keys": [
-      "3e9a115069bd65e51b1ae7ad38a9b863441840729fac296602f51bf5f929894f"
-    ],
-    "score": 14,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": 8.0,
-    "preferred": null,
-    "date_basis": "created",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "ETL",
-      "data modeling"
-    ],
-    "review": [
-      "AWS",
-      "depth of experience",
-      "unresolved requirement",
-      "production engineering scope"
-    ],
-    "gaps": [
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798250131.579596,
-    "latency": null
-  },
-  {
-    "name": "LILT",
-    "source": "ashby",
-    "slug": "lilt-corporate",
-    "title": "Fullstack Software Engineer",
-    "location": "Indianapolis, IN",
-    "url": "https://jobs.ashbyhq.com/lilt-corporate/d552028e-a952-4293-a3fe-583a221863e9",
-    "date": "2026-12-22",
-    "skills": [
-      "Git",
-      "Jira",
-      "MySQL",
-      "REST",
-      "SQL",
-      "migration"
-    ],
-    "keys": [
-      "2a52a144abf73505a89df7774cebabc6e9a227f21db4311ebb3d73f8ea034967"
-    ],
-    "score": 14,
-    "pay": "$104K - $160K",
-    "fresh": false,
-    "recent": true,
-    "years": 2.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Git",
-      "JavaScript",
-      "Jira",
-      "MySQL",
-      "REST",
-      "SQL",
-      "TypeScript"
-    ],
-    "review": [
-      "Node.js",
-      "experience equivalency",
-      "unresolved requirement",
-      "production engineering scope"
-    ],
-    "gaps": [
-      "JavaScript",
-      "TypeScript"
-    ],
-    "status": "report_only",
-    "first_seen": 1798284124.048185,
-    "latency": 335720.87
-  },
-  {
-    "name": "Base Power",
-    "source": "ashby",
-    "slug": "base-power",
-    "title": "Industrial IT Support Specialist",
-    "location": "Austin, TX",
-    "url": "https://jobs.ashbyhq.com/base-power/070fee5a-4235-4588-9751-33f3664f9655",
-    "date": "2026-11-03",
-    "skills": [
-      "DHCP",
-      "Jira",
-      "Microsoft 365",
-      "Windows",
-      "documentation",
-      "support",
+      "reporting",
+      "requirements",
       "troubleshooting"
     ],
     "keys": [
-      "121dcdaabc720b9cb53510a5339f88d80b3e72e944513ed00d91c617d574432a"
+      "7798ba566e65963f0d784394ff047f7e53e872e6ae9c6fcb8374405bafe6aea6",
+      "9ffb70c5cf42fd2efb014995d207f29986ddf19a9eff960bdba79c5340455316"
     ],
-    "score": 13,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": 1.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "DHCP",
-      "Google Workspace",
-      "Jira",
-      "Microsoft 365",
-      "Okta",
-      "Windows",
-      "documentation",
-      "support",
-      "troubleshooting"
-    ],
-    "review": [
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "Google Workspace",
-      "Okta"
-    ],
-    "status": "report_only",
-    "first_seen": 1798284097.765271,
-    "latency": 4542415.16
-  },
-  {
-    "name": "Gibson Dunn",
-    "source": "greenhouse",
-    "slug": "gibsondunn",
-    "title": "Platform Engineering Specialist",
-    "location": "Washington, D.C.",
-    "url": "https://job-boards.greenhouse.io/gibsondunn/jobs/4515683009",
-    "date": "2026-11-19",
-    "skills": [
-      "Bash",
-      "CI/CD",
-      "Git",
-      "Grafana",
-      "Prometheus",
-      "Python",
-      "documentation",
-      "support",
-      "testing",
-      "troubleshooting"
-    ],
-    "keys": [
-      "923ab572a7beecba88c14f22f36987c1b5f7cf090c082f8a0e6e4eba109ea77b",
-      "30862db5f0c228f860825516aac2f27d42ac85938b5f8e85e58ff9d8891f307f"
-    ],
-    "score": 13,
-    "pay": "$80,000- $130,000",
-    "fresh": false,
-    "recent": false,
-    "years": 0.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "AWS",
-      "Azure",
-      "Bash",
-      "Docker",
-      "Git",
-      "Kubernetes",
-      "Python",
-      "support",
-      "testing",
-      "troubleshooting"
-    ],
-    "review": [
-      "AWS",
-      "Azure",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "Docker",
-      "Kubernetes"
-    ],
-    "status": "report_only",
-    "first_seen": 1798270268.763343,
-    "latency": 3139314.76
-  },
-  {
-    "name": "Viz.ai",
-    "source": "ashby",
-    "slug": "Viz.ai",
-    "title": "Clinical Data Engineer",
-    "location": "United States - Remote",
-    "url": "https://jobs.ashbyhq.com/Viz.ai/e5f9e2a7-3ec3-4d60-9d21-d99a60b7978e",
-    "date": "2026-10-15",
-    "skills": [
-      "ETL",
-      "Git",
-      "Python",
-      "SQL",
-      "data modeling",
-      "data validation",
-      "documentation"
-    ],
-    "keys": [
-      "de69e3925c4f3dc60b41b65ab6ae2b1378c57c53ac744cf3a30f7d4215bf17e8"
-    ],
-    "score": 13,
-    "pay": "$129K - $145K",
-    "fresh": false,
-    "recent": false,
-    "years": 5.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "EHR",
-      "ETL",
-      "FHIR",
-      "GCP",
-      "Git",
-      "HIPAA",
-      "Python",
-      "SQL",
-      "data modeling",
-      "documentation"
-    ],
-    "review": [
-      "ML",
-      "domain experience",
-      "specialist domain",
-      "unresolved requirement",
-      "production engineering scope"
-    ],
-    "gaps": [
-      "EHR",
-      "FHIR",
-      "GCP",
-      "HIPAA",
-      "production platform experience",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798284172.346435,
-    "latency": 6191232.5
-  },
-  {
-    "name": "Substack",
-    "source": "ashby",
-    "slug": "substack",
-    "title": "Product Analyst",
-    "location": "San Francisco (HQ)",
-    "url": "https://jobs.ashbyhq.com/substack/3654de54-7a95-4f6a-8d70-75a5d2d54bbf",
-    "date": "2026-10-01",
-    "skills": [
-      "ETL",
-      "SQL",
-      "dashboards"
-    ],
-    "keys": [
-      "9dbfa1276b91245bb0920eab74241be0e8ba8245111c2b95a5f39787c650da09"
-    ],
-    "score": 11,
-    "pay": "$130,000 - $225,000",
-    "fresh": false,
-    "recent": false,
-    "years": 4.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "SQL",
-      "Snowflake",
-      "dashboards"
-    ],
-    "review": [
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "Snowflake",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798284203.052099,
-    "latency": 7396604.81
-  },
-  {
-    "name": "TTC Global",
-    "source": "greenhouse",
-    "slug": "ttcglobal",
-    "title": "QA Engineer",
-    "location": "United States",
-    "url": "https://job-boards.greenhouse.io/ttcglobal/jobs/8952540002",
-    "date": "2026-11-19",
-    "skills": [
-      "SQL",
-      "data validation",
-      "testing"
-    ],
-    "keys": [
-      "bb32bb9a82125ca7de46d30cf18c7cd9c8ab00a45d4d78ca63375e202fbdf3fe",
-      "1a2bacc8ca07c3cc4c911fc2223d38ba9af3e5551fa6eee2c1520266679450c3"
-    ],
-    "score": 11,
-    "pay": "$60 to $75 per hour",
+    "score": 42,
+    "pay": "$90,000-$110,000",
     "fresh": false,
     "recent": false,
     "years": null,
@@ -2637,571 +1278,125 @@
     "education": null,
     "checks": [
       "Databricks",
+      "ETL",
+      "Power BI",
+      "Python",
       "SQL",
-      "testing"
+      "Tableau",
+      "dashboards",
+      "data modeling",
+      "reporting"
     ],
     "review": [
-      "unresolved requirement"
+      "dbt",
+      "unresolved requirement",
+      "production engineering scope"
     ],
     "gaps": [
       "Databricks"
     ],
     "status": "report_only",
-    "first_seen": 1798270239.057102,
-    "latency": 3146478.06
+    "first_seen": 1798270415.962804,
+    "latency": 4627508.96
   },
   {
-    "name": "Cerebras",
+    "name": "Air Apps",
     "source": "ashby",
-    "slug": "cerebras",
-    "title": "Security Operations Analyst",
-    "location": "Sunnyvale, CA",
-    "url": "https://jobs.ashbyhq.com/cerebras/197ab2bf-2079-4487-aacb-9ebca2848318",
-    "date": "2026-12-02",
+    "slug": "airapps",
+    "title": "Database Administrator (DBA)",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/airapps/0ba714fc-9ca8-4f24-a8bb-8835bf427690",
+    "date": "2025-03-27",
     "skills": [
-      "Python",
-      "RBAC",
-      "SQL",
-      "documentation"
-    ],
-    "keys": [
-      "c88ad0249f624ced71165823231b86ff7da7dfd00a3affd3f5ecece53044e583"
-    ],
-    "score": 10,
-    "pay": "$110,500 - $139,750",
-    "fresh": false,
-    "recent": false,
-    "years": 3.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Python",
-      "RBAC",
-      "SIEM",
-      "SQL",
-      "documentation"
-    ],
-    "review": [
-      "specialist domain",
-      "duties unclear",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "SIEM",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798239225.276787,
-    "latency": 2062041.68
-  },
-  {
-    "name": "centuria",
-    "source": "lever",
-    "slug": "centuria",
-    "title": "Service Desk Technician",
-    "location": "Hanscom AFB",
-    "url": "https://jobs.lever.co/centuria/1df466ef-e956-4929-b39f-3f8314de6888",
-    "date": "2026-10-27",
-    "skills": [
-      "Active Directory",
-      "Microsoft 365",
-      "Office",
-      "Windows",
-      "support",
-      "troubleshooting"
-    ],
-    "keys": [
-      "bd085ed90b87b371016fa29fdab93d3c800288ef6cd97070a9173b23b267fd9f"
-    ],
-    "score": 9,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": 7.0,
-    "preferred": null,
-    "date_basis": "created",
-    "sponsorship": "Eligibility review",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Active Directory",
-      "Microsoft 365",
-      "Office",
-      "Windows",
-      "certification",
-      "troubleshooting"
-    ],
-    "review": [
-      "SCCM",
-      "credential details",
-      "eligibility conditions",
-      "duties unclear",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "certification",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798250103.135962,
-    "latency": null
-  },
-  {
-    "name": "peerspace",
-    "source": "lever",
-    "slug": "peerspace",
-    "title": "GTM Engineer",
-    "location": "United States",
-    "url": "https://jobs.lever.co/peerspace/b70c8d85-43ef-41b1-bf19-09b0d522e2d9",
-    "date": "2026-11-03",
-    "skills": [
-      "Python",
-      "SQL",
-      "dashboards",
-      "support"
-    ],
-    "keys": [
-      "f91fc59978cabd51bd5230d17e64a7792bd033163ae35db2c3a02923290134d3"
-    ],
-    "score": 9,
-    "pay": "$110,000 to $120,000",
-    "fresh": false,
-    "recent": false,
-    "years": 3.0,
-    "preferred": null,
-    "date_basis": "created",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "JavaScript",
-      "Python",
-      "SQL"
-    ],
-    "review": [
-      "credential details",
-      "depth of experience",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "JavaScript",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798246809.82416,
-    "latency": null
-  },
-  {
-    "name": "alimentiv-2",
-    "source": "lever",
-    "slug": "alimentiv-2",
-    "title": "Clinical Database Programmer",
-    "location": "Raleigh-Durham, North Carolina; Boston, Massachusetts; Philadelphia, Pennsylvania; San Diego, California; Chicago, Illinois; Newark, New Jersey",
-    "url": "https://jobs.lever.co/alimentiv-2/772d5040-96c5-4617-b4a0-aa04b485d406",
-    "date": "2026-10-27",
-    "skills": [
-      "data validation",
-      "support",
-      "troubleshooting"
-    ],
-    "keys": [
-      "4bf7f1588cbbff0fc2d2732fab92e17878249fdeb233faf658e82e0f6169a49a"
-    ],
-    "score": 8,
-    "pay": "CAD 75000\u2013125000 per-year-salary",
-    "fresh": false,
-    "recent": false,
-    "years": 30.0,
-    "preferred": 4.0,
-    "date_basis": "created",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "C#",
-      "troubleshooting"
-    ],
-    "review": [
-      "domain experience",
-      "specialist domain",
-      "unresolved requirement",
-      "production engineering scope"
-    ],
-    "gaps": [
-      "C#",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798246760.107,
-    "latency": null
-  },
-  {
-    "name": "ASM",
-    "source": "greenhouse",
-    "slug": "asm",
-    "title": "Specialist II, Supply Planning",
-    "location": "US > Arizona > Phoenix",
-    "url": "https://www.asm.com/open-vacancies/?gh_jid=5042936101",
-    "date": "2026-11-25",
-    "skills": [
-      "Excel",
-      "Power BI",
-      "dashboards",
-      "reporting"
-    ],
-    "keys": [
-      "67828021acc8572b9171feb0578a176fcd7538159ad0b2019cae0ff0729452f6",
-      "9e0e17d89b485f3f0d947bd6abd5b1cc6081ff2c0f0261e52fed6e8e82c5c77f"
-    ],
-    "score": 8,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": 6.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Excel",
-      "Power BI",
-      "Power Query",
-      "SAP",
-      "dashboards"
-    ],
-    "review": [
-      "depth of experience",
-      "domain experience",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "Power Query",
-      "SAP",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798270336.463278,
-    "latency": 2668361.46
-  },
-  {
-    "name": "cbtnuggets",
-    "source": "lever",
-    "slug": "cbtnuggets",
-    "title": "Technical Product Owner, AI-Directed Development",
-    "location": "Eugene, OR / Remote, United States",
-    "url": "https://jobs.lever.co/cbtnuggets/fe7cb8c0-add4-4f5e-a4ee-679c7a6d5967",
-    "date": "2026-10-19",
-    "skills": [
-      "Git",
-      "Google Docs",
-      "PostgreSQL",
-      "SQL",
-      "support"
-    ],
-    "keys": [
-      "bd94b4c0585d089656a76d3f82fd78be1f52e096334ee6c301d7ec5014d5d3e3"
-    ],
-    "score": 8,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": 5.0,
-    "preferred": null,
-    "date_basis": "created",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "PostgreSQL"
-    ],
-    "review": [
-      "credential details",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798246715.744285,
-    "latency": null
-  },
-  {
-    "name": "centuria",
-    "source": "lever",
-    "slug": "centuria",
-    "title": "Help Desk Technician",
-    "location": "Hanscom AFB",
-    "url": "https://jobs.lever.co/centuria/4962c0c8-4de9-4dff-964b-765a6b764ff5",
-    "date": "2026-11-03",
-    "skills": [
-      "Active Directory",
-      "Microsoft 365",
-      "Office",
-      "Windows",
-      "troubleshooting"
-    ],
-    "keys": [
-      "7b8cfe29ef4f48f78138ac0ea444ff3832eefc58f5652e7f49c321d4a73915a4"
-    ],
-    "score": 8,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": 1.0,
-    "preferred": null,
-    "date_basis": "created",
-    "sponsorship": "Eligibility review",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Active Directory",
-      "Microsoft 365",
-      "Office",
-      "Windows",
-      "certification",
-      "troubleshooting"
-    ],
-    "review": [
-      "SCCM",
-      "credential details",
-      "eligibility conditions",
-      "duties unclear",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "certification"
-    ],
-    "status": "report_only",
-    "first_seen": 1798250103.10938,
-    "latency": null
-  },
-  {
-    "name": "Sand Tech Holdings Limited",
-    "source": "greenhouse",
-    "slug": "sandtechholdingslimited",
-    "title": "Data Engineer",
-    "location": "USA",
-    "url": "https://job-boards.eu.greenhouse.io/sandtechholdingslimited/jobs/4923690101",
-    "date": "2026-07-09",
-    "skills": [
-      "CI/CD",
-      "Python",
-      "RBAC",
-      "SQL",
-      "data validation"
-    ],
-    "keys": [
-      "b926af1ea4bc7c6be737008f09df6c5f69915234756b3dfb9fbebb2ceaee6447",
-      "5725be817218e17505c9676770635d83b25fc0358acd1ea2386c7812f346bcbc"
-    ],
-    "score": 8,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": 3.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "CI/CD",
-      "ML",
-      "Python",
-      "SQL"
-    ],
-    "review": [
-      "AWS",
-      "Azure",
-      "GCP",
-      "GIS",
-      "HIPAA",
-      "Kafka",
-      "Spark",
-      "depth of experience",
-      "warehouse",
-      "unresolved requirement",
-      "production engineering scope"
-    ],
-    "gaps": [
-      "ML",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798270406.41558,
-    "latency": 14671624.42
-  },
-  {
-    "name": "Sigma Computing",
-    "source": "greenhouse",
-    "slug": "sigmacomputing",
-    "title": "Software Engineer - Compiler",
-    "location": "San Francisco, CA",
-    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7767917003",
-    "date": "2026-06-10",
-    "skills": [
-      "Python",
-      "SQL",
-      "data modeling",
-      "performance tuning"
-    ],
-    "keys": [
-      "23dc12b00b6d08e4881b8c336b91ecba97a4021a199459aa707474988a9bf4e9",
-      "659a20805c2b3a800b60e370678f39bfd647bdf4c30fa61abafd4e5b7ab3c2d5"
-    ],
-    "score": 8,
-    "pay": "$170k - $235k",
-    "fresh": false,
-    "recent": false,
-    "years": 5.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Kubernetes",
-      "Rust",
-      "SQL",
-      "TypeScript",
-      "data modeling",
-      "performance tuning"
-    ],
-    "review": [
-      "AWS",
-      "Azure",
-      "GCP",
-      "depth of experience",
-      "unresolved requirement",
-      "production engineering scope"
-    ],
-    "gaps": [
-      "Kubernetes",
-      "Rust",
-      "TypeScript",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798270319.436582,
-    "latency": 17199752.44
-  },
-  {
-    "name": "Appian",
-    "source": "greenhouse",
-    "slug": "appian",
-    "title": "Business Technology Analyst II",
-    "location": "McLean, Virginia",
-    "url": "https://job-boards.greenhouse.io/appian/jobs/8499570",
-    "date": "2026-12-18",
-    "skills": [
-      "Active Directory",
       "Bash",
-      "Jira",
-      "Windows",
-      "macOS",
-      "support"
+      "CI/CD",
+      "MySQL",
+      "PostgreSQL",
+      "Python",
+      "SQL",
+      "backup",
+      "data modeling",
+      "data validation",
+      "performance tuning",
+      "replication",
+      "troubleshooting"
     ],
     "keys": [
-      "da0e302654eb315fac88e274d69fc68ac7bf7af388076ce5efd67af483ed081f",
-      "939a881a2114b1dbea4921038a9738895ac69d238497ada55598bc98ca5e888e"
+      "4bdb427aa9a5fff630b50d87d7c2431f9c0de81a1ef11ee48a3eabd2e55736fb"
     ],
-    "score": 7,
-    "pay": "$50,000 \u2014 $125,000",
+    "score": 37,
+    "pay": "$87K - $152K",
     "fresh": false,
-    "recent": true,
-    "years": 25.0,
+    "recent": false,
+    "years": 4.0,
     "preferred": null,
     "date_basis": "published",
     "sponsorship": "Unknown",
     "category": "Stretch opportunity",
     "education": null,
     "checks": [
-      "Active Directory",
-      "Google Workspace",
-      "Intune",
-      "JAMF",
-      "Windows",
-      "macOS",
-      "support"
+      "Azure",
+      "Bash",
+      "CI/CD",
+      "GCP",
+      "MySQL",
+      "PostgreSQL",
+      "Python",
+      "RDS",
+      "SQL",
+      "backup",
+      "performance tuning",
+      "replication",
+      "troubleshooting"
     ],
     "review": [
-      "Okta",
-      "bachelor's field",
+      "Azure",
+      "DynamoDB",
+      "MongoDB",
+      "NoSQL",
+      "RDS",
+      "Redis",
       "depth of experience",
       "unresolved requirement"
     ],
     "gaps": [
-      "Google Workspace",
-      "Intune",
-      "JAMF",
+      "GCP",
       "experience shortfall"
     ],
     "status": "report_only",
-    "first_seen": 1798239794.308017,
-    "latency": 618904.31
+    "first_seen": 1798286379.710625,
+    "latency": 55174285.5
   },
   {
-    "name": "Cerebras",
+    "name": "Glimpse",
     "source": "ashby",
-    "slug": "cerebras",
-    "title": "Staff Business Systems Analyst",
-    "location": "Sunnyvale, CA",
-    "url": "https://jobs.ashbyhq.com/cerebras/d4eed58d-bd1c-496e-a3b3-d0e34e65af83",
-    "date": "2026-11-19",
+    "slug": "glimpse",
+    "title": "Founding Infrastructure Engineer",
+    "location": "NYC HQ",
+    "url": "https://jobs.ashbyhq.com/glimpse/6ce4b597-f929-47ba-9706-bbd96a6b91bc",
+    "date": "2026-11-30",
     "skills": [
-      "data validation",
-      "requirements",
-      "testing"
-    ],
-    "keys": [
-      "b2d2da077f0dce3448d8621fa3de352aaf4e107b8784e14f5273ce7f730a5e41"
-    ],
-    "score": 7,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": null,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [],
-    "review": [
-      "ERP",
-      "duties unclear",
-      "unresolved requirement",
-      "no explicit minimum"
-    ],
-    "gaps": [
-      "senior scope"
-    ],
-    "status": "report_only",
-    "first_seen": 1798239225.276787,
-    "latency": 3114004.74
-  },
-  {
-    "name": "Granted",
-    "source": "ashby",
-    "slug": "granted",
-    "title": "Backend Engineer - Integrations",
-    "location": "Remote - Continental US",
-    "url": "https://jobs.ashbyhq.com/granted/cc514efc-3a4d-4ebc-847c-a0aa26774dd6",
-    "date": "2026-11-12",
-    "skills": [
+      "Bash",
+      "CI/CD",
+      "DNS",
+      "Git",
+      "Grafana",
+      "Linux",
       "PostgreSQL",
-      "data modeling",
-      "data validation"
+      "Python",
+      "SQL",
+      "TLS",
+      "VPN",
+      "backup",
+      "documentation",
+      "firewalls",
+      "migration"
     ],
     "keys": [
-      "954779758f9ad115293ebba345a9e46029572f4b93c0a3ba99e5e3c009202335"
+      "938f71ccf28f0aa98b59ec93498e7027314753b7960e3110bb6abda5c28e9a57"
     ],
-    "score": 7,
-    "pay": "$150K - $225K",
+    "score": 31,
+    "pay": "$160K - $190K",
     "fresh": false,
     "recent": false,
     "years": 5.0,
@@ -3211,456 +1406,546 @@
     "category": "Stretch opportunity",
     "education": null,
     "checks": [
-      "TypeScript",
-      "data modeling",
-      "data validation"
+      "Bash",
+      "DNS",
+      "GCP",
+      "IAM",
+      "Linux",
+      "PostgreSQL",
+      "Python",
+      "SQL",
+      "TLS",
+      "Terraform",
+      "backup"
     ],
     "review": [
       "unresolved requirement"
     ],
     "gaps": [
-      "TypeScript",
+      "GCP",
+      "IAM",
+      "Terraform",
+      "production platform experience",
       "experience shortfall"
     ],
     "status": "report_only",
-    "first_seen": 1798284228.034097,
-    "latency": 3839008.35
+    "first_seen": 1798286292.426892,
+    "latency": 2206867.4
   },
   {
     "name": "UTHealth Houston",
     "source": "oracle",
     "slug": "fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/CX_1002",
-    "title": "Research Assistant",
+    "title": "Clinical Reporting Analyst - Intermediate",
     "location": "San Antonio, TX, United States",
-    "url": "https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8652",
-    "date": "2026-12-04",
+    "url": "https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8405",
+    "date": "2026-12-01",
     "skills": [
-      "Excel",
-      "data validation",
-      "reporting"
+      "Power BI",
+      "SQL",
+      "Tableau",
+      "dashboards",
+      "data modeling",
+      "reporting",
+      "support",
+      "troubleshooting"
     ],
     "keys": [
-      "c7f52a600a11183cc9bd1f1a5bdeb1e364cf392ab1f769e4bd22f9fd19efa957"
+      "b9fbf7d9077b5e79f20efef0f17f5a5facc9727c226f49e527620cd894c14c8b"
     ],
-    "score": 7,
+    "score": 28,
     "pay": null,
     "fresh": false,
     "recent": false,
-    "years": null,
+    "years": 4.0,
     "preferred": null,
     "date_basis": "publication day",
     "sponsorship": "Unknown",
     "category": "Stretch opportunity",
     "education": null,
     "checks": [
-      "Excel",
-      "REDCap",
-      "data validation",
-      "reporting"
-    ],
-    "review": [
-      "bachelor's field",
-      "domain experience",
-      "unresolved requirement",
-      "seniority unclear"
-    ],
-    "gaps": [
-      "REDCap"
-    ],
-    "status": "report_only",
-    "first_seen": 1798284153.603102,
-    "latency": null
-  },
-  {
-    "name": "Watershed",
-    "source": "ashby",
-    "slug": "Watershed",
-    "title": "IT Engineer",
-    "location": "San Francisco",
-    "url": "https://jobs.ashbyhq.com/Watershed/a3c2e8f5-4cb4-4a75-9d0c-ab0135d7db57",
-    "date": "2026-10-16",
-    "skills": [
-      "macOS",
+      "Crystal Reports",
+      "Epic",
+      "Power BI",
+      "SQL",
+      "Tableau",
+      "dashboards",
+      "data modeling",
       "reporting",
       "support",
       "troubleshooting"
     ],
-    "keys": [
-      "cd12f72ece271d7cb9b2914af6e94b11878dc0e11f5bb54d5fe486b7a05a5e10"
-    ],
-    "score": 7,
-    "pay": "$161,550 - $179,500",
-    "fresh": false,
-    "recent": false,
-    "years": 3.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Okta"
-    ],
     "review": [
-      "Google Workspace",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "Okta",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798282541.89019,
-    "latency": 6092783.65
-  },
-  {
-    "name": "Appian",
-    "source": "greenhouse",
-    "slug": "appian",
-    "title": "Sales Operations Analyst",
-    "location": "Austin, Texas",
-    "url": "https://job-boards.greenhouse.io/appian/jobs/8501970",
-    "date": "2026-12-18",
-    "skills": [
-      "Excel",
-      "Tableau",
-      "dashboards",
-      "data modeling"
-    ],
-    "keys": [
-      "60416f43ccb71047da914f118528a4fe24dcea5f7e59c90ead9737a94ad15878",
-      "7c4d01d3de595efb4d257ccca840ab1863d43dff24b20c800c441d573c327a27"
-    ],
-    "score": 6,
-    "pay": "$100,000 \u2014 $135,000",
-    "fresh": false,
-    "recent": true,
-    "years": 25.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Excel",
-      "Salesforce",
-      "data modeling"
-    ],
-    "review": [
-      "degree field",
+      "credential details",
       "depth of experience",
-      "domain experience",
+      "specialist domain",
       "unresolved requirement"
     ],
     "gaps": [
-      "Salesforce",
+      "Crystal Reports",
+      "Epic",
       "experience shortfall"
     ],
     "status": "report_only",
-    "first_seen": 1798239794.308017,
-    "latency": 614705.31
+    "first_seen": 1798286430.161321,
+    "latency": null
   },
   {
-    "name": "Fictiv",
-    "source": "greenhouse",
-    "slug": "fictiv",
-    "title": "IT Operations Support",
-    "location": "Oakland, CA Office; Schaumburg, IL",
-    "url": "https://job-boards.greenhouse.io/fictiv/jobs/8871115002",
-    "date": "2026-10-28",
+    "name": "Resultant",
+    "source": "smartrecruiters",
+    "slug": "Resultant",
+    "title": "Junior Data Engineer - Databricks",
+    "location": "Indianapolis, Indiana, United States",
+    "url": "https://jobs.smartrecruiters.com/Resultant/744000164646320",
+    "date": "2026-12-01",
     "skills": [
-      "Entra ID",
-      "Jira",
-      "Microsoft 365",
-      "RBAC",
-      "VPN",
-      "support"
-    ],
-    "keys": [
-      "20195b24316cff057356b87f7edce555ccf609a81a507abbccf8a187f71d9cb9",
-      "5f15a643e9f0c4bbd42ba6f028692fc06d84cac698606707bf9c0d2e8987ad94"
-    ],
-    "score": 6,
-    "pay": "$65,000 to $75,000",
-    "fresh": false,
-    "recent": false,
-    "years": 3.0,
-    "preferred": 3.0,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [],
-    "review": [
-      "Cisco",
-      "SIEM",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798270318.060203,
-    "latency": 5044979.06
-  },
-  {
-    "name": "Gibson Dunn",
-    "source": "greenhouse",
-    "slug": "gibsondunn",
-    "title": "IS Support Specialist - DA",
-    "location": "Dallas",
-    "url": "https://job-boards.greenhouse.io/gibsondunn/jobs/4478640009",
-    "date": "2026-11-04",
-    "skills": [
-      "Office",
-      "Windows",
-      "macOS",
-      "requirements",
-      "support"
-    ],
-    "keys": [
-      "eea2453086e70f3c5318739f91f2f503b221b0d9c6426fdf8f063c4706178338",
-      "6573d74171c569bcdbaee537387c99de1ffa457a5dc09e9be0d91a5015686ab8"
-    ],
-    "score": 6,
-    "pay": "$80-95k",
-    "fresh": false,
-    "recent": false,
-    "years": 5.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Office",
-      "SCCM",
-      "Windows",
-      "macOS",
-      "requirements",
-      "support"
-    ],
-    "review": [
-      "unresolved requirement",
-      "transferable duties"
-    ],
-    "gaps": [
-      "SCCM",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798270268.634847,
-    "latency": 4515713.63
-  },
-  {
-    "name": "Gibson Dunn",
-    "source": "greenhouse",
-    "slug": "gibsondunn",
-    "title": "IS Support Specialist - NY",
-    "location": "New York City",
-    "url": "https://job-boards.greenhouse.io/gibsondunn/jobs/4509866009",
-    "date": "2026-11-17",
-    "skills": [
-      "Office",
-      "Windows",
-      "macOS",
-      "requirements",
-      "support"
-    ],
-    "keys": [
-      "7caa2b3bb91610a68d076d6f1fd095b063568caf6f8b868749c2c603d36a8245",
-      "b9e2ef55e2be01fd04c580c568de965fb3b60a50d312255c4721d69c86011dc5"
-    ],
-    "score": 6,
-    "pay": "$95-115k",
-    "fresh": false,
-    "recent": false,
-    "years": 5.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Office",
-      "SCCM",
-      "Windows",
-      "macOS",
-      "requirements",
-      "support"
-    ],
-    "review": [
-      "unresolved requirement",
-      "transferable duties"
-    ],
-    "gaps": [
-      "SCCM",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798270268.651724,
-    "latency": 3393291.65
-  },
-  {
-    "name": "GitLab",
-    "source": "greenhouse",
-    "slug": "gitlab",
-    "title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
-    "location": "Remote, Canada; Remote, United States",
-    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
-    "date": "2026-12-18",
-    "skills": [
+      "CI/CD",
+      "ETL",
       "Git",
+      "Power BI",
       "Python",
-      "dashboards",
-      "data validation"
-    ],
-    "keys": [
-      "35c4c29c10dc6748877ee565d160ba21d006e6c8e2f5863a9138bf0403dc1bd6",
-      "5d4528297f3a534d54c86718ae635985d48cfcf2d9ba769bd8cf56abfc31eacb"
-    ],
-    "score": 6,
-    "pay": "$115,200 \u2014 $194,400",
-    "fresh": false,
-    "recent": true,
-    "years": null,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "AWS",
-      "GCP",
-      "Git",
-      "Kubernetes",
-      "Python",
-      "Ruby"
-    ],
-    "review": [
-      "AWS",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "GCP",
-      "Kubernetes",
-      "Ruby"
-    ],
-    "status": "report_only",
-    "first_seen": 1798239211.409966,
-    "latency": 643455.41
-  },
-  {
-    "name": "IntelliDyne Jobs for Veterans",
-    "source": "greenhouse",
-    "slug": "veterans",
-    "title": "Deskside Technician - Tier 2",
-    "location": "Falls Church, VA",
-    "url": "https://job-boards.greenhouse.io/veterans/jobs/8985643002",
-    "date": "2026-12-14",
-    "skills": [
-      "Active Directory",
-      "Microsoft 365",
-      "Office",
-      "backup",
+      "SQL",
+      "Tableau",
+      "data modeling",
+      "data validation",
+      "documentation",
+      "requirements",
       "troubleshooting"
     ],
     "keys": [
-      "0fe60b5aa78cbe9634e612d47812b873cf97dd0f4ed6d4a76c2fc607620610ea",
-      "7740a467be83d5ae847ce7b97ee35ffbc69afd424e7388f9e93c43578b654ba8"
+      "9d13d219f878fd93ea3bd680827c167ad8e5d0246335d05bd81feed5a6b28307"
     ],
-    "score": 6,
-    "pay": "$50,000 - $70,000",
-    "fresh": false,
-    "recent": false,
-    "years": 4.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Eligibility review",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Active Directory",
-      "ITIL",
-      "Office"
-    ],
-    "review": [
-      "certification",
-      "credential details",
-      "degree field",
-      "eligibility conditions",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "ITIL",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798270216.438086,
-    "latency": 996064.44
-  },
-  {
-    "name": "silhouette",
-    "source": "lever",
-    "slug": "silhouette",
-    "title": "E-Commerce Operations Associate",
-    "location": "Beverly Hills",
-    "url": "https://jobs.lever.co/silhouette/63b21257-a980-4afa-8f81-ccf03bcc96d6",
-    "date": "2026-08-11",
-    "skills": [
-      "Excel",
-      "dashboards",
-      "data validation",
-      "reporting"
-    ],
-    "keys": [
-      "c27794fc6defe0dfbd50af4bdaf0263b8a977fa65e2f6b1ddf40e1bc059ec2f3"
-    ],
-    "score": 6,
+    "score": 23,
     "pay": null,
     "fresh": false,
     "recent": false,
     "years": 2.0,
     "preferred": null,
-    "date_basis": "created",
+    "date_basis": "published",
     "sponsorship": "Unknown",
     "category": "Stretch opportunity",
     "education": null,
     "checks": [
-      "Excel",
-      "Google Analytics",
+      "Databricks",
+      "ETL",
+      "Git",
+      "Python",
+      "SQL",
+      "data modeling",
       "data validation"
     ],
     "review": [
+      "ML",
+      "Spark",
+      "data science",
       "depth of experience",
+      "experience equivalency",
+      "unresolved requirement",
+      "production engineering scope"
+    ],
+    "gaps": [
+      "Databricks"
+    ],
+    "status": "report_only",
+    "first_seen": 1798243362.59864,
+    "latency": 2086504.44
+  },
+  {
+    "name": "Stuut",
+    "source": "ashby",
+    "slug": "stuut-ai",
+    "title": "Data Engineer",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/stuut-ai/04251b6f-289a-4b8b-8980-166d9b91d148",
+    "date": "2026-12-23",
+    "skills": [
+      "ETL",
+      "Python",
+      "SQL",
+      "dashboards",
+      "data modeling",
+      "data validation"
+    ],
+    "keys": [
+      "d594034aa4e55040eb54dfd8172b5d2d03e232a6822cc9b342f9bf0508975509"
+    ],
+    "score": 23,
+    "pay": "$150K - $220K",
+    "fresh": false,
+    "recent": true,
+    "years": 5.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "Python"
+    ],
+    "review": [
+      "Airflow",
+      "dbt",
+      "production engineering scope"
+    ],
+    "gaps": [
+      "experience shortfall"
+    ],
+    "status": "report_only",
+    "first_seen": 1798284283.895665,
+    "latency": 242552.89
+  },
+  {
+    "name": "Air Apps",
+    "source": "ashby",
+    "slug": "airapps",
+    "title": "Product Analyst",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/airapps/4ddfc467-2647-48ed-a7d8-fdbdc4a621a6",
+    "date": "2026-04-24",
+    "skills": [
+      "Power BI",
+      "Python",
+      "SQL",
+      "Tableau",
+      "dashboards"
+    ],
+    "keys": [
+      "47acda4c79d83b85ce47187300952d25ed6061d79858186bfd4281e0622605ea"
+    ],
+    "score": 21,
+    "pay": "$80K - $100K",
+    "fresh": false,
+    "recent": false,
+    "years": 3.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "Power BI",
+      "Python",
+      "SQL",
+      "Tableau",
+      "dashboards"
+    ],
+    "review": [
+      "Google Analytics",
+      "unresolved requirement"
+    ],
+    "gaps": [
+      "experience shortfall"
+    ],
+    "status": "report_only",
+    "first_seen": 1798286379.741263,
+    "latency": 21258833.72
+  },
+  {
+    "name": "ConvenientMD",
+    "source": "greenhouse",
+    "slug": "convenientmd",
+    "title": "Laboratory Systems Technical Analyst",
+    "location": "Manchester, New Hampshire, United States",
+    "url": "https://job-boards.greenhouse.io/convenientmd/jobs/5511550008",
+    "date": "2026-12-15",
+    "skills": [
+      "Power BI",
+      "dashboards",
+      "data validation",
+      "requirements",
+      "support",
+      "testing",
+      "troubleshooting"
+    ],
+    "keys": [
+      "20ee01e621ace1e2bf019f2af4948e6e2cd23cededd9738c3a09818fff74c244",
+      "0421f7457524dc297ca00d527c3bdde40cb8f626547cc655f70d47aff4a75013"
+    ],
+    "score": 21,
+    "pay": null,
+    "fresh": false,
+    "recent": false,
+    "years": 2.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "HL7",
+      "data validation",
+      "troubleshooting"
+    ],
+    "review": [
+      "EMR",
+      "HIPAA",
+      "bachelor's field",
       "domain experience",
       "experience equivalency",
       "unresolved requirement"
     ],
     "gaps": [
-      "Google Analytics"
+      "HL7"
     ],
     "status": "report_only",
-    "first_seen": 1798246822.585015,
+    "first_seen": 1798273245.736204,
+    "latency": 919078.74
+  },
+  {
+    "name": "Qualitate",
+    "source": "ashby",
+    "slug": "qualitate",
+    "title": "Data Engineer",
+    "location": "New York City",
+    "url": "https://jobs.ashbyhq.com/qualitate/8e6a8c89-f4f4-4af9-bc66-4889e500b674",
+    "date": "2026-09-23",
+    "skills": [
+      "ETL",
+      "PostgreSQL",
+      "Python",
+      "SQL",
+      "data modeling",
+      "data validation",
+      "documentation"
+    ],
+    "keys": [
+      "be56ef00a995e711f6453e6f6f0bdccd9a3829335f36258b82d7425ca814da6f"
+    ],
+    "score": 21,
+    "pay": "$170K - $220K",
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "AWS",
+      "BigQuery",
+      "ETL",
+      "PostgreSQL",
+      "Python",
+      "SQL",
+      "Snowflake",
+      "TypeScript",
+      "data modeling",
+      "data validation",
+      "dbt",
+      "documentation"
+    ],
+    "review": [
+      "AWS",
+      "depth of experience",
+      "domain experience",
+      "unresolved requirement",
+      "production engineering scope"
+    ],
+    "gaps": [
+      "BigQuery",
+      "Snowflake",
+      "TypeScript",
+      "dbt"
+    ],
+    "status": "report_only",
+    "first_seen": 1798284285.087153,
+    "latency": 8117200.94
+  },
+  {
+    "name": "ifm-us",
+    "source": "lever",
+    "slug": "ifm-us",
+    "title": "Eval360 - Error Analysis Engineer",
+    "location": "Sunnyvale, CA",
+    "url": "https://jobs.lever.co/ifm-us/adf911e6-d3d0-41ed-a7bf-553e1c50e684",
+    "date": "2026-06-19",
+    "skills": [
+      "CI/CD",
+      "Git",
+      "MySQL",
+      "PostgreSQL",
+      "Python",
+      "dashboards",
+      "data validation",
+      "documentation",
+      "requirements",
+      "troubleshooting"
+    ],
+    "keys": [
+      "abc391ee7523ba38f38b6f647c4d81e3c5823bf134f4ae0cc5f59941135bf332"
+    ],
+    "score": 19,
+    "pay": "USD 150000\u2013450000 per-year-salary",
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": null,
+    "date_basis": "created",
+    "sponsorship": "Explicit offer",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "CI/CD",
+      "Git",
+      "ML",
+      "MySQL",
+      "PostgreSQL",
+      "Python",
+      "data science"
+    ],
+    "review": [
+      "JavaScript",
+      "TypeScript",
+      "bachelor's field",
+      "degree field",
+      "unresolved requirement"
+    ],
+    "gaps": [
+      "ML",
+      "data science"
+    ],
+    "status": "report_only",
+    "first_seen": 1798252726.545313,
     "latency": null
   },
   {
-    "name": "Specter",
-    "source": "ashby",
-    "slug": "specter",
-    "title": "RF Test and Integration Engineer",
-    "location": "San Francisco",
-    "url": "https://jobs.ashbyhq.com/specter/2da69993-3262-4064-92de-96e2dda2f7c1",
-    "date": "2025-10-29",
+    "name": "NICE",
+    "source": "greenhouse",
+    "slug": "nice",
+    "title": "Dedicated Support Engineer",
+    "location": "USA - Hoboken, NJ",
+    "url": "https://boards.eu.greenhouse.io/nice/jobs/4943714101?gh_jid=4943714101",
+    "date": "2026-09-21",
     "skills": [
+      "JSON",
       "Linux",
-      "Python"
+      "Python",
+      "REST",
+      "SQL",
+      "Windows",
+      "backup",
+      "data modeling",
+      "support",
+      "troubleshooting"
     ],
     "keys": [
-      "d786ba16df711ba857c841c2989c6bd740acb43994e9bdefd516f24bbaf94a07"
+      "7ecb45742dabf65426b1611ff1d5a3757f4e2ed5580c0ac3c35ee0108afd399b",
+      "87a2a87e6dd5a9a1091a8267308a92dd40a455f02eb7f891924360abae1f249e"
     ],
-    "score": 6,
-    "pay": "$100,000 to $240,000,",
+    "score": 19,
+    "pay": null,
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "Cisco",
+      "JSON",
+      "REST",
+      "troubleshooting"
+    ],
+    "review": [
+      "Azure",
+      "ITIL",
+      "Kafka",
+      "certification",
+      "unresolved requirement"
+    ],
+    "gaps": [
+      "Cisco"
+    ],
+    "status": "report_only",
+    "first_seen": 1798273154.608865,
+    "latency": 8265320.61
+  },
+  {
+    "name": "Kalshi",
+    "source": "greenhouse",
+    "slug": "kalshi",
+    "title": "Software Engineer, Data",
+    "location": "New York, New York, United States",
+    "url": "https://job-boards.greenhouse.io/kalshi/jobs/6089733003",
+    "date": "2024-08-14",
+    "skills": [
+      "ETL",
+      "PostgreSQL",
+      "Python",
+      "SQL",
+      "Tableau",
+      "dashboards",
+      "data modeling",
+      "data validation"
+    ],
+    "keys": [
+      "62f60ee82a4192043735e2e4327a39e31d0479a4076482333a751d09b8c6768c",
+      "ab9175dd028178beb5a4beb731c546b327a700f46b0d95ffdc060961dc8ac618"
+    ],
+    "score": 18,
+    "pay": "$100,000 to $250,000",
+    "fresh": false,
+    "recent": false,
+    "years": 4.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "Airflow",
+      "Golang",
+      "Java",
+      "Looker",
+      "PostgreSQL",
+      "Python",
+      "Redshift",
+      "Snowflake",
+      "Tableau",
+      "dashboards"
+    ],
+    "review": [
+      "Kafka",
+      "warehouse",
+      "production engineering scope"
+    ],
+    "gaps": [
+      "Airflow",
+      "Golang",
+      "Java",
+      "Looker",
+      "Redshift",
+      "Snowflake",
+      "production platform experience",
+      "experience shortfall"
+    ],
+    "status": "report_only",
+    "first_seen": 1798273055.705283,
+    "latency": 74600012.71
+  },
+  {
+    "name": "Lapel",
+    "source": "ashby",
+    "slug": "Lapel",
+    "title": "Backend Engineer, Generalist",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/lapel/0ecdf39e-f040-45b3-988b-be1b9f3ff414",
+    "date": "2026-12-03",
+    "skills": [
+      "MySQL",
+      "PostgreSQL",
+      "Python",
+      "data modeling",
+      "performance tuning"
+    ],
+    "keys": [
+      "755b6c5696e1d54b1a5b75706381eff47387955278731aa6e1d6eb4d6aee5c4b"
+    ],
+    "score": 18,
+    "pay": null,
     "fresh": false,
     "recent": false,
     "years": 5.0,
@@ -3670,656 +1955,87 @@
     "category": "Stretch opportunity",
     "education": null,
     "checks": [
-      "Linux",
+      "MySQL",
+      "PostgreSQL",
       "Python"
     ],
-    "review": [
-      "unresolved requirement"
-    ],
+    "review": [],
     "gaps": [
       "experience shortfall"
     ],
     "status": "report_only",
-    "first_seen": 1798282546.447479,
-    "latency": 36544966.59
+    "first_seen": 1798284279.068361,
+    "latency": 1950541.02
   },
   {
-    "name": "alimentiv-2",
+    "name": "ifm-us",
     "source": "lever",
-    "slug": "alimentiv-2",
-    "title": "ERP System Administrator (Acumatica)",
-    "location": "Chicago, Illinois",
-    "url": "https://jobs.lever.co/alimentiv-2/372cbae6-c148-46ce-b169-c9e29245e326",
-    "date": "2026-12-17",
+    "slug": "ifm-us",
+    "title": "Data Engineer",
+    "location": "Sunnyvale, CA",
+    "url": "https://jobs.lever.co/ifm-us/09018f47-2206-46bf-8b9c-07b24d4b5fa8",
+    "date": "2025-04-09",
     "skills": [
-      "Power BI",
+      "Git",
+      "Python",
+      "SQL",
       "data validation",
-      "reporting",
-      "requirements",
-      "troubleshooting"
+      "performance tuning"
     ],
     "keys": [
-      "e251993deb92418e7266f7aebf88923760df94c831f3faf60ceb73de6727e5f6"
+      "5f7d4b9e01e6424a46d941f02c9c150c804ed27bd68d32787b63f960fd9c31dc"
     ],
-    "score": 5,
-    "pay": "USD 96600\u2013123000 per-year-salary",
+    "score": 16,
+    "pay": "USD 150000\u2013450000 per-year-salary",
     "fresh": false,
-    "recent": true,
-    "years": 30.0,
+    "recent": false,
+    "years": null,
     "preferred": null,
     "date_basis": "created",
     "sponsorship": "Unknown",
     "category": "Stretch opportunity",
     "education": null,
     "checks": [
-      "ERP",
-      "SAP",
-      "requirements"
+      "Python",
+      "data science"
     ],
     "review": [
-      "domain experience",
-      "unresolved requirement"
+      "bachelor's field",
+      "depth of experience",
+      "unresolved requirement",
+      "production engineering scope"
     ],
     "gaps": [
-      "ERP",
-      "SAP",
-      "production platform experience",
-      "experience shortfall",
-      "role tenure"
+      "data science"
     ],
     "status": "report_only",
-    "first_seen": 1798246760.1374,
+    "first_seen": 1798252726.520681,
     "latency": null
   },
   {
-    "name": "Sigma Computing",
+    "name": "Myers-Holum",
     "source": "greenhouse",
-    "slug": "sigmacomputing",
-    "title": "Data Engineer",
-    "location": "New York City, NY",
-    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7809974003",
-    "date": "2026-07-23",
+    "slug": "mhi",
+    "title": "Independent Contractor, Data Integration and BI",
+    "location": "Remote, United States ",
+    "url": "https://job-boards.greenhouse.io/mhi/jobs/6531357003",
+    "date": "2025-04-03",
     "skills": [
-      "ETL",
-      "Python",
+      "Power BI",
+      "REST",
       "SQL",
-      "data modeling"
-    ],
-    "keys": [
-      "cd9771ff50f7257f128c02b608a4257ee1210e9ae4f7dde83055d28d46a66701",
-      "53729f380c6fccf9c2eef019b97e9014dc2bf3edb36e554ea41f5976bba604d7"
-    ],
-    "score": 5,
-    "pay": "$140k - $180k",
-    "fresh": false,
-    "recent": false,
-    "years": 3.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Fivetran",
-      "Python",
-      "Snowflake",
-      "dbt"
-    ],
-    "review": [
-      "AWS",
-      "Airflow",
-      "Databricks",
-      "GCP",
-      "depth of experience",
-      "unresolved requirement",
-      "production engineering scope"
-    ],
-    "gaps": [
-      "Fivetran",
-      "Snowflake",
-      "dbt",
-      "production platform experience",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798270319.256801,
-    "latency": 13444702.26
-  },
-  {
-    "name": "ASM",
-    "source": "greenhouse",
-    "slug": "asm",
-    "title": "Engineer II, Total Product Support - CMP",
-    "location": "US > Arizona > Phoenix",
-    "url": "https://www.asm.com/open-vacancies/?gh_jid=4885561101",
-    "date": "2026-08-29",
-    "skills": [
-      "support",
-      "troubleshooting"
-    ],
-    "keys": [
-      "9cb5dac69e91fd92a76ed7d3b350c3d272975d6828a09457f8eb6edc08fd7899",
-      "2a37bab79924b03f50fc874f5dbe2f64944cef214d110ba6aefb398727c6305f"
-    ],
-    "score": 4,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": 5.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "troubleshooting"
-    ],
-    "review": [
-      "domain experience",
-      "unresolved requirement",
-      "limited evidence"
-    ],
-    "gaps": [
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798270335.957263,
-    "latency": 10278197.96
-  },
-  {
-    "name": "Fictiv",
-    "source": "greenhouse",
-    "slug": "fictiv",
-    "title": "IT Operations Engineer",
-    "location": "Schaumburg, IL",
-    "url": "https://job-boards.greenhouse.io/fictiv/jobs/8871170002",
-    "date": "2026-10-07",
-    "skills": [
-      "Entra ID",
-      "Jira",
-      "Microsoft 365",
-      "RBAC",
-      "TLS",
-      "VPN",
-      "support"
-    ],
-    "keys": [
-      "c7998b965b8fa631cb027c853d05cff1fd972e1f2ba3486459a12c27e39a94b4",
-      "a3e839d35a264008ae8ec671370fef0bf4db6db62a315245545d8ab0ca3cd9c4"
-    ],
-    "score": 4,
-    "pay": "$105,000 - $115,000",
-    "fresh": false,
-    "recent": false,
-    "years": 7.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Cisco",
-      "Intune",
-      "Microsoft 365",
-      "RBAC",
-      "SIEM",
-      "SOC 2",
-      "TLS"
-    ],
-    "review": [
-      "depth of experience",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "Cisco",
-      "Intune",
-      "SIEM",
-      "SOC 2",
-      "production platform experience",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798270318.046106,
-    "latency": 6856802.05
-  },
-  {
-    "name": "Kepler",
-    "source": "ashby",
-    "slug": "kepler-ai",
-    "title": "Backend Software Engineer",
-    "location": "New York City",
-    "url": "https://jobs.ashbyhq.com/kepler-ai/77877cbb-d762-4a4a-8c05-8f03f019b687",
-    "date": "2025-09-23",
-    "skills": [
-      "ETL",
-      "PostgreSQL"
-    ],
-    "keys": [
-      "538186a3f6b6195a43e85f4e8e82c0b41036004763131fbbf80db04ca8e3a9a1"
-    ],
-    "score": 4,
-    "pay": "$200K - $280K",
-    "fresh": false,
-    "recent": false,
-    "years": 40.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "AWS",
-      "ETL",
-      "PostgreSQL",
-      "Rust",
-      "TypeScript"
-    ],
-    "review": [
-      "AWS",
-      "depth of experience",
-      "unresolved requirement",
-      "production engineering scope"
-    ],
-    "gaps": [
-      "Rust",
-      "TypeScript",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798284234.103935,
-    "latency": 39648415.4
-  },
-  {
-    "name": "PhysicsX",
-    "source": "greenhouse",
-    "slug": "physicsx",
-    "title": "Platform Support Engineer",
-    "location": "New York",
-    "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/5012978101",
-    "date": "2026-10-22",
-    "skills": [
-      "Git",
-      "Linux",
-      "Prometheus",
-      "documentation",
-      "support",
-      "troubleshooting"
-    ],
-    "keys": [
-      "b4a9f97c4777abc5a5bbcad9d47f370b16cf464017d6d81c61903d5e64aeecf9",
-      "941bba0c69fd9bee97f891da9cf3edd7734969918fc362f98ad5a377290023f8"
-    ],
-    "score": 4,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": null,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Docker",
-      "Git",
-      "IAM",
-      "Kubernetes",
-      "Linux",
-      "Prometheus",
-      "Zendesk",
-      "troubleshooting"
-    ],
-    "review": [
-      "duties unclear",
-      "seniority unclear"
-    ],
-    "gaps": [
-      "Docker",
-      "IAM",
-      "Kubernetes",
-      "Zendesk"
-    ],
-    "status": "report_only",
-    "first_seen": 1798270341.689098,
-    "latency": 5594407.69
-  },
-  {
-    "name": "Sand Tech Holdings Limited",
-    "source": "greenhouse",
-    "slug": "sandtechholdingslimited",
-    "title": "Data Engineer - Healthcare",
-    "location": "USA",
-    "url": "https://job-boards.eu.greenhouse.io/sandtechholdingslimited/jobs/5036497101",
-    "date": "2026-11-16",
-    "skills": [
-      "CI/CD",
-      "Python",
-      "SQL",
-      "Windows",
-      "data validation"
-    ],
-    "keys": [
-      "8a581e4a98e0915b4cf45a99b946dde9b6f202ce64e15a428340c1b3f1fce232",
-      "d5d92ad0a64c3030b5450c10ced96451cad0f1bf82d8862024289e535fcd85a6"
-    ],
-    "score": 4,
-    "pay": null,
-    "fresh": false,
-    "recent": false,
-    "years": 5.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "CI/CD",
-      "FHIR",
-      "HIPAA",
-      "HL7",
-      "Kubernetes",
-      "Python",
-      "SQL",
-      "Spark",
-      "Windows",
-      "clinical domain",
-      "data validation"
-    ],
-    "review": [
-      "Kafka",
-      "depth of experience",
-      "domain experience",
-      "unresolved requirement",
-      "production engineering scope"
-    ],
-    "gaps": [
-      "FHIR",
-      "HIPAA",
-      "HL7",
-      "Kubernetes",
-      "Spark",
-      "clinical domain",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798270406.441358,
-    "latency": 3452801.44
-  },
-  {
-    "name": "Verkada",
-    "source": "greenhouse",
-    "slug": "verkada",
-    "title": "Sales Data Associate",
-    "location": "San Mateo, CA United States",
-    "url": "https://job-boards.greenhouse.io/verkada/jobs/5313274007",
-    "date": "2026-12-01",
-    "skills": [
-      "SQL",
+      "Tableau",
+      "dashboards",
+      "data modeling",
+      "performance tuning",
       "requirements"
     ],
     "keys": [
-      "4dc20ff14192caf168ff998c9d3975b46858229198f44d8eda3e3d1cd9b6f95c",
-      "c79bd1de406cbd30cf38c3f0a5be6614ae7ab4df75d1f12c1ae10b4f6525f8db"
+      "5f0d2a6d8b4da09642f9f74a75bcf420cf7c052d700ab169506ea3d77e7096ed",
+      "5d22112c414c14b757553c4918bf3f15133ec0a4e31ef8c2fdf25cc5139a6d17"
     ],
-    "score": 4,
-    "pay": "$120,000 \u2014 $150,000",
-    "fresh": false,
-    "recent": false,
-    "years": 3.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Explicit offer",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "CRM",
-      "SQL",
-      "warehouse"
-    ],
-    "review": [
-      "Salesforce",
-      "Snowflake",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "CRM",
-      "warehouse",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798270211.954256,
-    "latency": 2112455.95
-  },
-  {
-    "name": "Savvy",
-    "source": "ashby",
-    "slug": "savvy",
-    "title": "GTM Engineer",
-    "location": "NYC Office",
-    "url": "https://jobs.ashbyhq.com/savvy/8b3f030b-57da-4f7b-84b5-bb0db8f14ead",
-    "date": "2026-12-30",
-    "skills": [
-      "Excel",
-      "dashboards",
-      "data validation"
-    ],
-    "keys": [
-      "59171979c772d290e6ba92c77557374a22e883ae9b2524de324e44584cb5e564"
-    ],
-    "score": 3,
-    "pay": "$154K - $195K",
-    "fresh": true,
-    "recent": true,
-    "years": 5.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Salesforce",
-      "dashboards",
-      "data validation"
-    ],
-    "review": [
-      "BigQuery",
-      "CRM",
-      "HubSpot",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "Salesforce",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798284167.648793,
-    "latency": null
-  },
-  {
-    "name": "Savvy",
-    "source": "ashby",
-    "slug": "savvy",
-    "title": "Strategy & Operations - GTM",
-    "location": "NYC Office",
-    "url": "https://jobs.ashbyhq.com/savvy/e65d8aa4-59a6-4bcd-8c5b-86fa36ddfed2",
-    "date": "2026-12-30",
-    "skills": [
-      "Excel",
-      "dashboards",
-      "data validation"
-    ],
-    "keys": [
-      "1597c369ca1995cfca02d2369f2c9720d2fed20255a35006f22182435ce2961c"
-    ],
-    "score": 3,
-    "pay": "$154K - $195K",
-    "fresh": true,
-    "recent": true,
-    "years": 5.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "Salesforce",
-      "dashboards",
-      "data validation"
-    ],
-    "review": [
-      "BigQuery",
-      "CRM",
-      "HubSpot",
-      "unresolved requirement"
-    ],
-    "gaps": [
-      "Salesforce",
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798284167.634168,
-    "latency": null
-  },
-  {
-    "name": "Base Power",
-    "source": "ashby",
-    "slug": "base-power",
-    "title": "Quantitative Analyst",
-    "location": "Austin, TX",
-    "url": "https://jobs.ashbyhq.com/base-power/d8f62c73-d754-411e-b30f-99f856659906",
-    "date": "2026-12-21",
-    "skills": [
-      "Python",
-      "SQL"
-    ],
-    "keys": [
-      "37755e873dbd34c98ee9e3142e555a968b4e1da05bbf1225636a052269101699"
-    ],
-    "score": 2,
+    "score": 16,
     "pay": null,
-    "fresh": false,
-    "recent": true,
-    "years": null,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [
-      "ML",
-      "Python",
-      "SQL",
-      "pandas"
-    ],
-    "review": [
-      "specialist domain",
-      "unresolved requirement",
-      "seniority unclear"
-    ],
-    "gaps": [
-      "ML",
-      "pandas"
-    ],
-    "status": "report_only",
-    "first_seen": 1798284097.721791,
-    "latency": 405221.38
-  },
-  {
-    "name": "Watershed",
-    "source": "ashby",
-    "slug": "Watershed",
-    "title": "Customer operations",
-    "location": "Denver",
-    "url": "https://jobs.ashbyhq.com/Watershed/2c8376b1-1034-4459-bcdc-0012ae23100c",
-    "date": "2026-12-21",
-    "skills": [
-      "SQL",
-      "data modeling",
-      "reporting"
-    ],
-    "keys": [
-      "ba18f751c59d44681241670a141c638500ed902a0039438bb62ca0ed4342dbe4"
-    ],
-    "score": 2,
-    "pay": "$138K - $175K",
-    "fresh": false,
-    "recent": true,
-    "years": 5.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [],
-    "review": [
-      "Salesforce",
-      "unresolved requirement",
-      "transferable duties"
-    ],
-    "gaps": [
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798282541.831908,
-    "latency": 405968.13
-  },
-  {
-    "name": "Watershed",
-    "source": "ashby",
-    "slug": "Watershed",
-    "title": "Customer operations",
-    "location": "New York City",
-    "url": "https://jobs.ashbyhq.com/Watershed/e8b55272-01af-4afc-9782-af426dd4ebad",
-    "date": "2026-09-29",
-    "skills": [
-      "SQL",
-      "data modeling",
-      "reporting"
-    ],
-    "keys": [
-      "f4039be00a6f1a98156d2952c62dd54c76b2c785d829742e78ed609ac7df1dd6"
-    ],
-    "score": 2,
-    "pay": "$154K - $188K",
-    "fresh": false,
-    "recent": false,
-    "years": 5.0,
-    "preferred": null,
-    "date_basis": "published",
-    "sponsorship": "Unknown",
-    "category": "Stretch opportunity",
-    "education": null,
-    "checks": [],
-    "review": [
-      "Salesforce",
-      "unresolved requirement",
-      "transferable duties"
-    ],
-    "gaps": [
-      "experience shortfall"
-    ],
-    "status": "report_only",
-    "first_seen": 1798282541.857235,
-    "latency": 7577357.12
-  },
-  {
-    "name": "OnePay",
-    "source": "ashby",
-    "slug": "oneapp",
-    "title": "Business Systems Analyst, Finance Systems & Transformation",
-    "location": "United States (Remote)",
-    "url": "https://jobs.ashbyhq.com/oneapp/63ff015b-f3ec-4c2d-a925-9bf23d8d92b5",
-    "date": "2026-11-13",
-    "skills": [
-      "ETL",
-      "SQL",
-      "reporting"
-    ],
-    "keys": [
-      "6f202e8e9e46b159c79c3f6fa0737e00beb36a6014e331200b09649508e423ed"
-    ],
-    "score": 1,
-    "pay": "$200K - $230K",
     "fresh": false,
     "recent": false,
     "years": 8.0,
@@ -4330,46 +2046,306 @@
     "education": null,
     "checks": [
       "ERP",
-      "ETL",
-      "NetSuite",
-      "reporting"
+      "Oracle",
+      "SQL",
+      "data modeling",
+      "performance tuning",
+      "requirements",
+      "warehouse"
     ],
     "review": [
-      "bachelor's field",
+      "NetSuite",
       "depth of experience",
-      "domain experience",
-      "duties unclear",
+      "employment type",
       "unresolved requirement"
     ],
     "gaps": [
       "ERP",
-      "NetSuite",
+      "Oracle",
+      "warehouse",
       "experience shortfall"
     ],
     "status": "report_only",
-    "first_seen": 1798282518.120699,
-    "latency": 3679646.76
+    "first_seen": 1798273187.001088,
+    "latency": 54573448.0
   },
   {
-    "name": "Fin",
-    "source": "greenhouse",
-    "slug": "intercom",
-    "title": "Technical Support Engineer",
-    "location": "Chicago, Illinois",
-    "url": "https://job-boards.greenhouse.io/intercom/jobs/7122157",
-    "date": "2025-07-31",
+    "name": "True Platform",
+    "source": "lever",
+    "slug": "trueplatform",
+    "title": "HRIS Operations Associate",
+    "location": "Multiple Locations (US)",
+    "url": "https://jobs.lever.co/trueplatform/6bc84742-5770-4e32-8a24-c39119956dba",
+    "date": "2026-10-14",
     "skills": [
-      "Git",
-      "REST",
+      "Excel",
+      "Power BI",
+      "Tableau",
+      "dashboards",
+      "data modeling",
+      "data validation",
+      "troubleshooting"
+    ],
+    "keys": [
+      "1b89563ee1fa1364c6cfa59a57c9766a248fb3ee87e4cbd51e0a97d759462523"
+    ],
+    "score": 16,
+    "pay": null,
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": 3.0,
+    "date_basis": "created",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "Excel",
+      "Looker",
+      "Tableau",
+      "dashboards",
+      "data modeling",
+      "data validation"
+    ],
+    "review": [
+      "specialized technology or workflow",
+      "unresolved requirement"
+    ],
+    "gaps": [
+      "Looker"
+    ],
+    "status": "report_only",
+    "first_seen": 1798252735.535261,
+    "latency": null
+  },
+  {
+    "name": "Air Apps",
+    "source": "ashby",
+    "slug": "airapps",
+    "title": "Data Analyst",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/airapps/dca519c3-220e-47ac-9a92-d16abda7b132",
+    "date": "2025-03-28",
+    "skills": [
+      "ETL",
+      "Power BI",
+      "Python",
+      "SQL",
+      "Tableau",
+      "dashboards"
+    ],
+    "keys": [
+      "342dc919f3f9bed7e95af29edab940009ba4a8964aad3b1f95ef6e37f39b9c19"
+    ],
+    "score": 14,
+    "pay": "$104K - $184K",
+    "fresh": false,
+    "recent": false,
+    "years": 3.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "BigQuery",
+      "Looker",
+      "Power BI",
+      "Python",
+      "Redshift",
+      "SQL",
+      "Snowflake",
+      "Tableau",
+      "dashboards"
+    ],
+    "review": [
+      "Google Analytics",
+      "unresolved requirement"
+    ],
+    "gaps": [
+      "BigQuery",
+      "Looker",
+      "Redshift",
+      "Snowflake",
+      "experience shortfall"
+    ],
+    "status": "report_only",
+    "first_seen": 1798286379.632323,
+    "latency": 55126335.54
+  },
+  {
+    "name": "Air Apps",
+    "source": "ashby",
+    "slug": "airapps",
+    "title": "System Administrator",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/airapps/64c00ce6-fd8f-4b21-81c3-a54ffdb4d1be",
+    "date": "2025-03-28",
+    "skills": [
+      "Bash",
+      "Entra ID",
+      "Microsoft 365",
+      "Python",
+      "RBAC",
+      "firewalls",
       "support",
       "troubleshooting"
     ],
     "keys": [
-      "62bde3d189b03e753da45e0b495c5ef9988993c5c39a2cfb616ee9db64e36117",
-      "60f3eb26b8eb9f930ccad664617fb779c8a780be304ab91e6286475883679991"
+      "c94e688175ba294cda06e35c7dc35af152a3c36ae96f62b376f130d6783848f7"
     ],
-    "score": 0,
-    "pay": "$85,000 - $98,000",
+    "score": 14,
+    "pay": "$98K - $172K",
+    "fresh": false,
+    "recent": false,
+    "years": 3.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "Bash",
+      "Entra ID",
+      "IAM",
+      "Microsoft 365",
+      "Okta",
+      "PowerShell",
+      "SOC 2",
+      "firewalls",
+      "support"
+    ],
+    "review": [
+      "Google Workspace",
+      "Intune",
+      "JAMF",
+      "depth of experience",
+      "unresolved requirement"
+    ],
+    "gaps": [
+      "IAM",
+      "Okta",
+      "PowerShell",
+      "SOC 2",
+      "experience shortfall",
+      "role tenure"
+    ],
+    "status": "report_only",
+    "first_seen": 1798286379.665525,
+    "latency": 55125993.27
+  },
+  {
+    "name": "Brilliant Earth",
+    "source": "greenhouse",
+    "slug": "brilliantearth",
+    "title": "Merchandise Planning Analyst",
+    "location": "Remote, USA",
+    "url": "https://job-boards.greenhouse.io/brilliantearth/jobs/4556326009",
+    "date": "2026-12-16",
+    "skills": [
+      "Excel",
+      "Python",
+      "SQL",
+      "dashboards",
+      "data validation",
+      "requirements",
+      "testing"
+    ],
+    "keys": [
+      "cbd36d3a1f068073a4a24aad24577d148132da43e91552cdd2fb79f0f6e57af9",
+      "9421ed123b6c11754c8f310a126a96fc5fbd68a3f98084374ee1dbf6721c7745"
+    ],
+    "score": 14,
+    "pay": null,
+    "fresh": false,
+    "recent": false,
+    "years": 3.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "Excel",
+      "SQL",
+      "dashboards"
+    ],
+    "review": [
+      "unresolved requirement"
+    ],
+    "gaps": [
+      "experience shortfall"
+    ],
+    "status": "report_only",
+    "first_seen": 1798273226.44005,
+    "latency": 827559.44
+  },
+  {
+    "name": "Coinbase",
+    "uscis_name": "COINBASE INC",
+    "approvals": 44,
+    "source": "greenhouse",
+    "slug": "coinbase",
+    "title": "Technology Controls Analyst",
+    "location": "Remote - USA",
+    "url": "https://www.coinbase.com/careers/positions/8464288?gh_jid=8464288",
+    "date": "2026-12-11",
+    "skills": [
+      "Python",
+      "SQL",
+      "data validation",
+      "requirements"
+    ],
+    "keys": [
+      "af5d978d7ab533c3dd0b71a4b65ff28398bff8e307194269b91ff79000f3ba35",
+      "08fd3ab439be090f5ba679cb6d24721b66819ce61bdcf5fde1c8e4528b707905"
+    ],
+    "score": 14,
+    "pay": "$135,320 \u2014 $159,200",
+    "fresh": false,
+    "recent": false,
+    "years": 3.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "Python",
+      "SQL",
+      "requirements"
+    ],
+    "review": [
+      "NIST",
+      "unresolved requirement"
+    ],
+    "gaps": [
+      "experience shortfall"
+    ],
+    "status": "report_only",
+    "first_seen": 1798239193.552037,
+    "latency": 1213886.55
+  },
+  {
+    "name": "Air Apps",
+    "source": "ashby",
+    "slug": "airapps",
+    "title": "Backend QA Engineer",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/airapps/506181cb-1c06-45b6-8d06-75ca9c5c803c",
+    "date": "2026-04-16",
+    "skills": [
+      "PostgreSQL",
+      "REST",
+      "SQL",
+      "data validation",
+      "testing"
+    ],
+    "keys": [
+      "271175dd5ebd11e02e8e5accb311a2130ef4dd94ab11c52113ffc63061ff6498"
+    ],
+    "score": 13,
+    "pay": "$80K - $160K",
     "fresh": false,
     "recent": false,
     "years": 2.0,
@@ -4379,50 +2355,1026 @@
     "category": "Stretch opportunity",
     "education": null,
     "checks": [
-      "Git",
-      "JavaScript",
+      "Node.js",
+      "PostgreSQL",
       "REST",
-      "Ruby",
-      "support"
+      "SQL",
+      "TypeScript",
+      "data validation",
+      "testing"
     ],
     "review": [
-      "CRM",
-      "Salesforce",
       "experience equivalency",
-      "role tenure",
-      "specialized technology or workflow",
-      "unresolved requirement",
-      "limited evidence"
+      "unresolved requirement"
     ],
     "gaps": [
-      "JavaScript",
-      "Ruby"
+      "Node.js",
+      "TypeScript"
     ],
     "status": "report_only",
-    "first_seen": 1798270315.680243,
-    "latency": 44321228.68
+    "first_seen": 1798286379.757544,
+    "latency": 21934189.55
   },
   {
-    "name": "Avathon",
-    "source": "greenhouse",
-    "slug": "avathon",
-    "title": "AI Engineer, Data/Pipeline",
-    "location": "Henderson, Nevada, United States",
-    "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4767296005",
-    "date": "2026-12-28",
+    "name": "Merge",
+    "source": "ashby",
+    "slug": "merge",
+    "title": "Analytics Engineer",
+    "location": "San Francisco, CA",
+    "url": "https://jobs.ashbyhq.com/merge/fbb35f9d-d38c-4187-8811-85355a3929dd",
+    "date": "2026-11-13",
     "skills": [
-      "ETL",
       "Python",
+      "SQL",
+      "data validation",
+      "requirements"
+    ],
+    "keys": [
+      "3fdb2212827f741789ab8607b8a6a2757a972c05474e414e2e6425ed0f2e75ad"
+    ],
+    "score": 13,
+    "pay": "$160K-$200K",
+    "fresh": false,
+    "recent": false,
+    "years": 3.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "Python",
+      "SQL",
+      "warehouse"
+    ],
+    "review": [
+      "unresolved requirement",
+      "production engineering scope"
+    ],
+    "gaps": [
+      "warehouse",
+      "experience shortfall"
+    ],
+    "status": "report_only",
+    "first_seen": 1798286378.430246,
+    "latency": 3701108.45
+  },
+  {
+    "name": "Moxxi Digital",
+    "source": "greenhouse",
+    "slug": "moxxidigital",
+    "title": "Analytics Engineer",
+    "location": "New York, New York",
+    "url": "https://job-boards.greenhouse.io/moxxidigital/jobs/5427012008",
+    "date": "2026-09-17",
+    "skills": [
+      "Git",
+      "Grafana",
+      "Python",
+      "SQL",
+      "data modeling",
       "data validation"
     ],
     "keys": [
-      "9dbd6032a73b930e9d972efd42d93fb27288940edba884b16016cb02a65c662e",
-      "2552ae568a3ee104676688d19864f4003053f429ffcf67ebd6472c81186176d8"
+      "655b2c2938562f00770c9c3bb0a4ac467fc155549415d990fcde6cbc53ed4025",
+      "f4ba8de95e3158c978fa8a722d746a0f381e101e71c250cd3df381d441dfb2be"
     ],
-    "score": -1,
-    "pay": "$110,000 \u2013 $160,000 per year",
-    "fresh": true,
+    "score": 13,
+    "pay": "$120,000 \u2014 $140,000",
+    "fresh": false,
+    "recent": false,
+    "years": 3.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "Git",
+      "Python",
+      "SQL",
+      "data science",
+      "data validation",
+      "dbt"
+    ],
+    "review": [
+      "unresolved requirement",
+      "production engineering scope"
+    ],
+    "gaps": [
+      "data science",
+      "dbt",
+      "experience shortfall"
+    ],
+    "status": "report_only",
+    "first_seen": 1798273087.844123,
+    "latency": 8613798.84
+  },
+  {
+    "name": "Kalshi",
+    "source": "greenhouse",
+    "slug": "kalshi",
+    "title": "Sports Operations Engineer",
+    "location": "New York, New York, United States",
+    "url": "https://job-boards.greenhouse.io/kalshi/jobs/7109466003",
+    "date": "2025-09-08",
+    "skills": [
+      "JSON",
+      "Python",
+      "SQL",
+      "data validation",
+      "performance tuning",
+      "requirements",
+      "troubleshooting"
+    ],
+    "keys": [
+      "0db7d544a0c88acff732352d177603b5daecfb877279beb6ff8bd71681db69bb",
+      "e2870d60f330b457609be4ac7fd126230a08d65662315cbfef121ff44b61a9e6"
+    ],
+    "score": 12,
+    "pay": "$100,000 to $150,000",
+    "fresh": false,
+    "recent": false,
+    "years": 1.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "Airflow",
+      "JSON",
+      "JavaScript",
+      "NoSQL",
+      "Python",
+      "SQL",
+      "data science",
+      "requirements",
+      "troubleshooting"
+    ],
+    "review": [
+      "bachelor's field",
+      "domain experience",
+      "experience equivalency",
+      "unresolved requirement"
+    ],
+    "gaps": [
+      "Airflow",
+      "JavaScript",
+      "NoSQL",
+      "data science"
+    ],
+    "status": "report_only",
+    "first_seen": 1798273055.737082,
+    "latency": 40931538.74
+  },
+  {
+    "name": "PlusAI",
+    "source": "lever",
+    "slug": "plus-2",
+    "title": "Software Integration Engineer, Validation",
+    "location": "San Antonio, Texas",
+    "url": "https://jobs.lever.co/plus-2/b88a3dc5-695e-4fcb-9021-6a76bdb009c6",
+    "date": "2026-09-29",
+    "skills": [
+      "Bash",
+      "Linux",
+      "Python",
+      "testing"
+    ],
+    "keys": [
+      "f164d412680cb1ed971397f00b855ea1494891fac1b219ec7393441d035fe54f"
+    ],
+    "score": 12,
+    "pay": "USD 125000\u2013150000 per-year-salary",
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": null,
+    "date_basis": "created",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "Bash",
+      "C++",
+      "Linux",
+      "Python"
+    ],
+    "review": [
+      "unresolved requirement",
+      "seniority unclear"
+    ],
+    "gaps": [
+      "C++"
+    ],
+    "status": "report_only",
+    "first_seen": 1798239794.046307,
+    "latency": null
+  },
+  {
+    "name": "PubMatic",
+    "source": "greenhouse",
+    "slug": "pubmatic",
+    "title": "Business Intelligence Associate",
+    "location": "Pune, IN",
+    "url": "https://pubmatic.com/job/?gh_jid=5466677008",
+    "date": "2026-10-29",
+    "skills": [
+      "Excel",
+      "MySQL",
+      "Python",
+      "dashboards",
+      "troubleshooting"
+    ],
+    "keys": [
+      "1b8afa5fd7bb28e8c38b689df90c4cd7d6594243bc23b923aea01899fa18373d",
+      "d6577adecbd2b89330c38cb9ecbd01eb59d8e57ca4730b4b6f653e18ca5ea060"
+    ],
+    "score": 12,
+    "pay": null,
+    "fresh": false,
+    "recent": false,
+    "years": 4.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "Excel",
+      "MySQL",
+      "Python",
+      "data science"
+    ],
+    "review": [
+      "unresolved requirement"
+    ],
+    "gaps": [
+      "data science",
+      "experience shortfall"
+    ],
+    "status": "report_only",
+    "first_seen": 1798273197.444441,
+    "latency": 5021438.44
+  },
+  {
+    "name": "PubMatic",
+    "source": "greenhouse",
+    "slug": "pubmatic",
+    "title": "Data Engineer \u2013 Mobile Monetization \u2013 Big Data, GenAI & Mobile AdTech",
+    "location": "Redwood City, US",
+    "url": "https://pubmatic.com/job/?gh_jid=5478870008",
+    "date": "2026-11-11",
+    "skills": [
+      "CI/CD",
+      "ETL",
+      "Git",
+      "Grafana",
+      "Prometheus",
+      "REST",
+      "SQL",
+      "data modeling",
+      "data validation",
+      "performance tuning",
+      "troubleshooting"
+    ],
+    "keys": [
+      "f14c65543c8bd79bf419ff1d13c8f4c53dae40d3a93a14362441287c0c89a62a",
+      "086535440910bea1a3de7d4f948501cd264946d43bfc4f2ee583c3575ab5e604"
+    ],
+    "score": 12,
+    "pay": "$200,000 \u2014 $230,000",
+    "fresh": false,
+    "recent": false,
+    "years": 1.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "Java",
+      "REST",
+      "Rust"
+    ],
+    "review": [
+      "Hadoop",
+      "Kafka",
+      "Spark",
+      "degree field",
+      "warehouse",
+      "production engineering scope"
+    ],
+    "gaps": [
+      "Java",
+      "Rust"
+    ],
+    "status": "report_only",
+    "first_seen": 1798273197.483511,
+    "latency": 3909301.48
+  },
+  {
+    "name": "Shift5",
+    "source": "greenhouse",
+    "slug": "shift5",
+    "title": "Revenue Operations Specialist",
+    "location": "Rosslyn, VA or Remote",
+    "url": "https://job-boards.greenhouse.io/shift5/jobs/6261970004",
+    "date": "2026-11-16",
+    "skills": [
+      "Tableau",
+      "dashboards",
+      "data modeling",
+      "data validation"
+    ],
+    "keys": [
+      "7ffbd70cf55667d52178a77be4e588d0dd047a9b303eeb3b83fda0fed326c020",
+      "54b044a18e591658943dc2c772f38fda28aeca4d623b34677520871e27fab7dc"
+    ],
+    "score": 12,
+    "pay": "$90,000-$120,000",
+    "fresh": false,
+    "recent": false,
+    "years": 3.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "CRM",
+      "Salesforce",
+      "Tableau",
+      "dashboards",
+      "data modeling"
+    ],
+    "review": [
+      "depth of experience",
+      "unresolved requirement"
+    ],
+    "gaps": [
+      "CRM",
+      "Salesforce",
+      "experience shortfall"
+    ],
+    "status": "report_only",
+    "first_seen": 1798273094.767772,
+    "latency": 3427020.77
+  },
+  {
+    "name": "Zyphra",
+    "source": "ashby",
+    "slug": "zyphra",
+    "title": "Machine Learning Systems Administrator / DevOps Engineer: Training Clusters & Inference Cloud",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/zyphra/7531f714-8809-498b-9bdb-44af16149824",
+    "date": "2026-10-15",
+    "skills": [
+      "Bash",
+      "CI/CD",
+      "Grafana",
+      "Linux",
+      "Prometheus",
+      "Python",
+      "dashboards",
+      "troubleshooting"
+    ],
+    "keys": [
+      "02b3742f6b72f3b2768391bd4603bea8773b1b05570172f315e19a7f51294887"
+    ],
+    "score": 11,
+    "pay": null,
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "Bash",
+      "Docker",
+      "Grafana",
+      "Kubernetes",
+      "Linux",
+      "Prometheus",
+      "Python",
+      "troubleshooting"
+    ],
+    "review": [
+      "AWS",
+      "Ansible",
+      "Azure",
+      "GCP",
+      "ML",
+      "Terraform",
+      "depth of experience",
+      "specialist domain",
+      "unresolved requirement"
+    ],
+    "gaps": [
+      "Docker",
+      "Kubernetes"
+    ],
+    "status": "report_only",
+    "first_seen": 1798286393.163957,
+    "latency": 6181465.21
+  },
+  {
+    "name": "eClerx",
+    "source": "oracle",
+    "slug": "fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
+    "title": "Business Analyst",
+    "location": "Raleigh, North Carolina, United States",
+    "url": "https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86207",
+    "date": "2026-12-22",
+    "skills": [
+      "Excel",
+      "Jira",
+      "Office",
+      "SQL",
+      "requirements",
+      "testing",
+      "troubleshooting"
+    ],
+    "keys": [
+      "ae8ccc0852f81b8463436337d18bf5df695c84490782e2025f564cfdcb1ab4ba"
+    ],
+    "score": 10,
+    "pay": "$ 125000-145000",
+    "fresh": false,
     "recent": true,
+    "years": 5.0,
+    "preferred": null,
+    "date_basis": "publication day",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "requirements"
+    ],
+    "review": [
+      "duties unclear",
+      "unresolved requirement"
+    ],
+    "gaps": [
+      "experience shortfall"
+    ],
+    "status": "report_only",
+    "first_seen": 1798239793.225959,
+    "latency": null
+  },
+  {
+    "name": "Jessup University",
+    "source": "smartrecruiters",
+    "slug": "WilliamJessupUniversityBayAreaCampus",
+    "title": "Data Operations Analyst",
+    "location": "Rocklin, California, United States",
+    "url": "https://jobs.smartrecruiters.com/WilliamJessupUniversityBayAreaCampus/87514708",
+    "date": "2015-12-01",
+    "skills": [
+      "data validation",
+      "requirements"
+    ],
+    "keys": [
+      "bb0c36ec279c09f5766acd94cb81c81f4f0a3e5b3c856a739796552656938db0"
+    ],
+    "score": 10,
+    "pay": null,
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "CRM"
+    ],
+    "review": [
+      "unresolved requirement",
+      "seniority unclear"
+    ],
+    "gaps": [
+      "CRM"
+    ],
+    "status": "report_only",
+    "first_seen": 1798243289.412729,
+    "latency": 349312557.41
+  },
+  {
+    "name": "OpenArt AI",
+    "source": "ashby",
+    "slug": "openart",
+    "title": "IT Systems Administrator",
+    "location": "San Carlos, California, USA",
+    "url": "https://jobs.ashbyhq.com/openart/31bc0271-8721-4a57-8c52-2f5f7940498c",
+    "date": "2026-12-23",
+    "skills": [
+      "Bash",
+      "DHCP",
+      "DNS",
+      "Microsoft 365",
+      "Python",
+      "TCP/IP",
+      "VPN",
+      "Windows",
+      "documentation",
+      "macOS",
+      "support",
+      "troubleshooting"
+    ],
+    "keys": [
+      "46a3cb306cfacb90a2a963e5f10a4594943abfab34826642a36c90e13416cfe8"
+    ],
+    "score": 10,
+    "pay": "$100K - $150K",
+    "fresh": false,
+    "recent": true,
+    "years": 3.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [],
+    "review": [
+      "Intune",
+      "JAMF",
+      "Okta",
+      "unresolved requirement"
+    ],
+    "gaps": [
+      "experience shortfall",
+      "role tenure"
+    ],
+    "status": "report_only",
+    "first_seen": 1798286266.512003,
+    "latency": 240012.92
+  },
+  {
+    "name": "PlusAI",
+    "source": "lever",
+    "slug": "plus-2",
+    "title": "Software Integration Engineer",
+    "location": "San Antonio, Texas",
+    "url": "https://jobs.lever.co/plus-2/3bb7ec4f-0afa-4f15-9c4e-4b01de4516cd",
+    "date": "2026-07-01",
+    "skills": [
+      "Bash",
+      "Linux",
+      "Python",
+      "testing"
+    ],
+    "keys": [
+      "065907c1b4e4ad4261a254d7d9daadfe106ce938313183975c3d8c75d1706d23"
+    ],
+    "score": 10,
+    "pay": "USD 125000\u2013175000 per-year-salary",
+    "fresh": false,
+    "recent": false,
+    "years": 2.0,
+    "preferred": null,
+    "date_basis": "created",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "Bash",
+      "C++",
+      "Linux",
+      "Python"
+    ],
+    "review": [
+      "bachelor's field",
+      "degree field",
+      "experience equivalency",
+      "unresolved requirement"
+    ],
+    "gaps": [
+      "C++"
+    ],
+    "status": "report_only",
+    "first_seen": 1798239794.046307,
+    "latency": null
+  },
+  {
+    "name": "Skydio",
+    "source": "ashby",
+    "slug": "Skydio",
+    "title": "Systems Integration and Test Engineer",
+    "location": "San Mateo, California, United States",
+    "url": "https://jobs.ashbyhq.com/skydio/97f41217-653b-4a2c-bc91-86c76ecf85e3",
+    "date": "2026-09-04",
+    "skills": [
+      "Python",
+      "SQL",
+      "requirements"
+    ],
+    "keys": [
+      "b048c780516d81566ebbc85b65939176b35e3e0977208af6824a9c7a5f94badb"
+    ],
+    "score": 10,
+    "pay": "$149,000 - $200,000",
+    "fresh": false,
+    "recent": false,
+    "years": 3.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "Python",
+      "SQL"
+    ],
+    "review": [
+      "credential details",
+      "depth of experience",
+      "unresolved requirement"
+    ],
+    "gaps": [
+      "experience shortfall"
+    ],
+    "status": "report_only",
+    "first_seen": 1798286291.34238,
+    "latency": 9720647.13
+  },
+  {
+    "name": "Melotech",
+    "source": "ashby",
+    "slug": "melotech",
+    "title": "Backend Engineer",
+    "location": "New York US",
+    "url": "https://jobs.ashbyhq.com/melotech/f6faf242-9a89-4fa7-8778-2ca6133036fa",
+    "date": "2026-09-15",
+    "skills": [
+      "CI/CD",
+      "ETL",
+      "PostgreSQL",
+      "Python",
+      "RBAC"
+    ],
+    "keys": [
+      "2c74d4575b2d84cc0f2af507700c2d1ebfaf8f8701df69b4209f7f8228dff540"
+    ],
+    "score": 7,
+    "pay": null,
+    "fresh": false,
+    "recent": false,
+    "years": 3.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "CI/CD",
+      "JavaScript",
+      "PostgreSQL",
+      "Python",
+      "TypeScript"
+    ],
+    "review": [
+      "Datadog",
+      "unresolved requirement"
+    ],
+    "gaps": [
+      "JavaScript",
+      "TypeScript",
+      "experience shortfall"
+    ],
+    "status": "report_only",
+    "first_seen": 1798284287.345017,
+    "latency": 8822359.64
+  },
+  {
+    "name": "Array",
+    "source": "greenhouse",
+    "slug": "array",
+    "title": "Revenue Operations Partner",
+    "location": "Remote - USA or Canada",
+    "url": "https://boards.greenhouse.io/array/jobs/5817159004?gh_jid=5817159004",
+    "date": "2026-03-02",
+    "skills": [
+      "data modeling",
+      "data validation",
+      "requirements"
+    ],
+    "keys": [
+      "cf576f58577119e9b327ac9d7c76b76eab9b5dbb1c705380fb98fc4358c9bf81",
+      "72d33d988961aa0ab29c7637715ca98b6587ca10b383aa83b3ed0ab6a9f504b1"
+    ],
+    "score": 6,
+    "pay": null,
+    "fresh": false,
+    "recent": false,
+    "years": 8.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [],
+    "review": [
+      "unresolved requirement",
+      "transferable duties"
+    ],
+    "gaps": [
+      "experience shortfall"
+    ],
+    "status": "report_only",
+    "first_seen": 1798273112.34728,
+    "latency": 25784919.35
+  },
+  {
+    "name": "Remarcable",
+    "source": "ashby",
+    "slug": "remarcable-inc",
+    "title": "Support Engineer",
+    "location": "Omaha, NE Onsite",
+    "url": "https://jobs.ashbyhq.com/remarcable-inc/fc678ba0-f4b6-4c45-8487-1dcceec26942",
+    "date": "2026-12-02",
+    "skills": [
+      "Excel",
+      "SQL",
+      "support",
+      "troubleshooting"
+    ],
+    "keys": [
+      "ae1a1473a740a462efbef34e9393de088b54ac74dc5545ce1f8288c943e457f9"
+    ],
+    "score": 6,
+    "pay": "$65K - $75K",
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "CRM",
+      "ERP",
+      "Excel",
+      "SQL",
+      "support",
+      "troubleshooting"
+    ],
+    "review": [
+      "QuickBooks",
+      "domain experience",
+      "seniority unclear"
+    ],
+    "gaps": [
+      "CRM",
+      "ERP"
+    ],
+    "status": "report_only",
+    "first_seen": 1798284286.20712,
+    "latency": 2110990.26
+  },
+  {
+    "name": "Skydio",
+    "source": "ashby",
+    "slug": "Skydio",
+    "title": "Business Systems Analyst, Netsuite",
+    "location": "San Mateo, California, United States",
+    "url": "https://jobs.ashbyhq.com/skydio/50c27762-20cb-4ca7-83e4-50e2720d8538",
+    "date": "2026-09-14",
+    "skills": [
+      "Excel",
+      "SQL",
+      "requirements",
+      "testing"
+    ],
+    "keys": [
+      "c9e204652c81613e25b4c579f0288b2198ab1a19afb98ca633cdb4207e782da7"
+    ],
+    "score": 6,
+    "pay": "$130,000 - $165,000",
+    "fresh": false,
+    "recent": false,
+    "years": 3.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "ERP",
+      "Excel",
+      "NetSuite",
+      "Oracle",
+      "SQL"
+    ],
+    "review": [
+      "credential details",
+      "depth of experience",
+      "unresolved requirement"
+    ],
+    "gaps": [
+      "ERP",
+      "NetSuite",
+      "Oracle",
+      "experience shortfall"
+    ],
+    "status": "report_only",
+    "first_seen": 1798286291.380803,
+    "latency": 8883220.53
+  },
+  {
+    "name": "Air Apps",
+    "source": "ashby",
+    "slug": "airapps",
+    "title": "Data Engineer",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/airapps/4927a40b-d1aa-41e9-a14e-49483969d80c",
+    "date": "2025-03-28",
+    "skills": [
+      "CI/CD",
+      "ETL",
+      "Python",
+      "SQL",
+      "data modeling",
+      "data validation",
+      "performance tuning"
+    ],
+    "keys": [
+      "129aa361c06a2292f728d06c5499a61bfc2f3879c8e1d273c249d74fed4dfcb0"
+    ],
+    "score": 5,
+    "pay": "$111K - $196K",
+    "fresh": false,
+    "recent": false,
+    "years": 4.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "AWS",
+      "Azure",
+      "BigQuery",
+      "CI/CD",
+      "Docker",
+      "ETL",
+      "Hadoop",
+      "Kafka",
+      "Kubernetes",
+      "Python",
+      "Redshift",
+      "SOC 2",
+      "SQL",
+      "Snowflake",
+      "Spark",
+      "data modeling",
+      "performance tuning"
+    ],
+    "review": [
+      "AWS",
+      "Azure",
+      "GCP",
+      "ML",
+      "depth of experience",
+      "experience equivalency",
+      "unresolved requirement",
+      "production engineering scope"
+    ],
+    "gaps": [
+      "BigQuery",
+      "Docker",
+      "Hadoop",
+      "Kafka",
+      "Kubernetes",
+      "Redshift",
+      "SOC 2",
+      "Snowflake",
+      "Spark",
+      "production platform experience"
+    ],
+    "status": "report_only",
+    "first_seen": 1798286379.649233,
+    "latency": 55126185.17
+  },
+  {
+    "name": "mactores",
+    "source": "lever",
+    "slug": "mactores",
+    "title": "AWS Data Engineer (Associate)",
+    "location": "Seattle, WA",
+    "url": "https://jobs.lever.co/mactores/4bed0993-6f81-438f-96d8-9457edd14bdf",
+    "date": "2022-08-25",
+    "skills": [
+      "ETL",
+      "SQL",
+      "data validation"
+    ],
+    "keys": [
+      "e7d57ebc874844d94dd0c920bffc7787cd86fbe32d8cbac7e139e93e5a83b751"
+    ],
+    "score": 5,
+    "pay": null,
+    "fresh": false,
+    "recent": false,
+    "years": 2.0,
+    "preferred": null,
+    "date_basis": "created",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "AWS",
+      "Airflow",
+      "EMR",
+      "SQL",
+      "Spark"
+    ],
+    "review": [
+      "AWS",
+      "Redshift",
+      "experience equivalency",
+      "specialist domain",
+      "production engineering scope"
+    ],
+    "gaps": [
+      "Airflow",
+      "EMR",
+      "Spark"
+    ],
+    "status": "report_only",
+    "first_seen": 1798250168.581297,
+    "latency": null
+  },
+  {
+    "name": "vCluster Labs",
+    "source": "ashby",
+    "slug": "vClusterLabs",
+    "title": "Customer Support Engineer",
+    "location": "United States",
+    "url": "https://jobs.ashbyhq.com/vClusterLabs/9d088963-9d1d-4e83-a55f-4ed89fac524f",
+    "date": "2026-12-21",
+    "skills": [
+      "Bash",
+      "Git",
+      "Linux",
+      "Python",
+      "RBAC",
+      "documentation"
+    ],
+    "keys": [
+      "7da8a78f632a51768ba1bf6d21e1d1ac0c53f47e908c8686447fc3a9bc9ed92b"
+    ],
+    "score": 4,
+    "pay": "\u20ac95K - \u20ac125K",
+    "fresh": false,
+    "recent": true,
+    "years": 2.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "Kubernetes",
+      "RBAC"
+    ],
+    "review": [
+      "external support",
+      "experience equivalency"
+    ],
+    "gaps": [
+      "Kubernetes"
+    ],
+    "status": "report_only",
+    "first_seen": 1798286354.861007,
+    "latency": 416447.67
+  },
+  {
+    "name": "Artemis",
+    "source": "ashby",
+    "slug": "artemis",
+    "title": "Cyber Threat Intelligence Researcher",
+    "location": "New York City",
+    "url": "https://jobs.ashbyhq.com/artemis/f684995b-7e45-47e5-a184-11238aa5afbd",
+    "date": "2026-10-30",
+    "skills": [
+      "DNS",
+      "Python",
+      "SQL"
+    ],
+    "keys": [
+      "755ee473f7ad237cad3d122800383dea4f93aade8c774268b100078a0d2bb62d"
+    ],
+    "score": 3,
+    "pay": "$160,000-$200,000 per year",
+    "fresh": false,
+    "recent": false,
     "years": 5.0,
     "preferred": null,
     "date_basis": "published",
@@ -4430,126 +3382,255 @@
     "category": "Stretch opportunity",
     "education": null,
     "checks": [
-      "ETL",
+      "ML",
       "Python",
-      "pandas"
+      "SQL"
     ],
     "review": [
       "AWS",
-      "Airflow",
-      "BigQuery",
-      "Databricks",
-      "GCP",
-      "Kafka",
-      "Redshift",
-      "Snowflake",
-      "Spark",
-      "depth of experience",
-      "unresolved requirement",
-      "production engineering scope"
+      "unresolved requirement"
     ],
     "gaps": [
-      "pandas",
+      "ML",
+      "credential",
       "experience shortfall"
     ],
     "status": "report_only",
-    "first_seen": 1798500514.497266,
-    "latency": 3475.5
+    "first_seen": 1798286362.393298,
+    "latency": 4904394.48
   },
   {
-    "name": "Acron Aviation",
-    "source": "lever",
-    "slug": "acronaviation",
-    "title": "Product Quality Engineer",
-    "location": "Grand Rapids, MI",
-    "url": "https://jobs.lever.co/acronaviation/30dc1c13-8175-42fc-a81b-da0b2ef33588",
-    "date": "2026-12-10",
+    "name": "Wayve",
+    "source": "ashby",
+    "slug": "wayve",
+    "title": "Principle Roboticist, Robot Foundation Model",
+    "location": "Sunnyvale, California USA",
+    "url": "https://jobs.ashbyhq.com/wayve/6c5bcd05-d726-4315-aa3c-03cc73bc2f63",
+    "date": "2026-10-14",
     "skills": [
-      "Excel",
-      "Power BI",
+      "Python",
       "data validation"
     ],
     "keys": [
-      "2e1863de16e838afe3f415dbc537c8ca6c7c84ffb2de92e95ad39d214f8cb51f"
+      "38079e98fa03135318058ae4b50064e94a7ebaa60a253d660c755b49756f92e3"
     ],
-    "score": -2,
-    "pay": null,
+    "score": 3,
+    "pay": "$295.5K - $375.1K",
+    "fresh": false,
+    "recent": false,
+    "years": 5.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "ML",
+      "Python"
+    ],
+    "review": [
+      "C++",
+      "depth of experience",
+      "unresolved requirement"
+    ],
+    "gaps": [
+      "ML",
+      "experience shortfall"
+    ],
+    "status": "report_only",
+    "first_seen": 1798286281.873099,
+    "latency": 6349494.31
+  },
+  {
+    "name": "Avalanche",
+    "source": "ashby",
+    "slug": "avalanchefusion",
+    "title": "IT Systems Admin",
+    "location": "Seattle, Washington",
+    "url": "https://jobs.ashbyhq.com/avalanchefusion/6a0e09b2-4d3c-46f3-8e3b-d21253d63b04",
+    "date": "2026-11-20",
+    "skills": [
+      "Entra ID",
+      "Python",
+      "VPN",
+      "firewalls"
+    ],
+    "keys": [
+      "a68e9fafab97815a123a577abf3cdfb3280fa331ee38ec86b2657ab8edadaa18"
+    ],
+    "score": 2,
+    "pay": "$101K - $141K",
     "fresh": false,
     "recent": false,
     "years": 4.0,
     "preferred": null,
-    "date_basis": "created",
-    "sponsorship": "Eligibility review",
+    "date_basis": "published",
+    "sponsorship": "Unknown",
     "category": "Stretch opportunity",
     "education": null,
     "checks": [
-      "ERP",
-      "Excel",
-      "Power BI"
+      "Entra ID",
+      "Python",
+      "VPN",
+      "firewalls"
     ],
     "review": [
-      "bachelor's field",
-      "credential details",
+      "AWS",
+      "Azure",
+      "Google Workspace",
+      "IAM",
+      "Intune",
+      "NIST",
+      "SOC 2",
+      "Terraform",
       "depth of experience",
-      "domain experience",
-      "eligibility conditions",
-      "industry scope",
+      "duties unclear",
       "unresolved requirement"
     ],
     "gaps": [
-      "ERP",
-      "experience shortfall"
+      "experience shortfall",
+      "role tenure"
     ],
     "status": "report_only",
-    "first_seen": 1798246768.419748,
-    "latency": null
+    "first_seen": 1798286299.727421,
+    "latency": 3082515.46
   },
   {
-    "name": "Acron Aviation",
-    "source": "lever",
-    "slug": "acronaviation",
-    "title": "Production Quality Engineer",
-    "location": "Grand Rapids, MI",
-    "url": "https://jobs.lever.co/acronaviation/c7b2bc68-a737-408b-bc74-86d11d785b1b",
-    "date": "2026-12-21",
+    "name": "Writer",
+    "source": "ashby",
+    "slug": "writer",
+    "title": "Support engineer (US)",
+    "location": "New York City, NY",
+    "url": "https://jobs.ashbyhq.com/WRITER/cfcac353-08d5-4f0b-b9b9-50cf03570556",
+    "date": "2026-12-16",
     "skills": [
-      "Excel",
-      "Power BI",
-      "data validation"
+      "Grafana",
+      "Jira",
+      "Python",
+      "REST",
+      "support"
     ],
     "keys": [
-      "9bc85a98f6f8c624999488f424f8b9e6f59fda6d43676066ed73a0aefaaf0d6a"
+      "5c45b13a4f41c80e7522225d1f9b25984c5a385ecf01751c9d9f6b675fc8b6ad"
     ],
-    "score": -2,
-    "pay": null,
+    "score": 2,
+    "pay": "$125K - $173K",
     "fresh": false,
-    "recent": true,
-    "years": 4.0,
+    "recent": false,
+    "years": 5.0,
     "preferred": null,
-    "date_basis": "created",
-    "sponsorship": "Eligibility review",
+    "date_basis": "published",
+    "sponsorship": "Unknown",
     "category": "Stretch opportunity",
     "education": null,
-    "checks": [
-      "ERP",
-      "Excel",
-      "Power BI"
-    ],
+    "checks": [],
     "review": [
-      "bachelor's field",
-      "credential details",
-      "depth of experience",
-      "domain experience",
-      "eligibility conditions",
-      "industry scope",
-      "unresolved requirement"
+      "Salesforce",
+      "unresolved requirement",
+      "transferable duties"
     ],
     "gaps": [
-      "ERP",
       "experience shortfall"
     ],
     "status": "report_only",
-    "first_seen": 1798246768.444376,
-    "latency": null
+    "first_seen": 1798239210.923937,
+    "latency": 774377.28
+  },
+  {
+    "name": "Zyphra",
+    "source": "ashby",
+    "slug": "zyphra",
+    "title": "Data Engineer - Multimodal Systems",
+    "location": "San Francisco",
+    "url": "https://jobs.ashbyhq.com/zyphra/21201263-16d1-4765-84a4-86408b25d02c",
+    "date": "2026-03-17",
+    "skills": [
+      "Python"
+    ],
+    "keys": [
+      "ede8e3f2485d7b871033b4a873b5ccfbf6777d90b1c58af8ad2838e9413a0b10"
+    ],
+    "score": 0,
+    "pay": null,
+    "fresh": false,
+    "recent": false,
+    "years": null,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "ML",
+      "PyTorch",
+      "Python"
+    ],
+    "review": [
+      "degree field",
+      "depth of experience",
+      "unresolved requirement",
+      "limited evidence",
+      "production engineering scope",
+      "seniority unclear"
+    ],
+    "gaps": [
+      "ML",
+      "PyTorch"
+    ],
+    "status": "report_only",
+    "first_seen": 1798286393.125588,
+    "latency": 24566709.08
+  },
+  {
+    "name": "Real Chemistry",
+    "source": "greenhouse",
+    "slug": "realchemistry",
+    "title": "IT Service Desk Analyst",
+    "location": "Water Street - New York",
+    "url": "https://job-boards.greenhouse.io/realchemistry/jobs/5501540008",
+    "date": "2026-12-03",
+    "skills": [
+      "Office",
+      "Windows",
+      "support"
+    ],
+    "keys": [
+      "dbc111cb5253d41246e863db381e5385c74f5a77292e76b0346983e36a562677",
+      "2adf4e37c3d88d0924306d7d2bc8a4d1c744641497f498a15b3bba2ca3ec25ac"
+    ],
+    "score": -1,
+    "pay": "$65,000 - $75,000",
+    "fresh": false,
+    "recent": false,
+    "years": 3.0,
+    "preferred": null,
+    "date_basis": "published",
+    "sponsorship": "Unknown",
+    "category": "Stretch opportunity",
+    "education": null,
+    "checks": [
+      "Azure",
+      "Intune",
+      "JAMF",
+      "Office",
+      "Windows",
+      "certification",
+      "support"
+    ],
+    "review": [
+      "Azure",
+      "credential details",
+      "unresolved requirement",
+      "limited evidence"
+    ],
+    "gaps": [
+      "Intune",
+      "JAMF",
+      "certification",
+      "experience shortfall"
+    ],
+    "status": "report_only",
+    "first_seen": 1798270416.00963,
+    "latency": 1934872.01
   }
 ]
